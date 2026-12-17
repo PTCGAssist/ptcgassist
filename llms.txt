@@ -1,0 +1,56 @@
+# PTCGAssist
+
+> PTCGAssist ranks your Pokémon TCG Pocket moves by their chance of winning, explains each one, and can make the taps with one key. Free for Mac, via iPhone Mirroring.
+
+PTCGAssist is an independent Mac app for Pokémon TCG Pocket (not made, endorsed or approved by The Pokémon Company, Nintendo,
+Creatures or DeNA). It sees the game through Apple's iPhone Mirroring, ranks every possible move by its chance of winning in
+the fewest turns, explains each one, and can make the taps for the move the player chooses with a single key. It never plays
+by itself. It's free, with 20 credits a month for deeper analysis. It needs macOS 15 or later and iOS 18 or later.
+
+## Pages
+- [Home](https://ptcgassist.com/): PTCGAssist ranks your Pokémon TCG Pocket moves by their chance of winning, explains each one, and can make the taps with one key. Free for Mac, via iPhone Mirroring.
+- [Features](https://ptcgassist.com/features/): Live move advice with win odds, one-key control, deck reading, automatic updates and deeper analysis with free monthly credits.
+- [How it works](https://ptcgassist.com/how-it-works/): Set up PTCGAssist in minutes: create a free account, install on your Mac, connect iPhone Mirroring and get explained advice every turn of Pokémon TCG Pocket.
+- [Accessibility](https://ptcgassist.com/accessibility/): Play every Pokémon TCG Pocket battle with a single key, switch, foot pedal or Voice Control command. Built for players with limited movement.
+- [Pricing](https://ptcgassist.com/pricing/): PTCGAssist is free: live advice in every battle plus 20 credits for deeper analysis each month. Extra credits are coming soon.
+- [Download](https://ptcgassist.com/download/): Download PTCGAssist for Mac. Needs macOS Sequoia or later and an iPhone with iOS 18 or later using iPhone Mirroring.
+- [FAQ](https://ptcgassist.com/faq/): Answers about PTCGAssist: what it needs, what it costs, whether it plays by itself, the data it collects, and how to delete your account.
+- [Terms of use](https://ptcgassist.com/terms/): The terms of use for PTCGAssist and your PTCGAssist account.
+- [Privacy](https://ptcgassist.com/privacy/): What PTCGAssist keeps, why, where it's stored and for how long, and how to delete it.
+
+## Questions and answers
+### What is PTCGAssist?
+PTCGAssist is a Mac app for Pokémon TCG Pocket. It watches your battle through iPhone Mirroring, ranks your possible moves by their chance of winning in the fewest turns, explains each one, and can make the taps for the move you choose.
+
+### What do I need to use it?
+A Mac with macOS Sequoia or later and an iPhone with iOS 18 or later that work together with iPhone Mirroring, Pokémon TCG Pocket installed on the iPhone, and a free PTCGAssist account.
+
+### Is PTCGAssist free?
+Yes. Live advice in every battle is free. Every account also gets 20 credits each month for deeper analysis, where 1 credit covers one battle.
+
+### Do I need an account?
+Yes. Your account holds your credits, decks and settings, so they follow you to any Mac. Creating one takes your email address and a 6-digit code: there's no password.
+
+### Does it play the game by itself?
+No. You make every decision. PTCGAssist suggests the best move and only makes the taps when you press your key, or you can make the moves on your phone yourself.
+
+### Who is it for?
+Any player who wants to understand the best move each turn, and especially players who find a touchscreen hard to use: one key, a switch, a foot pedal or a Voice Control command is enough to play.
+
+### Does it work on Windows, iPad or Android?
+Not yet. PTCGAssist needs a Mac, because it works through Apple's iPhone Mirroring.
+
+### Why does macOS warn me when I first open it?
+PTCGAssist is distributed directly rather than through the App Store, so macOS asks you to confirm the first time. Open it once, then go to System Settings → Privacy & Security and press Open Anyway.
+
+### What data does it collect?
+Your email address for signing in, your credits and how long you use PTCGAssist. A record of each battle you play with it (cards, moves, advice and result) is shared to improve the advice for everyone; it never includes your email, game name or friend ID. You can delete everything from your account page.
+
+### How do I delete my account?
+Sign in at ptcgassist.com/account and press Delete my account. Your sign-in, credits, usage, decks, settings and battle records are deleted.
+
+### Is PTCGAssist made by The Pokémon Company?
+No. PTCGAssist is independent and isn't made, endorsed or approved by The Pokémon Company, Nintendo, Creatures or DeNA.
+
+## Download
+- [PTCGAssist for Mac](https://github.com/PTCGAssist/ptcgassist/releases/latest/download/PTCGAssist-Mac.dmg)
