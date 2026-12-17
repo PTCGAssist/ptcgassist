@@ -15,71 +15,94 @@ by itself. It's free, with 20 credits a month for deeper analysis. It needs macO
 - [Pricing](https://ptcgassist.com/pricing/): PTCGAssist is free: live advice in every battle plus 20 credits for deeper analysis each month. Extra credits are coming soon.
 - [Download](https://ptcgassist.com/download/): Download PTCGAssist for Mac. Needs macOS Sequoia or later and an iPhone with iOS 18 or later using iPhone Mirroring.
 - [FAQ](https://ptcgassist.com/faq/): Answers about PTCGAssist: what it needs, what it costs, whether it plays by itself, the data it collects, and how to delete your account.
-- [Terms of use](https://ptcgassist.com/terms/): The terms of use for PTCGAssist and your PTCGAssist account.
+- [Terms of use](https://ptcgassist.com/terms/): The terms of use for the PTCGAssist Mac app, your free PTCGAssist account, credits and the ptcgassist.com website.
 - [Privacy](https://ptcgassist.com/privacy/): What PTCGAssist keeps, why, where it's stored and for how long, and how to delete it.
 - [Tier list](https://ptcgassist.com/tier-list/): The best Pokémon TCG Pocket decks in December 2026, ranked from 870,000 simulated games. #1: Hoopa ex Mega Sableye ex, winning 68% against the field.
 - [Matchups](https://ptcgassist.com/matchups/): Every top Pokémon TCG Pocket deck against every other: win chances from 2,000 simulated games per matchup.
 - [How we simulate](https://ptcgassist.com/methodology/): How PTCGAssist's tier list and matchup numbers are made: the decks, the games, the player, and what simulated results can and can't tell you.
-- [Home](https://ptcgassist.com/decks/hoopa-ex-mega-sableye-ex/): Hoopa ex Mega Sableye ex is S tier (#1 of 30) in Pokémon TCG Pocket, winning 68% against the field. Decklist, best and worst matchups, key cards.
-- [Home](https://ptcgassist.com/decks/hoopa-ex-mega-sableye-ex/how-to-beat/): The decks with the best record against Hoopa ex Mega Sableye ex (Hoopa ex Mega Absol ex: 46%), its weakness, key cards to stop, and how fast it wins. From simulated games.
-- [Home](https://ptcgassist.com/decks/hoopa-ex-mega-absol-ex/): Hoopa ex Mega Absol ex is S tier (#2 of 30) in Pokémon TCG Pocket, winning 65% against the field. Decklist, best and worst matchups, key cards.
-- [Home](https://ptcgassist.com/decks/hoopa-ex-mega-absol-ex/how-to-beat/): The decks with the best record against Hoopa ex Mega Absol ex (Hoopa ex Mega Sableye ex: 54%), its weakness, key cards to stop, and how fast it wins. From simulated games.
-- [Home](https://ptcgassist.com/decks/umbreon-hydreigon/): Umbreon Hydreigon is S tier (#3 of 30) in Pokémon TCG Pocket, winning 62% against the field. Decklist, best and worst matchups, key cards.
-- [Home](https://ptcgassist.com/decks/umbreon-hydreigon/how-to-beat/): The decks with the best record against Umbreon Hydreigon (Hoopa ex Mega Sableye ex: 56%), its weakness, key cards to stop, and how fast it wins. From simulated games.
-- [Home](https://ptcgassist.com/decks/hydreigon-mega-absol-ex/): Hydreigon Mega Absol ex is S tier (#4 of 30) in Pokémon TCG Pocket, winning 61% against the field. Decklist, best and worst matchups, key cards.
-- [Home](https://ptcgassist.com/decks/hydreigon-mega-absol-ex/how-to-beat/): The decks with the best record against Hydreigon Mega Absol ex (Hoopa ex Mega Sableye ex: 56%), its weakness, key cards to stop, and how fast it wins. From simulated games.
-- [Home](https://ptcgassist.com/decks/suicune-ex-baxcalibur/): Suicune ex Baxcalibur is S tier (#5 of 30) in Pokémon TCG Pocket, winning 60% against the field. Decklist, best and worst matchups, key cards.
-- [Home](https://ptcgassist.com/decks/suicune-ex-baxcalibur/how-to-beat/): The decks with the best record against Suicune ex Baxcalibur (Hoopa ex Mega Sableye ex: 63%), its weakness, key cards to stop, and how fast it wins. From simulated games.
-- [Home](https://ptcgassist.com/decks/umbreon-mega-sableye-ex/): Umbreon Mega Sableye ex is S tier (#6 of 30) in Pokémon TCG Pocket, winning 59% against the field. Decklist, best and worst matchups, key cards.
-- [Home](https://ptcgassist.com/decks/umbreon-mega-sableye-ex/how-to-beat/): The decks with the best record against Umbreon Mega Sableye ex (Suicune ex Baxcalibur: 57%), its weakness, key cards to stop, and how fast it wins. From simulated games.
-- [Home](https://ptcgassist.com/decks/vespiquen-ex-shuckle-ex/): Vespiquen ex Shuckle ex is S tier (#7 of 30) in Pokémon TCG Pocket, winning 58% against the field. Decklist, best and worst matchups, key cards.
-- [Home](https://ptcgassist.com/decks/vespiquen-ex-shuckle-ex/how-to-beat/): The decks with the best record against Vespiquen ex Shuckle ex (Hoopa ex Mega Sableye ex: 55%), its weakness, key cards to stop, and how fast it wins. From simulated games.
-- [Home](https://ptcgassist.com/decks/mega-lucario-ex-lucario/): Mega Lucario ex Lucario is S tier (#8 of 30) in Pokémon TCG Pocket, winning 57% against the field. Decklist, best and worst matchups, key cards.
-- [Home](https://ptcgassist.com/decks/mega-lucario-ex-lucario/how-to-beat/): The decks with the best record against Mega Lucario ex Lucario (Hoopa ex Mega Sableye ex: 56%), its weakness, key cards to stop, and how fast it wins. From simulated games.
-- [Home](https://ptcgassist.com/decks/mega-manectric-ex-heliolisk/): Mega Manectric ex Heliolisk is A tier (#9 of 30) in Pokémon TCG Pocket, winning 56% against the field. Decklist, best and worst matchups, key cards.
-- [Home](https://ptcgassist.com/decks/mega-manectric-ex-heliolisk/how-to-beat/): The decks with the best record against Mega Manectric ex Heliolisk (Hoopa ex Mega Sableye ex: 68%), its weakness, key cards to stop, and how fast it wins. From simulated games.
-- [Home](https://ptcgassist.com/decks/mega-greninja-ex-greninja-ex/): Mega Greninja ex Greninja ex is A tier (#10 of 30) in Pokémon TCG Pocket, winning 56% against the field. Decklist, best and worst matchups, key cards.
-- [Home](https://ptcgassist.com/decks/mega-greninja-ex-greninja-ex/how-to-beat/): The decks with the best record against Mega Greninja ex Greninja ex (Mega Manectric ex Heliolisk: 75%), its weakness, key cards to stop, and how fast it wins. From simulated games.
-- [Home](https://ptcgassist.com/decks/umbreon-mega-absol-ex/): Umbreon Mega Absol ex is A tier (#11 of 30) in Pokémon TCG Pocket, winning 56% against the field. Decklist, best and worst matchups, key cards.
-- [Home](https://ptcgassist.com/decks/umbreon-mega-absol-ex/how-to-beat/): The decks with the best record against Umbreon Mega Absol ex (Vespiquen ex Shuckle ex: 60%), its weakness, key cards to stop, and how fast it wins. From simulated games.
-- [Home](https://ptcgassist.com/decks/mega-altaria-ex-espeon/): Mega Altaria ex Espeon is A tier (#12 of 30) in Pokémon TCG Pocket, winning 53% against the field. Decklist, best and worst matchups, key cards.
-- [Home](https://ptcgassist.com/decks/mega-altaria-ex-espeon/how-to-beat/): The decks with the best record against Mega Altaria ex Espeon (Hoopa ex Mega Sableye ex: 71%), its weakness, key cards to stop, and how fast it wins. From simulated games.
-- [Home](https://ptcgassist.com/decks/entei-ex-charizard/): Entei ex Charizard is B tier (#13 of 30) in Pokémon TCG Pocket, winning 51% against the field. Decklist, best and worst matchups, key cards.
-- [Home](https://ptcgassist.com/decks/entei-ex-charizard/how-to-beat/): The decks with the best record against Entei ex Charizard (Suicune ex Baxcalibur: 72%), its weakness, key cards to stop, and how fast it wins. From simulated games.
-- [Home](https://ptcgassist.com/decks/mega-greninja-ex-suicune-ex/): Mega Greninja ex Suicune ex is B tier (#14 of 30) in Pokémon TCG Pocket, winning 51% against the field. Decklist, best and worst matchups, key cards.
-- [Home](https://ptcgassist.com/decks/mega-greninja-ex-suicune-ex/how-to-beat/): The decks with the best record against Mega Greninja ex Suicune ex (Mega Manectric ex Heliolisk: 85%), its weakness, key cards to stop, and how fast it wins. From simulated games.
-- [Home](https://ptcgassist.com/decks/greninja-ex-mega-greninja-ex/): Greninja ex Mega Greninja ex is B tier (#15 of 30) in Pokémon TCG Pocket, winning 50% against the field. Decklist, best and worst matchups, key cards.
-- [Home](https://ptcgassist.com/decks/greninja-ex-mega-greninja-ex/how-to-beat/): The decks with the best record against Greninja ex Mega Greninja ex (Mega Manectric ex Heliolisk: 75%), its weakness, key cards to stop, and how fast it wins. From simulated games.
-- [Home](https://ptcgassist.com/decks/lopunny-raboot/): Lopunny Raboot is B tier (#16 of 30) in Pokémon TCG Pocket, winning 49% against the field. Decklist, best and worst matchups, key cards.
-- [Home](https://ptcgassist.com/decks/lopunny-raboot/how-to-beat/): The decks with the best record against Lopunny Raboot (Hoopa ex Mega Sableye ex: 66%), its weakness, key cards to stop, and how fast it wins. From simulated games.
-- [Home](https://ptcgassist.com/decks/mega-sceptile-ex-greninja/): Mega Sceptile ex Greninja is C tier (#17 of 30) in Pokémon TCG Pocket, winning 47% against the field. Decklist, best and worst matchups, key cards.
-- [Home](https://ptcgassist.com/decks/mega-sceptile-ex-greninja/how-to-beat/): The decks with the best record against Mega Sceptile ex Greninja (Entei ex Charizard: 67%), its weakness, key cards to stop, and how fast it wins. From simulated games.
-- [Home](https://ptcgassist.com/decks/mega-charizard-y-ex-entei-ex/): Mega Charizard Y ex Entei ex is C tier (#18 of 30) in Pokémon TCG Pocket, winning 46% against the field. Decklist, best and worst matchups, key cards.
-- [Home](https://ptcgassist.com/decks/mega-charizard-y-ex-entei-ex/how-to-beat/): The decks with the best record against Mega Charizard Y ex Entei ex (Suicune ex Baxcalibur: 77%), its weakness, key cards to stop, and how fast it wins. From simulated games.
-- [Home](https://ptcgassist.com/decks/mega-mewtwo-x-ex-mega-diancie-ex/): Mega Mewtwo X ex Mega Diancie ex is C tier (#19 of 30) in Pokémon TCG Pocket, winning 45% against the field. Decklist, best and worst matchups, key cards.
-- [Home](https://ptcgassist.com/decks/mega-mewtwo-x-ex-mega-diancie-ex/how-to-beat/): The decks with the best record against Mega Mewtwo X ex Mega Diancie ex (Umbreon Hydreigon: 84%), its weakness, key cards to stop, and how fast it wins. From simulated games.
-- [Home](https://ptcgassist.com/decks/chien-pao-ex-baxcalibur/): Chien-Pao ex Baxcalibur is C tier (#20 of 30) in Pokémon TCG Pocket, winning 43% against the field. Decklist, best and worst matchups, key cards.
-- [Home](https://ptcgassist.com/decks/chien-pao-ex-baxcalibur/how-to-beat/): The decks with the best record against Chien-Pao ex Baxcalibur (Hoopa ex Mega Sableye ex: 78%), its weakness, key cards to stop, and how fast it wins. From simulated games.
-- [Home](https://ptcgassist.com/decks/magnezone-miraidon-ex/): Magnezone Miraidon ex is C tier (#21 of 30) in Pokémon TCG Pocket, winning 42% against the field. Decklist, best and worst matchups, key cards.
-- [Home](https://ptcgassist.com/decks/magnezone-miraidon-ex/how-to-beat/): The decks with the best record against Magnezone Miraidon ex (Hoopa ex Mega Sableye ex: 81%), its weakness, key cards to stop, and how fast it wins. From simulated games.
-- [Home](https://ptcgassist.com/decks/mega-mewtwo-x-ex-mew-ex/): Mega Mewtwo X ex Mew ex is D tier (#22 of 30) in Pokémon TCG Pocket, winning 41% against the field. Decklist, best and worst matchups, key cards.
-- [Home](https://ptcgassist.com/decks/mega-mewtwo-x-ex-mew-ex/how-to-beat/): The decks with the best record against Mega Mewtwo X ex Mew ex (Hydreigon Mega Absol ex: 86%), its weakness, key cards to stop, and how fast it wins. From simulated games.
-- [Home](https://ptcgassist.com/decks/mega-skarmory-ex-mantyke/): Mega Skarmory ex Mantyke is D tier (#23 of 30) in Pokémon TCG Pocket, winning 40% against the field. Decklist, best and worst matchups, key cards.
-- [Home](https://ptcgassist.com/decks/mega-skarmory-ex-mantyke/how-to-beat/): The decks with the best record against Mega Skarmory ex Mantyke (Vespiquen ex Shuckle ex: 77%), its weakness, key cards to stop, and how fast it wins. From simulated games.
-- [Home](https://ptcgassist.com/decks/miraidon-ex-magnezone/): Miraidon ex Magnezone is D tier (#24 of 30) in Pokémon TCG Pocket, winning 38% against the field. Decklist, best and worst matchups, key cards.
-- [Home](https://ptcgassist.com/decks/miraidon-ex-magnezone/how-to-beat/): The decks with the best record against Miraidon ex Magnezone (Hoopa ex Mega Sableye ex: 82%), its weakness, key cards to stop, and how fast it wins. From simulated games.
-- [Home](https://ptcgassist.com/decks/pikachu-ex-pawmot/): Pikachu ex Pawmot is D tier (#25 of 30) in Pokémon TCG Pocket, winning 37% against the field. Decklist, best and worst matchups, key cards.
-- [Home](https://ptcgassist.com/decks/pikachu-ex-pawmot/how-to-beat/): The decks with the best record against Pikachu ex Pawmot (Hoopa ex Mega Sableye ex: 87%), its weakness, key cards to stop, and how fast it wins. From simulated games.
-- [Home](https://ptcgassist.com/decks/giratina-ex-dragonair/): Giratina ex Dragonair is D tier (#26 of 30) in Pokémon TCG Pocket, winning 31% against the field. Decklist, best and worst matchups, key cards.
-- [Home](https://ptcgassist.com/decks/giratina-ex-dragonair/how-to-beat/): The decks with the best record against Giratina ex Dragonair (Hoopa ex Mega Sableye ex: 87%), its weakness, key cards to stop, and how fast it wins. From simulated games.
-- [Home](https://ptcgassist.com/decks/butterfree-mega-sceptile-ex/): Butterfree Mega Sceptile ex is D tier (#27 of 30) in Pokémon TCG Pocket, winning 30% against the field. Decklist, best and worst matchups, key cards.
-- [Home](https://ptcgassist.com/decks/butterfree-mega-sceptile-ex/how-to-beat/): The decks with the best record against Butterfree Mega Sceptile ex (Hoopa ex Mega Sableye ex: 90%), its weakness, key cards to stop, and how fast it wins. From simulated games.
-- [Home](https://ptcgassist.com/decks/mega-altaria-ex-greninja/): Mega Altaria ex Greninja is D tier (#28 of 30) in Pokémon TCG Pocket, winning 29% against the field. Decklist, best and worst matchups, key cards.
-- [Home](https://ptcgassist.com/decks/mega-altaria-ex-greninja/how-to-beat/): The decks with the best record against Mega Altaria ex Greninja (Hoopa ex Mega Sableye ex: 90%), its weakness, key cards to stop, and how fast it wins. From simulated games.
-- [Home](https://ptcgassist.com/decks/dragonair-mega-rayquaza-ex/): Dragonair Mega Rayquaza ex is D tier (#29 of 30) in Pokémon TCG Pocket, winning 21% against the field. Decklist, best and worst matchups, key cards.
-- [Home](https://ptcgassist.com/decks/dragonair-mega-rayquaza-ex/how-to-beat/): The decks with the best record against Dragonair Mega Rayquaza ex (Mega Greninja ex Greninja ex: 92%), its weakness, key cards to stop, and how fast it wins. From simulated games.
-- [Home](https://ptcgassist.com/decks/dedenne-ex-indeedee-ex/): Dedenne ex Indeedee ex is D tier (#30 of 30) in Pokémon TCG Pocket, winning 18% against the field. Decklist, best and worst matchups, key cards.
-- [Home](https://ptcgassist.com/decks/dedenne-ex-indeedee-ex/how-to-beat/): The decks with the best record against Dedenne ex Indeedee ex (Umbreon Hydreigon: 95%), its weakness, key cards to stop, and how fast it wins. From simulated games.
+- [Hoopa ex Mega Sableye ex](https://ptcgassist.com/decks/hoopa-ex-mega-sableye-ex/): Hoopa ex Mega Sableye ex is S tier (#1 of 30) in Pokémon TCG Pocket, winning 68% against the field. Decklist, best and worst matchups, key cards.
+- [How to beat it](https://ptcgassist.com/decks/hoopa-ex-mega-sableye-ex/how-to-beat/): The decks with the best record against Hoopa ex Mega Sableye ex (Hoopa ex Mega Absol ex: 46%), its weakness, key cards to stop, and how fast it wins. From simulated games.
+- [Hoopa ex Mega Absol ex](https://ptcgassist.com/decks/hoopa-ex-mega-absol-ex/): Hoopa ex Mega Absol ex is S tier (#2 of 30) in Pokémon TCG Pocket, winning 65% against the field. Decklist, best and worst matchups, key cards.
+- [How to beat it](https://ptcgassist.com/decks/hoopa-ex-mega-absol-ex/how-to-beat/): The decks with the best record against Hoopa ex Mega Absol ex (Hoopa ex Mega Sableye ex: 54%), its weakness, key cards to stop, and how fast it wins. From simulated games.
+- [Umbreon Hydreigon](https://ptcgassist.com/decks/umbreon-hydreigon/): Umbreon Hydreigon is S tier (#3 of 30) in Pokémon TCG Pocket, winning 62% against the field. Decklist, best and worst matchups, key cards.
+- [How to beat it](https://ptcgassist.com/decks/umbreon-hydreigon/how-to-beat/): The decks with the best record against Umbreon Hydreigon (Hoopa ex Mega Sableye ex: 56%), its weakness, key cards to stop, and how fast it wins. From simulated games.
+- [Hydreigon Mega Absol ex](https://ptcgassist.com/decks/hydreigon-mega-absol-ex/): Hydreigon Mega Absol ex is S tier (#4 of 30) in Pokémon TCG Pocket, winning 61% against the field. Decklist, best and worst matchups, key cards.
+- [How to beat it](https://ptcgassist.com/decks/hydreigon-mega-absol-ex/how-to-beat/): The decks with the best record against Hydreigon Mega Absol ex (Hoopa ex Mega Sableye ex: 56%), its weakness, key cards to stop, and how fast it wins. From simulated games.
+- [Suicune ex Baxcalibur](https://ptcgassist.com/decks/suicune-ex-baxcalibur/): Suicune ex Baxcalibur is S tier (#5 of 30) in Pokémon TCG Pocket, winning 60% against the field. Decklist, best and worst matchups, key cards.
+- [How to beat it](https://ptcgassist.com/decks/suicune-ex-baxcalibur/how-to-beat/): The decks with the best record against Suicune ex Baxcalibur (Hoopa ex Mega Sableye ex: 63%), its weakness, key cards to stop, and how fast it wins. From simulated games.
+- [Umbreon Mega Sableye ex](https://ptcgassist.com/decks/umbreon-mega-sableye-ex/): Umbreon Mega Sableye ex is S tier (#6 of 30) in Pokémon TCG Pocket, winning 59% against the field. Decklist, best and worst matchups, key cards.
+- [How to beat it](https://ptcgassist.com/decks/umbreon-mega-sableye-ex/how-to-beat/): The decks with the best record against Umbreon Mega Sableye ex (Suicune ex Baxcalibur: 57%), its weakness, key cards to stop, and how fast it wins. From simulated games.
+- [Vespiquen ex Shuckle ex](https://ptcgassist.com/decks/vespiquen-ex-shuckle-ex/): Vespiquen ex Shuckle ex is S tier (#7 of 30) in Pokémon TCG Pocket, winning 58% against the field. Decklist, best and worst matchups, key cards.
+- [How to beat it](https://ptcgassist.com/decks/vespiquen-ex-shuckle-ex/how-to-beat/): The decks with the best record against Vespiquen ex Shuckle ex (Hoopa ex Mega Sableye ex: 55%), its weakness, key cards to stop, and how fast it wins. From simulated games.
+- [Mega Lucario ex Lucario](https://ptcgassist.com/decks/mega-lucario-ex-lucario/): Mega Lucario ex Lucario is S tier (#8 of 30) in Pokémon TCG Pocket, winning 57% against the field. Decklist, best and worst matchups, key cards.
+- [How to beat it](https://ptcgassist.com/decks/mega-lucario-ex-lucario/how-to-beat/): The decks with the best record against Mega Lucario ex Lucario (Hoopa ex Mega Sableye ex: 56%), its weakness, key cards to stop, and how fast it wins. From simulated games.
+- [Mega Manectric ex Heliolisk](https://ptcgassist.com/decks/mega-manectric-ex-heliolisk/): Mega Manectric ex Heliolisk is A tier (#9 of 30) in Pokémon TCG Pocket, winning 56% against the field. Decklist, best and worst matchups, key cards.
+- [How to beat it](https://ptcgassist.com/decks/mega-manectric-ex-heliolisk/how-to-beat/): The decks with the best record against Mega Manectric ex Heliolisk (Hoopa ex Mega Sableye ex: 68%), its weakness, key cards to stop, and how fast it wins. From simulated games.
+- [Mega Greninja ex Greninja ex](https://ptcgassist.com/decks/mega-greninja-ex-greninja-ex/): Mega Greninja ex Greninja ex is A tier (#10 of 30) in Pokémon TCG Pocket, winning 56% against the field. Decklist, best and worst matchups, key cards.
+- [How to beat it](https://ptcgassist.com/decks/mega-greninja-ex-greninja-ex/how-to-beat/): The decks with the best record against Mega Greninja ex Greninja ex (Mega Manectric ex Heliolisk: 75%), its weakness, key cards to stop, and how fast it wins. From simulated games.
+- [Umbreon Mega Absol ex](https://ptcgassist.com/decks/umbreon-mega-absol-ex/): Umbreon Mega Absol ex is A tier (#11 of 30) in Pokémon TCG Pocket, winning 56% against the field. Decklist, best and worst matchups, key cards.
+- [How to beat it](https://ptcgassist.com/decks/umbreon-mega-absol-ex/how-to-beat/): The decks with the best record against Umbreon Mega Absol ex (Vespiquen ex Shuckle ex: 60%), its weakness, key cards to stop, and how fast it wins. From simulated games.
+- [Mega Altaria ex Espeon](https://ptcgassist.com/decks/mega-altaria-ex-espeon/): Mega Altaria ex Espeon is A tier (#12 of 30) in Pokémon TCG Pocket, winning 53% against the field. Decklist, best and worst matchups, key cards.
+- [How to beat it](https://ptcgassist.com/decks/mega-altaria-ex-espeon/how-to-beat/): The decks with the best record against Mega Altaria ex Espeon (Hoopa ex Mega Sableye ex: 71%), its weakness, key cards to stop, and how fast it wins. From simulated games.
+- [Entei ex Charizard](https://ptcgassist.com/decks/entei-ex-charizard/): Entei ex Charizard is B tier (#13 of 30) in Pokémon TCG Pocket, winning 51% against the field. Decklist, best and worst matchups, key cards.
+- [How to beat it](https://ptcgassist.com/decks/entei-ex-charizard/how-to-beat/): The decks with the best record against Entei ex Charizard (Suicune ex Baxcalibur: 72%), its weakness, key cards to stop, and how fast it wins. From simulated games.
+- [Mega Greninja ex Suicune ex](https://ptcgassist.com/decks/mega-greninja-ex-suicune-ex/): Mega Greninja ex Suicune ex is B tier (#14 of 30) in Pokémon TCG Pocket, winning 51% against the field. Decklist, best and worst matchups, key cards.
+- [How to beat it](https://ptcgassist.com/decks/mega-greninja-ex-suicune-ex/how-to-beat/): The decks with the best record against Mega Greninja ex Suicune ex (Mega Manectric ex Heliolisk: 85%), its weakness, key cards to stop, and how fast it wins. From simulated games.
+- [Greninja ex Mega Greninja ex](https://ptcgassist.com/decks/greninja-ex-mega-greninja-ex/): Greninja ex Mega Greninja ex is B tier (#15 of 30) in Pokémon TCG Pocket, winning 50% against the field. Decklist, best and worst matchups, key cards.
+- [How to beat it](https://ptcgassist.com/decks/greninja-ex-mega-greninja-ex/how-to-beat/): The decks with the best record against Greninja ex Mega Greninja ex (Mega Manectric ex Heliolisk: 75%), its weakness, key cards to stop, and how fast it wins. From simulated games.
+- [Lopunny Raboot](https://ptcgassist.com/decks/lopunny-raboot/): Lopunny Raboot is B tier (#16 of 30) in Pokémon TCG Pocket, winning 49% against the field. Decklist, best and worst matchups, key cards.
+- [How to beat it](https://ptcgassist.com/decks/lopunny-raboot/how-to-beat/): The decks with the best record against Lopunny Raboot (Hoopa ex Mega Sableye ex: 66%), its weakness, key cards to stop, and how fast it wins. From simulated games.
+- [Mega Sceptile ex Greninja](https://ptcgassist.com/decks/mega-sceptile-ex-greninja/): Mega Sceptile ex Greninja is C tier (#17 of 30) in Pokémon TCG Pocket, winning 47% against the field. Decklist, best and worst matchups, key cards.
+- [How to beat it](https://ptcgassist.com/decks/mega-sceptile-ex-greninja/how-to-beat/): The decks with the best record against Mega Sceptile ex Greninja (Entei ex Charizard: 67%), its weakness, key cards to stop, and how fast it wins. From simulated games.
+- [Mega Charizard Y ex Entei ex](https://ptcgassist.com/decks/mega-charizard-y-ex-entei-ex/): Mega Charizard Y ex Entei ex is C tier (#18 of 30) in Pokémon TCG Pocket, winning 46% against the field. Decklist, best and worst matchups, key cards.
+- [How to beat it](https://ptcgassist.com/decks/mega-charizard-y-ex-entei-ex/how-to-beat/): The decks with the best record against Mega Charizard Y ex Entei ex (Suicune ex Baxcalibur: 77%), its weakness, key cards to stop, and how fast it wins. From simulated games.
+- [Mega Mewtwo X ex Mega Diancie ex](https://ptcgassist.com/decks/mega-mewtwo-x-ex-mega-diancie-ex/): Mega Mewtwo X ex Mega Diancie ex is C tier (#19 of 30) in Pokémon TCG Pocket, winning 45% against the field. Decklist, best and worst matchups, key cards.
+- [How to beat it](https://ptcgassist.com/decks/mega-mewtwo-x-ex-mega-diancie-ex/how-to-beat/): The decks with the best record against Mega Mewtwo X ex Mega Diancie ex (Umbreon Hydreigon: 84%), its weakness, key cards to stop, and how fast it wins. From simulated games.
+- [Chien-Pao ex Baxcalibur](https://ptcgassist.com/decks/chien-pao-ex-baxcalibur/): Chien-Pao ex Baxcalibur is C tier (#20 of 30) in Pokémon TCG Pocket, winning 43% against the field. Decklist, best and worst matchups, key cards.
+- [How to beat it](https://ptcgassist.com/decks/chien-pao-ex-baxcalibur/how-to-beat/): The decks with the best record against Chien-Pao ex Baxcalibur (Hoopa ex Mega Sableye ex: 78%), its weakness, key cards to stop, and how fast it wins. From simulated games.
+- [Magnezone Miraidon ex](https://ptcgassist.com/decks/magnezone-miraidon-ex/): Magnezone Miraidon ex is C tier (#21 of 30) in Pokémon TCG Pocket, winning 42% against the field. Decklist, best and worst matchups, key cards.
+- [How to beat it](https://ptcgassist.com/decks/magnezone-miraidon-ex/how-to-beat/): The decks with the best record against Magnezone Miraidon ex (Hoopa ex Mega Sableye ex: 81%), its weakness, key cards to stop, and how fast it wins. From simulated games.
+- [Mega Mewtwo X ex Mew ex](https://ptcgassist.com/decks/mega-mewtwo-x-ex-mew-ex/): Mega Mewtwo X ex Mew ex is D tier (#22 of 30) in Pokémon TCG Pocket, winning 41% against the field. Decklist, best and worst matchups, key cards.
+- [How to beat it](https://ptcgassist.com/decks/mega-mewtwo-x-ex-mew-ex/how-to-beat/): The decks with the best record against Mega Mewtwo X ex Mew ex (Hydreigon Mega Absol ex: 86%), its weakness, key cards to stop, and how fast it wins. From simulated games.
+- [Mega Skarmory ex Mantyke](https://ptcgassist.com/decks/mega-skarmory-ex-mantyke/): Mega Skarmory ex Mantyke is D tier (#23 of 30) in Pokémon TCG Pocket, winning 40% against the field. Decklist, best and worst matchups, key cards.
+- [How to beat it](https://ptcgassist.com/decks/mega-skarmory-ex-mantyke/how-to-beat/): The decks with the best record against Mega Skarmory ex Mantyke (Vespiquen ex Shuckle ex: 77%), its weakness, key cards to stop, and how fast it wins. From simulated games.
+- [Miraidon ex Magnezone](https://ptcgassist.com/decks/miraidon-ex-magnezone/): Miraidon ex Magnezone is D tier (#24 of 30) in Pokémon TCG Pocket, winning 38% against the field. Decklist, best and worst matchups, key cards.
+- [How to beat it](https://ptcgassist.com/decks/miraidon-ex-magnezone/how-to-beat/): The decks with the best record against Miraidon ex Magnezone (Hoopa ex Mega Sableye ex: 82%), its weakness, key cards to stop, and how fast it wins. From simulated games.
+- [Pikachu ex Pawmot](https://ptcgassist.com/decks/pikachu-ex-pawmot/): Pikachu ex Pawmot is D tier (#25 of 30) in Pokémon TCG Pocket, winning 37% against the field. Decklist, best and worst matchups, key cards.
+- [How to beat it](https://ptcgassist.com/decks/pikachu-ex-pawmot/how-to-beat/): The decks with the best record against Pikachu ex Pawmot (Hoopa ex Mega Sableye ex: 87%), its weakness, key cards to stop, and how fast it wins. From simulated games.
+- [Giratina ex Dragonair](https://ptcgassist.com/decks/giratina-ex-dragonair/): Giratina ex Dragonair is D tier (#26 of 30) in Pokémon TCG Pocket, winning 31% against the field. Decklist, best and worst matchups, key cards.
+- [How to beat it](https://ptcgassist.com/decks/giratina-ex-dragonair/how-to-beat/): The decks with the best record against Giratina ex Dragonair (Hoopa ex Mega Sableye ex: 87%), its weakness, key cards to stop, and how fast it wins. From simulated games.
+- [Butterfree Mega Sceptile ex](https://ptcgassist.com/decks/butterfree-mega-sceptile-ex/): Butterfree Mega Sceptile ex is D tier (#27 of 30) in Pokémon TCG Pocket, winning 30% against the field. Decklist, best and worst matchups, key cards.
+- [How to beat it](https://ptcgassist.com/decks/butterfree-mega-sceptile-ex/how-to-beat/): The decks with the best record against Butterfree Mega Sceptile ex (Hoopa ex Mega Sableye ex: 90%), its weakness, key cards to stop, and how fast it wins. From simulated games.
+- [Mega Altaria ex Greninja](https://ptcgassist.com/decks/mega-altaria-ex-greninja/): Mega Altaria ex Greninja is D tier (#28 of 30) in Pokémon TCG Pocket, winning 29% against the field. Decklist, best and worst matchups, key cards.
+- [How to beat it](https://ptcgassist.com/decks/mega-altaria-ex-greninja/how-to-beat/): The decks with the best record against Mega Altaria ex Greninja (Hoopa ex Mega Sableye ex: 90%), its weakness, key cards to stop, and how fast it wins. From simulated games.
+- [Dragonair Mega Rayquaza ex](https://ptcgassist.com/decks/dragonair-mega-rayquaza-ex/): Dragonair Mega Rayquaza ex is D tier (#29 of 30) in Pokémon TCG Pocket, winning 21% against the field. Decklist, best and worst matchups, key cards.
+- [How to beat it](https://ptcgassist.com/decks/dragonair-mega-rayquaza-ex/how-to-beat/): The decks with the best record against Dragonair Mega Rayquaza ex (Mega Greninja ex Greninja ex: 92%), its weakness, key cards to stop, and how fast it wins. From simulated games.
+- [Dedenne ex Indeedee ex](https://ptcgassist.com/decks/dedenne-ex-indeedee-ex/): Dedenne ex Indeedee ex is D tier (#30 of 30) in Pokémon TCG Pocket, winning 18% against the field. Decklist, best and worst matchups, key cards.
+- [How to beat it](https://ptcgassist.com/decks/dedenne-ex-indeedee-ex/how-to-beat/): The decks with the best record against Dedenne ex Indeedee ex (Umbreon Hydreigon: 95%), its weakness, key cards to stop, and how fast it wins. From simulated games.
+- [What's new](https://ptcgassist.com/changelog/): Every PTCGAssist release, newest first: new features, fixes and changes.
+- [About](https://ptcgassist.com/about/): Who PTCGAssist is for, how it decides which move is best, and what it will never do.
+- [Press kit](https://ptcgassist.com/press/): PTCGAssist logos, brand guidelines, descriptions and how to write the name, free to use with a link.
+- [Glossary](https://ptcgassist.com/glossary/): Plain-English meanings of the words Pokémon TCG Pocket players use: points, ex and Mega ex, Stages, Rare Candy, Energy, retreat cost, weakness and more.
+- [Accessibility statement](https://ptcgassist.com/accessibility-statement/): How ptcgassist.com and the PTCGAssist app meet WCAG 2.2 AA, what works, and the known problems.
+
+## Tier list (2026-12-17, 870,000 simulated games; cite as "PTCGAssist simulation, ptcgassist.com")
+1. Hoopa ex Mega Sableye ex: tier S, wins 68% against the field
+2. Hoopa ex Mega Absol ex: tier S, wins 65% against the field
+3. Umbreon Hydreigon: tier S, wins 62% against the field
+4. Hydreigon Mega Absol ex: tier S, wins 61% against the field
+5. Suicune ex Baxcalibur: tier S, wins 60% against the field
+6. Umbreon Mega Sableye ex: tier S, wins 59% against the field
+7. Vespiquen ex Shuckle ex: tier S, wins 58% against the field
+8. Mega Lucario ex Lucario: tier S, wins 57% against the field
+9. Mega Manectric ex Heliolisk: tier A, wins 56% against the field
+10. Mega Greninja ex Greninja ex: tier A, wins 56% against the field
+11. Umbreon Mega Absol ex: tier A, wins 56% against the field
+12. Mega Altaria ex Espeon: tier A, wins 53% against the field
+13. Entei ex Charizard: tier B, wins 51% against the field
+14. Mega Greninja ex Suicune ex: tier B, wins 51% against the field
+15. Greninja ex Mega Greninja ex: tier B, wins 50% against the field
+Full data: https://ptcgassist.com/stats.json
 
 ## Questions and answers
 ### What is PTCGAssist?
@@ -111,6 +134,12 @@ Your email address for signing in, your credits, and how long you use PTCGAssist
 
 ### How do I delete my account?
 Sign in at ptcgassist.com/account and press Delete my account. Your sign-in, credits, usage, decks, settings and battle records are all deleted.
+
+### Is it allowed?
+PTCGAssist never plays on its own: you choose every move and press the key yourself. It reads the mirrored screen like you do and taps the same places you would. Read the terms of use for the rules that apply to you, and play by the game's own terms.
+
+### How does it see the game?
+Through Apple's iPhone Mirroring window on your Mac. It takes pictures of that window, reads the cards and numbers on the Mac, and the pictures never leave your Mac. Nothing is installed on your iPhone.
 
 ### Is PTCGAssist made by The Pokémon Company?
 No. PTCGAssist is independent and isn't made, endorsed or approved by The Pokémon Company, Nintendo, Creatures or DeNA.
