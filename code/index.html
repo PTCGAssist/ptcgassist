@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Deck code · PTCGAssist</title>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<style>
+  :root { color-scheme: dark; }
+  body { margin: 0; min-height: 100vh; display: grid; place-items: center; background: #0d0f1e; color: #fff;
+         font: 16px/1.5 system-ui, -apple-system, "Segoe UI", sans-serif; }
+  main { max-width: 26rem; padding: 2rem 1.25rem; text-align: center; }
+  h1 { font-size: 1.4rem; margin: 0 0 1rem; }
+  img { width: min(80vw, 22rem); height: auto; background: #fff; padding: .75rem; border-radius: 1rem; }
+  p { color: rgba(255,255,255,.75); }
+  a { color: #f2c14e; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Deck code</h1>
+  <img id="qr" alt="Deck code to scan in Pokémon TCG Pocket" hidden>
+  <p id="how" hidden>Press and hold the code and choose <b>Save to Photos</b>. Then in Pokémon TCG Pocket open
+    <b>Decks</b>, tap <b>Build New</b>, <b>Scan Code</b>, then <b>Scan Saved Image</b>.</p>
+  <p id="none" hidden>This page shows a deck code made by <a href="/">PTCGAssist</a>. The link is missing its code.</p>
+</main>
+<script src="/code/qrcode.min.js"></script>
+<script>
+  // The deck code travels in the part of the address after #, so it never reaches any server.
+  var code = decodeURIComponent(location.hash.slice(1));
+  if (/^[A-Za-z0-9+/=_-]{8,400}$/.test(code)) {
+    code = code.replace(/-/g, "+").replace(/_/g, "/");
+    var qr = qrcode(0, "H"); qr.addData(code, "Byte"); qr.make();
+    var img = document.getElementById("qr");
+    img.src = qr.createDataURL(8, 32); img.hidden = false;
+    document.getElementById("how").hidden = false;
+  } else {
+    document.getElementById("none").hidden = false;
+  }
+</script>
+</body>
+</html>
