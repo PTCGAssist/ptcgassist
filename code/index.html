@@ -27,8 +27,9 @@
 </main>
 <script src="/code/qrcode.min.js"></script>
 <script>
-  // The deck code travels in the part of the address after #, so it never reaches any server.
-  var code = decodeURIComponent(location.hash.slice(1));
+  // The code comes after # (never sent to a server) or as ?c= (typed by PTCGAssist: some phone keyboard
+  // layouts can't type #). URL-safe letters - and _ stand for + and /.
+  var code = decodeURIComponent(location.hash.slice(1)) || new URLSearchParams(location.search).get("c") || "";
   if (/^[A-Za-z0-9+/=_-]{8,400}$/.test(code)) {
     code = code.replace(/-/g, "+").replace(/_/g, "/");
     var qr = qrcode(0, "H"); qr.addData(code, "Byte"); qr.make();
