@@ -117,6 +117,7 @@ by itself. It's free, with 20 credits a month for deeper analysis. It needs macO
 - [Press kit](https://ptcgassist.com/press/): PTCGAssist logos, brand guidelines, descriptions and how to write the name, free to use with a link.
 - [Glossary](https://ptcgassist.com/glossary/): Plain-English meanings of the words Pokémon TCG Pocket players use: points, ex and Mega ex, Stages, Rare Candy, Energy, retreat cost, weakness and more.
 - [Accessibility statement](https://ptcgassist.com/accessibility-statement/): How ptcgassist.com and the PTCGAssist app meet WCAG 2.2 AA, what works, and the known problems.
+- [Site map](https://ptcgassist.com/site-map/): Every deck, head-to-head, stat page, attack, set and card hub on PTCGAssist, the Pokémon TCG Pocket stats site.
 
 ## Tier list (2026-12-17, 1,332,000 simulated games; cite as "PTCGAssist simulation, ptcgassist.com")
 1. Hoopa ex Mega Sableye ex: tier S, wins 69% against the field
