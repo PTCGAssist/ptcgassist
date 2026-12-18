@@ -265,13 +265,72 @@
    "win_all": 69.6,
    "tier": "S",
    "games": 70896,
-   "first": 69.6,
-   "second": 68.1,
+   "wins": 49573,
+   "draw": {
+    "Hoopa ex": [
+     69418,
+     48506
+    ],
+    "Mega Sableye ex": [
+     64062,
+     44738
+    ],
+    "Darkrai ex": [
+     62907,
+     43720
+    ],
+    "Cyrus": [
+     62857,
+     43841
+    ],
+    "Professor's Research": [
+     55972,
+     39340
+    ],
+    "Serena's Choice": [
+     45799,
+     31958
+    ],
+    "Mars": [
+     46976,
+     32963
+    ],
+    "Pokémon Center Lady": [
+     46849,
+     33026
+    ],
+    "Lucky Ice Pop": [
+     62342,
+     44121
+    ],
+    "Poké Ball": [
+     61878,
+     43190
+    ],
+    "Field Blower": [
+     48508,
+     34133
+    ],
+    "Repel": [
+     47498,
+     32798
+    ],
+    "X Speed": [
+     47685,
+     32982
+    ],
+    "Deceptive Needle": [
+     64370,
+     45431
+    ]
+   },
+   "first": 60.8,
+   "second": 77.2,
    "win_turn": 5,
    "best": [
     {
-     "vs": "Lugia ex (new set)",
-     "slug": "lugia-ex-new-set",
+     "vs": "Lugia ex Entei ex",
+     "slug": "lugia-ex-entei-ex",
      "win": 93.8,
      "ci": 1.1,
      "games": 2000
@@ -307,8 +366,8 @@
    ],
    "worst": [
     {
-     "vs": "Mega Delphox ex (new set)",
-     "slug": "mega-delphox-ex-new-set",
+     "vs": "Mega Delphox ex Fuecoco ex",
+     "slug": "mega-delphox-ex-fuecoco-ex",
      "win": 43.7,
      "ci": 2.2,
      "games": 2000
@@ -344,8 +403,8 @@
    ],
    "matchups": [
     {
-     "vs": "Lugia ex (new set)",
-     "slug": "lugia-ex-new-set",
+     "vs": "Lugia ex Entei ex",
+     "slug": "lugia-ex-entei-ex",
      "win": 93.8,
      "ci": 1.1,
      "games": 2000
@@ -421,8 +480,8 @@
      "games": 2000
     },
     {
-     "vs": "Mega Eelektross ex (new set)",
-     "slug": "mega-eelektross-ex-new-set",
+     "vs": "Mega Eelektross ex Tapu Koko ex",
+     "slug": "mega-eelektross-ex-tapu-koko-ex",
      "win": 73.4,
      "ci": 1.9,
      "games": 2000
@@ -449,8 +508,8 @@
      "games": 2000
     },
     {
-     "vs": "Piplup ex (new set)",
-     "slug": "piplup-ex-new-set",
+     "vs": "Piplup ex Suicune ex",
+     "slug": "piplup-ex-suicune-ex",
      "win": 70.4,
      "ci": 2.0,
      "games": 2000
@@ -519,8 +578,8 @@
      "games": 2000
     },
     {
-     "vs": "Mega Starmie ex (new set)",
-     "slug": "mega-starmie-ex-new-set",
+     "vs": "Mega Starmie ex Suicune ex",
+     "slug": "mega-starmie-ex-suicune-ex",
      "win": 59.6,
      "ci": 2.2,
      "games": 2000
@@ -533,8 +592,8 @@
      "games": 2000
     },
     {
-     "vs": "Galarian Perrserker ex (new set)",
-     "slug": "galarian-perrserker-ex-new-set",
+     "vs": "Galarian Perrserker ex",
+     "slug": "galarian-perrserker-ex",
      "win": 58.6,
      "ci": 2.2,
      "games": 2000
@@ -589,8 +648,8 @@
      "games": 2000
     },
     {
-     "vs": "Mega Delphox ex (new set)",
-     "slug": "mega-delphox-ex-new-set",
+     "vs": "Mega Delphox ex Fuecoco ex",
+     "slug": "mega-delphox-ex-fuecoco-ex",
      "win": 43.7,
      "ci": 2.2,
      "games": 2000
@@ -943,13 +1002,72 @@
    "win_all": 64.4,
    "tier": "S",
    "games": 71860,
-   "first": 64.2,
-   "second": 64.4,
+   "wins": 46294,
+   "draw": {
+    "Hoopa ex": [
+     70087,
+     45212
+    ],
+    "Mega Absol ex": [
+     63938,
+     40984
+    ],
+    "Darkrai ex": [
+     63114,
+     40561
+    ],
+    "Cyrus": [
+     64848,
+     41877
+    ],
+    "Professor's Research": [
+     58643,
+     38044
+    ],
+    "Mars": [
+     50275,
+     32509
+    ],
+    "Copycat": [
+     46690,
+     29959
+    ],
+    "Pokémon Center Lady": [
+     49235,
+     32042
+    ],
+    "Poké Ball": [
+     62612,
+     40460
+    ],
+    "Lucky Ice Pop": [
+     63320,
+     41479
+    ],
+    "X Speed": [
+     48008,
+     30650
+    ],
+    "Repel": [
+     48110,
+     30740
+    ],
+    "Field Blower": [
+     49283,
+     32091
+    ],
+    "Deceptive Needle": [
+     65569,
+     43041
+    ]
+   },
+   "first": 55.7,
+   "second": 72.6,
    "win_turn": 6,
    "best": [
     {
-     "vs": "Lugia ex (new set)",
-     "slug": "lugia-ex-new-set",
+     "vs": "Lugia ex Entei ex",
+     "slug": "lugia-ex-entei-ex",
      "win": 91.2,
      "ci": 1.2,
      "games": 2000
@@ -985,8 +1103,8 @@
    ],
    "worst": [
     {
-     "vs": "Mega Delphox ex (new set)",
-     "slug": "mega-delphox-ex-new-set",
+     "vs": "Mega Delphox ex Fuecoco ex",
+     "slug": "mega-delphox-ex-fuecoco-ex",
      "win": 36.1,
      "ci": 2.1,
      "games": 2000
@@ -1013,8 +1131,8 @@
      "games": 2000
     },
     {
-     "vs": "Mega Starmie ex (new set)",
-     "slug": "mega-starmie-ex-new-set",
+     "vs": "Mega Starmie ex Suicune ex",
+     "slug": "mega-starmie-ex-suicune-ex",
      "win": 49.5,
      "ci": 2.2,
      "games": 2000
@@ -1022,8 +1140,8 @@
    ],
    "matchups": [
     {
-     "vs": "Lugia ex (new set)",
-     "slug": "lugia-ex-new-set",
+     "vs": "Lugia ex Entei ex",
+     "slug": "lugia-ex-entei-ex",
      "win": 91.2,
      "ci": 1.2,
      "games": 2000
@@ -1099,8 +1217,8 @@
      "games": 2000
     },
     {
-     "vs": "Mega Eelektross ex (new set)",
-     "slug": "mega-eelektross-ex-new-set",
+     "vs": "Mega Eelektross ex Tapu Koko ex",
+     "slug": "mega-eelektross-ex-tapu-koko-ex",
      "win": 70.3,
      "ci": 2.0,
      "games": 2000
@@ -1176,8 +1294,8 @@
      "games": 2000
     },
     {
-     "vs": "Piplup ex (new set)",
-     "slug": "piplup-ex-new-set",
+     "vs": "Piplup ex Suicune ex",
+     "slug": "piplup-ex-suicune-ex",
      "win": 56.9,
      "ci": 2.2,
      "games": 2000
@@ -1211,8 +1329,8 @@
      "games": 2000
     },
     {
-     "vs": "Galarian Perrserker ex (new set)",
-     "slug": "galarian-perrserker-ex-new-set",
+     "vs": "Galarian Perrserker ex",
+     "slug": "galarian-perrserker-ex",
      "win": 53.8,
      "ci": 2.2,
      "games": 2000
@@ -1239,8 +1357,8 @@
      "games": 2000
     },
     {
-     "vs": "Mega Starmie ex (new set)",
-     "slug": "mega-starmie-ex-new-set",
+     "vs": "Mega Starmie ex Suicune ex",
+     "slug": "mega-starmie-ex-suicune-ex",
      "win": 49.5,
      "ci": 2.2,
      "games": 2000
@@ -1267,8 +1385,8 @@
      "games": 2000
     },
     {
-     "vs": "Mega Delphox ex (new set)",
-     "slug": "mega-delphox-ex-new-set",
+     "vs": "Mega Delphox ex Fuecoco ex",
+     "slug": "mega-delphox-ex-fuecoco-ex",
      "win": 36.1,
      "ci": 2.1,
      "games": 2000
@@ -1600,8 +1718,59 @@
    "win_all": 65.7,
    "tier": "S",
    "games": 70602,
-   "first": 65.7,
-   "second": 63.8,
+   "wins": 46606,
+   "draw": {
+    "Eevee": [
+     63763,
+     42906
+    ],
+    "Umbreon": [
+     62436,
+     42204
+    ],
+    "Deino": [
+     63164,
+     42875
+    ],
+    "Hydreigon": [
+     62127,
+     42556
+    ],
+    "Mega Sableye ex": [
+     49347,
+     34125
+    ],
+    "Professor's Research": [
+     56183,
+     38426
+    ],
+    "Copycat": [
+     57465,
+     37748
+    ],
+    "Cyrus": [
+     44331,
+     29196
+    ],
+    "Serena's Choice": [
+     45227,
+     30993
+    ],
+    "Rare Candy": [
+     62167,
+     42641
+    ],
+    "X Speed": [
+     43876,
+     28361
+    ],
+    "Deceptive Needle": [
+     62574,
+     41749
+    ]
+   },
+   "first": 61.7,
+   "second": 68.4,
    "win_turn": 5,
    "best": [
     {
@@ -1612,8 +1781,8 @@
      "games": 2000
     },
     {
-     "vs": "Lugia ex (new set)",
-     "slug": "lugia-ex-new-set",
+     "vs": "Lugia ex Entei ex",
+     "slug": "lugia-ex-entei-ex",
      "win": 92.0,
      "ci": 1.2,
      "games": 2000
@@ -1686,8 +1855,8 @@
      "games": 2000
     },
     {
-     "vs": "Lugia ex (new set)",
-     "slug": "lugia-ex-new-set",
+     "vs": "Lugia ex Entei ex",
+     "slug": "lugia-ex-entei-ex",
      "win": 92.0,
      "ci": 1.2,
      "games": 2000
@@ -1714,8 +1883,8 @@
      "games": 2000
     },
     {
-     "vs": "Mega Eelektross ex (new set)",
-     "slug": "mega-eelektross-ex-new-set",
+     "vs": "Mega Eelektross ex Tapu Koko ex",
+     "slug": "mega-eelektross-ex-tapu-koko-ex",
      "win": 79.2,
      "ci": 1.8,
      "games": 2000
@@ -1749,8 +1918,8 @@
      "games": 2000
     },
     {
-     "vs": "Mega Starmie ex (new set)",
-     "slug": "mega-starmie-ex-new-set",
+     "vs": "Mega Starmie ex Suicune ex",
+     "slug": "mega-starmie-ex-suicune-ex",
      "win": 73.3,
      "ci": 1.9,
      "games": 2000
@@ -1763,8 +1932,8 @@
      "games": 2000
     },
     {
-     "vs": "Mega Delphox ex (new set)",
-     "slug": "mega-delphox-ex-new-set",
+     "vs": "Mega Delphox ex Fuecoco ex",
+     "slug": "mega-delphox-ex-fuecoco-ex",
      "win": 69.0,
      "ci": 2.0,
      "games": 2000
@@ -1791,8 +1960,8 @@
      "games": 2000
     },
     {
-     "vs": "Galarian Perrserker ex (new set)",
-     "slug": "galarian-perrserker-ex-new-set",
+     "vs": "Galarian Perrserker ex",
+     "slug": "galarian-perrserker-ex",
      "win": 65.2,
      "ci": 2.1,
      "games": 2000
@@ -1812,8 +1981,8 @@
      "games": 2000
     },
     {
-     "vs": "Piplup ex (new set)",
-     "slug": "piplup-ex-new-set",
+     "vs": "Piplup ex Suicune ex",
+     "slug": "piplup-ex-suicune-ex",
      "win": 62.7,
      "ci": 2.1,
      "games": 2000
@@ -2261,8 +2430,59 @@
    "win_all": 60.5,
    "tier": "S",
    "games": 71680,
-   "first": 60.4,
-   "second": 60.2,
+   "wins": 43425,
+   "draw": {
+    "Frigibax": [
+     71502,
+     43329
+    ],
+    "Baxcalibur": [
+     69874,
+     42746
+    ],
+    "Suicune ex": [
+     70716,
+     42995
+    ],
+    "Chien-Pao ex": [
+     67734,
+     40448
+    ],
+    "Professor's Research": [
+     64628,
+     39677
+    ],
+    "Serena's Choice": [
+     67732,
+     41158
+    ],
+    "Mars": [
+     59633,
+     35977
+    ],
+    "Poké Ball": [
+     68224,
+     41373
+    ],
+    "Rare Candy": [
+     69602,
+     42662
+    ],
+    "Red Card": [
+     60682,
+     36745
+    ],
+    "Eviolite": [
+     68776,
+     41685
+    ],
+    "Inflatable Boat": [
+     60905,
+     36492
+    ]
+   },
+   "first": 55.9,
+   "second": 64.4,
    "win_turn": 5,
    "best": [
     {
@@ -2273,8 +2493,8 @@
      "games": 2000
     },
     {
-     "vs": "Lugia ex (new set)",
-     "slug": "lugia-ex-new-set",
+     "vs": "Lugia ex Entei ex",
+     "slug": "lugia-ex-entei-ex",
      "win": 93.6,
      "ci": 1.1,
      "games": 2000
@@ -2317,15 +2537,15 @@
      "games": 2000
     },
     {
-     "vs": "Galarian Perrserker ex (new set)",
-     "slug": "galarian-perrserker-ex-new-set",
+     "vs": "Galarian Perrserker ex",
+     "slug": "galarian-perrserker-ex",
      "win": 37.6,
      "ci": 2.1,
      "games": 2000
     },
     {
-     "vs": "Mega Eelektross ex (new set)",
-     "slug": "mega-eelektross-ex-new-set",
+     "vs": "Mega Eelektross ex Tapu Koko ex",
+     "slug": "mega-eelektross-ex-tapu-koko-ex",
      "win": 40.9,
      "ci": 2.2,
      "games": 2000
@@ -2347,8 +2567,8 @@
      "games": 2000
     },
     {
-     "vs": "Lugia ex (new set)",
-     "slug": "lugia-ex-new-set",
+     "vs": "Lugia ex Entei ex",
+     "slug": "lugia-ex-entei-ex",
      "win": 93.6,
      "ci": 1.1,
      "games": 2000
@@ -2501,15 +2721,15 @@
      "games": 2000
     },
     {
-     "vs": "Mega Delphox ex (new set)",
-     "slug": "mega-delphox-ex-new-set",
+     "vs": "Mega Delphox ex Fuecoco ex",
+     "slug": "mega-delphox-ex-fuecoco-ex",
      "win": 51.2,
      "ci": 2.2,
      "games": 2000
     },
     {
-     "vs": "Piplup ex (new set)",
-     "slug": "piplup-ex-new-set",
+     "vs": "Piplup ex Suicune ex",
+     "slug": "piplup-ex-suicune-ex",
      "win": 50.3,
      "ci": 2.2,
      "games": 2000
@@ -2522,8 +2742,8 @@
      "games": 2000
     },
     {
-     "vs": "Mega Starmie ex (new set)",
-     "slug": "mega-starmie-ex-new-set",
+     "vs": "Mega Starmie ex Suicune ex",
+     "slug": "mega-starmie-ex-suicune-ex",
      "win": 49.5,
      "ci": 2.2,
      "games": 2000
@@ -2564,15 +2784,15 @@
      "games": 2000
     },
     {
-     "vs": "Mega Eelektross ex (new set)",
-     "slug": "mega-eelektross-ex-new-set",
+     "vs": "Mega Eelektross ex Tapu Koko ex",
+     "slug": "mega-eelektross-ex-tapu-koko-ex",
      "win": 40.9,
      "ci": 2.2,
      "games": 2000
     },
     {
-     "vs": "Galarian Perrserker ex (new set)",
-     "slug": "galarian-perrserker-ex-new-set",
+     "vs": "Galarian Perrserker ex",
+     "slug": "galarian-perrserker-ex",
      "win": 37.6,
      "ci": 2.1,
      "games": 2000
@@ -2931,13 +3151,68 @@
    "win_all": 65.4,
    "tier": "S",
    "games": 71903,
-   "first": 65.6,
-   "second": 65.1,
+   "wins": 47057,
+   "draw": {
+    "Deino": [
+     70679,
+     46704
+    ],
+    "Hydreigon": [
+     67033,
+     45480
+    ],
+    "Bombirdier": [
+     65397,
+     42986
+    ],
+    "Mega Absol ex": [
+     65778,
+     43413
+    ],
+    "Copycat": [
+     60920,
+     39958
+    ],
+    "Serena's Choice": [
+     64205,
+     42754
+    ],
+    "Cyrus": [
+     50998,
+     33429
+    ],
+    "Professor's Research": [
+     48627,
+     32799
+    ],
+    "Poké Ball": [
+     64010,
+     42755
+    ],
+    "Rare Candy": [
+     67001,
+     45407
+    ],
+    "Field Blower": [
+     54179,
+     35597
+    ],
+    "Deceptive Needle": [
+     66771,
+     44227
+    ],
+    "Hiking Trail": [
+     51416,
+     33978
+    ]
+   },
+   "first": 62.3,
+   "second": 68.3,
    "win_turn": 5,
    "best": [
     {
-     "vs": "Lugia ex (new set)",
-     "slug": "lugia-ex-new-set",
+     "vs": "Lugia ex Entei ex",
+     "slug": "lugia-ex-entei-ex",
      "win": 92.7,
      "ci": 1.1,
      "games": 2000
@@ -2957,8 +3232,8 @@
      "games": 2000
     },
     {
-     "vs": "Mega Eelektross ex (new set)",
-     "slug": "mega-eelektross-ex-new-set",
+     "vs": "Mega Eelektross ex Tapu Koko ex",
+     "slug": "mega-eelektross-ex-tapu-koko-ex",
      "win": 84.7,
      "ci": 1.6,
      "games": 2000
@@ -3010,8 +3285,8 @@
    ],
    "matchups": [
     {
-     "vs": "Lugia ex (new set)",
-     "slug": "lugia-ex-new-set",
+     "vs": "Lugia ex Entei ex",
+     "slug": "lugia-ex-entei-ex",
      "win": 92.7,
      "ci": 1.1,
      "games": 2000
@@ -3031,8 +3306,8 @@
      "games": 2000
     },
     {
-     "vs": "Mega Eelektross ex (new set)",
-     "slug": "mega-eelektross-ex-new-set",
+     "vs": "Mega Eelektross ex Tapu Koko ex",
+     "slug": "mega-eelektross-ex-tapu-koko-ex",
      "win": 84.7,
      "ci": 1.6,
      "games": 2000
@@ -3094,15 +3369,15 @@
      "games": 2000
     },
     {
-     "vs": "Mega Delphox ex (new set)",
-     "slug": "mega-delphox-ex-new-set",
+     "vs": "Mega Delphox ex Fuecoco ex",
+     "slug": "mega-delphox-ex-fuecoco-ex",
      "win": 71.2,
      "ci": 2.0,
      "games": 2000
     },
     {
-     "vs": "Mega Starmie ex (new set)",
-     "slug": "mega-starmie-ex-new-set",
+     "vs": "Mega Starmie ex Suicune ex",
+     "slug": "mega-starmie-ex-suicune-ex",
      "win": 69.2,
      "ci": 2.0,
      "games": 2000
@@ -3115,8 +3390,8 @@
      "games": 2000
     },
     {
-     "vs": "Galarian Perrserker ex (new set)",
-     "slug": "galarian-perrserker-ex-new-set",
+     "vs": "Galarian Perrserker ex",
+     "slug": "galarian-perrserker-ex",
      "win": 66.2,
      "ci": 2.1,
      "games": 2000
@@ -3164,8 +3439,8 @@
      "games": 2000
     },
     {
-     "vs": "Piplup ex (new set)",
-     "slug": "piplup-ex-new-set",
+     "vs": "Piplup ex Suicune ex",
+     "slug": "piplup-ex-suicune-ex",
      "win": 58.3,
      "ci": 2.2,
      "games": 2000
@@ -3652,8 +3927,75 @@
    "win_all": 61.2,
    "tier": "S",
    "games": 70702,
-   "first": 61.1,
-   "second": 59.5,
+   "wins": 43428,
+   "draw": {
+    "Eevee": [
+     68889,
+     42503
+    ],
+    "Umbreon": [
+     65329,
+     40907
+    ],
+    "Bombirdier": [
+     60327,
+     36442
+    ],
+    "Mega Absol ex": [
+     61206,
+     37087
+    ],
+    "Mega Sableye ex": [
+     61407,
+     37961
+    ],
+    "Professor's Research": [
+     58076,
+     36247
+    ],
+    "Copycat": [
+     45884,
+     28532
+    ],
+    "Sabrina": [
+     48446,
+     29620
+    ],
+    "Cyrus": [
+     49942,
+     31413
+    ],
+    "Pokémon Center Lady": [
+     49099,
+     30683
+    ],
+    "Serena's Choice": [
+     49073,
+     30652
+    ],
+    "Poké Ball": [
+     62473,
+     38652
+    ],
+    "Lucky Ice Pop": [
+     49161,
+     31132
+    ],
+    "Field Blower": [
+     50167,
+     31341
+    ],
+    "Repel": [
+     48992,
+     30076
+    ],
+    "Deceptive Needle": [
+     51685,
+     32734
+    ]
+   },
+   "first": 52.8,
+   "second": 68.4,
    "win_turn": 5,
    "best": [
     {
@@ -3664,8 +4006,8 @@
      "games": 2000
     },
     {
-     "vs": "Lugia ex (new set)",
-     "slug": "lugia-ex-new-set",
+     "vs": "Lugia ex Entei ex",
+     "slug": "lugia-ex-entei-ex",
      "win": 91.2,
      "ci": 1.2,
      "games": 2000
@@ -3738,8 +4080,8 @@
      "games": 2000
     },
     {
-     "vs": "Lugia ex (new set)",
-     "slug": "lugia-ex-new-set",
+     "vs": "Lugia ex Entei ex",
+     "slug": "lugia-ex-entei-ex",
      "win": 91.2,
      "ci": 1.2,
      "games": 2000
@@ -3801,8 +4143,8 @@
      "games": 2000
     },
     {
-     "vs": "Mega Eelektross ex (new set)",
-     "slug": "mega-eelektross-ex-new-set",
+     "vs": "Mega Eelektross ex Tapu Koko ex",
+     "slug": "mega-eelektross-ex-tapu-koko-ex",
      "win": 68.6,
      "ci": 2.0,
      "games": 2000
@@ -3892,8 +4234,8 @@
      "games": 2000
     },
     {
-     "vs": "Mega Delphox ex (new set)",
-     "slug": "mega-delphox-ex-new-set",
+     "vs": "Mega Delphox ex Fuecoco ex",
+     "slug": "mega-delphox-ex-fuecoco-ex",
      "win": 52.7,
      "ci": 2.2,
      "games": 2000
@@ -3927,22 +4269,22 @@
      "games": 2000
     },
     {
-     "vs": "Mega Starmie ex (new set)",
-     "slug": "mega-starmie-ex-new-set",
+     "vs": "Mega Starmie ex Suicune ex",
+     "slug": "mega-starmie-ex-suicune-ex",
      "win": 50.7,
      "ci": 2.2,
      "games": 2000
     },
     {
-     "vs": "Piplup ex (new set)",
-     "slug": "piplup-ex-new-set",
+     "vs": "Piplup ex Suicune ex",
+     "slug": "piplup-ex-suicune-ex",
      "win": 50.0,
      "ci": 2.2,
      "games": 2000
     },
     {
-     "vs": "Galarian Perrserker ex (new set)",
-     "slug": "galarian-perrserker-ex-new-set",
+     "vs": "Galarian Perrserker ex",
+     "slug": "galarian-perrserker-ex",
      "win": 49.8,
      "ci": 2.2,
      "games": 2000
@@ -4375,13 +4717,80 @@
    "win_all": 60.7,
    "tier": "S",
    "games": 71658,
-   "first": 60.7,
-   "second": 60.3,
+   "wins": 43557,
+   "draw": {
+    "Riolu": [
+     69641,
+     43531
+    ],
+    "Mega Lucario ex": [
+     67252,
+     42587
+    ],
+    "Lucario": [
+     53951,
+     33003
+    ],
+    "Hitmonlee": [
+     63696,
+     38683
+    ],
+    "Bonsly": [
+     65062,
+     39784
+    ],
+    "Professor's Research": [
+     59845,
+     37421
+    ],
+    "Copycat": [
+     48120,
+     29920
+    ],
+    "Cyrus": [
+     52922,
+     32905
+    ],
+    "Korrina": [
+     52308,
+     33175
+    ],
+    "Serena's Choice": [
+     51638,
+     32484
+    ],
+    "Poké Ball": [
+     63758,
+     39907
+    ],
+    "X Speed": [
+     52741,
+     32299
+    ],
+    "Lucky Ice Pop": [
+     52304,
+     32943
+    ],
+    "Field Blower": [
+     53614,
+     32977
+    ],
+    "Protective Poncho": [
+     54405,
+     33562
+    ],
+    "Arena of Antiquity": [
+     54761,
+     34154
+    ]
+   },
+   "first": 54.8,
+   "second": 66.6,
    "win_turn": 6,
    "best": [
     {
-     "vs": "Lugia ex (new set)",
-     "slug": "lugia-ex-new-set",
+     "vs": "Lugia ex Entei ex",
+     "slug": "lugia-ex-entei-ex",
      "win": 86.2,
      "ci": 1.5,
      "games": 2000
@@ -4394,8 +4803,8 @@
      "games": 2000
     },
     {
-     "vs": "Mega Eelektross ex (new set)",
-     "slug": "mega-eelektross-ex-new-set",
+     "vs": "Mega Eelektross ex Tapu Koko ex",
+     "slug": "mega-eelektross-ex-tapu-koko-ex",
      "win": 77.0,
      "ci": 1.8,
      "games": 2000
@@ -4417,8 +4826,8 @@
    ],
    "worst": [
     {
-     "vs": "Mega Delphox ex (new set)",
-     "slug": "mega-delphox-ex-new-set",
+     "vs": "Mega Delphox ex Fuecoco ex",
+     "slug": "mega-delphox-ex-fuecoco-ex",
      "win": 43.9,
      "ci": 2.2,
      "games": 2000
@@ -4431,8 +4840,8 @@
      "games": 2000
     },
     {
-     "vs": "Galarian Perrserker ex (new set)",
-     "slug": "galarian-perrserker-ex-new-set",
+     "vs": "Galarian Perrserker ex",
+     "slug": "galarian-perrserker-ex",
      "win": 44.5,
      "ci": 2.2,
      "games": 2000
@@ -4454,8 +4863,8 @@
    ],
    "matchups": [
     {
-     "vs": "Lugia ex (new set)",
-     "slug": "lugia-ex-new-set",
+     "vs": "Lugia ex Entei ex",
+     "slug": "lugia-ex-entei-ex",
      "win": 86.2,
      "ci": 1.5,
      "games": 2000
@@ -4468,8 +4877,8 @@
      "games": 2000
     },
     {
-     "vs": "Mega Eelektross ex (new set)",
-     "slug": "mega-eelektross-ex-new-set",
+     "vs": "Mega Eelektross ex Tapu Koko ex",
+     "slug": "mega-eelektross-ex-tapu-koko-ex",
      "win": 77.0,
      "ci": 1.8,
      "games": 2000
@@ -4566,8 +4975,8 @@
      "games": 2000
     },
     {
-     "vs": "Mega Starmie ex (new set)",
-     "slug": "mega-starmie-ex-new-set",
+     "vs": "Mega Starmie ex Suicune ex",
+     "slug": "mega-starmie-ex-suicune-ex",
      "win": 57.8,
      "ci": 2.2,
      "games": 2000
@@ -4608,8 +5017,8 @@
      "games": 2000
     },
     {
-     "vs": "Piplup ex (new set)",
-     "slug": "piplup-ex-new-set",
+     "vs": "Piplup ex Suicune ex",
+     "slug": "piplup-ex-suicune-ex",
      "win": 54.9,
      "ci": 2.2,
      "games": 2000
@@ -4685,8 +5094,8 @@
      "games": 2000
     },
     {
-     "vs": "Galarian Perrserker ex (new set)",
-     "slug": "galarian-perrserker-ex-new-set",
+     "vs": "Galarian Perrserker ex",
+     "slug": "galarian-perrserker-ex",
      "win": 44.5,
      "ci": 2.2,
      "games": 2000
@@ -4699,8 +5108,8 @@
      "games": 2000
     },
     {
-     "vs": "Mega Delphox ex (new set)",
-     "slug": "mega-delphox-ex-new-set",
+     "vs": "Mega Delphox ex Fuecoco ex",
+     "slug": "mega-delphox-ex-fuecoco-ex",
      "win": 43.9,
      "ci": 2.2,
      "games": 2000
@@ -5049,8 +5458,63 @@
    "win_all": 59.9,
    "tier": "A",
    "games": 71862,
-   "first": 59.9,
-   "second": 59.8,
+   "wins": 43075,
+   "draw": {
+    "Helioptile": [
+     70082,
+     42625
+    ],
+    "Heliolisk": [
+     70416,
+     42482
+    ],
+    "Electrike": [
+     63997,
+     41293
+    ],
+    "Mega Manectric ex": [
+     64453,
+     40747
+    ],
+    "Clemont": [
+     63871,
+     39066
+    ],
+    "Professor's Research": [
+     58360,
+     36966
+    ],
+    "Copycat": [
+     46985,
+     29281
+    ],
+    "Cyrus": [
+     50602,
+     31853
+    ],
+    "Sabrina": [
+     48889,
+     30167
+    ],
+    "Poké Ball": [
+     60399,
+     39087
+    ],
+    "Clemont's Backpack": [
+     69067,
+     41494
+    ],
+    "Elegant Cape": [
+     50273,
+     31952
+    ],
+    "Training Area": [
+     51560,
+     32751
+    ]
+   },
+   "first": 56.9,
+   "second": 62.0,
    "win_turn": 5,
    "best": [
     {
@@ -5061,15 +5525,15 @@
      "games": 2000
     },
     {
-     "vs": "Lugia ex (new set)",
-     "slug": "lugia-ex-new-set",
+     "vs": "Lugia ex Entei ex",
+     "slug": "lugia-ex-entei-ex",
      "win": 83.2,
      "ci": 1.6,
      "games": 2000
     },
     {
-     "vs": "Mega Starmie ex (new set)",
-     "slug": "mega-starmie-ex-new-set",
+     "vs": "Mega Starmie ex Suicune ex",
+     "slug": "mega-starmie-ex-suicune-ex",
      "win": 82.8,
      "ci": 1.7,
      "games": 2000
@@ -5135,15 +5599,15 @@
      "games": 2000
     },
     {
-     "vs": "Lugia ex (new set)",
-     "slug": "lugia-ex-new-set",
+     "vs": "Lugia ex Entei ex",
+     "slug": "lugia-ex-entei-ex",
      "win": 83.2,
      "ci": 1.6,
      "games": 2000
     },
     {
-     "vs": "Mega Starmie ex (new set)",
-     "slug": "mega-starmie-ex-new-set",
+     "vs": "Mega Starmie ex Suicune ex",
+     "slug": "mega-starmie-ex-suicune-ex",
      "win": 82.8,
      "ci": 1.7,
      "games": 2000
@@ -5191,8 +5655,8 @@
      "games": 2000
     },
     {
-     "vs": "Mega Eelektross ex (new set)",
-     "slug": "mega-eelektross-ex-new-set",
+     "vs": "Mega Eelektross ex Tapu Koko ex",
+     "slug": "mega-eelektross-ex-tapu-koko-ex",
      "win": 72.4,
      "ci": 2.0,
      "games": 2000
@@ -5219,8 +5683,8 @@
      "games": 2000
     },
     {
-     "vs": "Piplup ex (new set)",
-     "slug": "piplup-ex-new-set",
+     "vs": "Piplup ex Suicune ex",
+     "slug": "piplup-ex-suicune-ex",
      "win": 64.6,
      "ci": 2.1,
      "games": 2000
@@ -5254,8 +5718,8 @@
      "games": 2000
     },
     {
-     "vs": "Mega Delphox ex (new set)",
-     "slug": "mega-delphox-ex-new-set",
+     "vs": "Mega Delphox ex Fuecoco ex",
+     "slug": "mega-delphox-ex-fuecoco-ex",
      "win": 58.1,
      "ci": 2.2,
      "games": 2000
@@ -5303,8 +5767,8 @@
      "games": 2000
     },
     {
-     "vs": "Galarian Perrserker ex (new set)",
-     "slug": "galarian-perrserker-ex-new-set",
+     "vs": "Galarian Perrserker ex",
+     "slug": "galarian-perrserker-ex",
      "win": 49.5,
      "ci": 2.2,
      "games": 2000
@@ -5749,8 +6213,67 @@
    "win_all": 54.1,
    "tier": "A",
    "games": 71762,
-   "first": 54.6,
-   "second": 53.3,
+   "wins": 38838,
+   "draw": {
+    "Froakie": [
+     71694,
+     38827
+    ],
+    "Frogadier": [
+     69641,
+     37711
+    ],
+    "Greninja": [
+     68673,
+     37318
+    ],
+    "Mega Greninja ex": [
+     60613,
+     33061
+    ],
+    "Greninja ex": [
+     59382,
+     31846
+    ],
+    "Suicune ex": [
+     70740,
+     38565
+    ],
+    "Professor's Research": [
+     64849,
+     35522
+    ],
+    "Serena's Choice": [
+     59179,
+     32287
+    ],
+    "Cyrus": [
+     60351,
+     32741
+    ],
+    "Poké Ball": [
+     68215,
+     37243
+    ],
+    "Rare Candy": [
+     61428,
+     33648
+    ],
+    "Pokémon Communication": [
+     61533,
+     33474
+    ],
+    "Giant Cape": [
+     61199,
+     33500
+    ],
+    "Soothing Shore": [
+     61281,
+     33600
+    ]
+   },
+   "first": 48.2,
+   "second": 60.3,
    "win_turn": 5,
    "best": [
     {
@@ -5768,8 +6291,8 @@
      "games": 2000
     },
     {
-     "vs": "Lugia ex (new set)",
-     "slug": "lugia-ex-new-set",
+     "vs": "Lugia ex Entei ex",
+     "slug": "lugia-ex-entei-ex",
      "win": 85.6,
      "ci": 1.5,
      "games": 2000
@@ -5791,8 +6314,8 @@
    ],
    "worst": [
     {
-     "vs": "Mega Eelektross ex (new set)",
-     "slug": "mega-eelektross-ex-new-set",
+     "vs": "Mega Eelektross ex Tapu Koko ex",
+     "slug": "mega-eelektross-ex-tapu-koko-ex",
      "win": 20.5,
      "ci": 1.8,
      "games": 2000
@@ -5805,15 +6328,15 @@
      "games": 2000
     },
     {
-     "vs": "Galarian Perrserker ex (new set)",
-     "slug": "galarian-perrserker-ex-new-set",
+     "vs": "Galarian Perrserker ex",
+     "slug": "galarian-perrserker-ex",
      "win": 26.7,
      "ci": 1.9,
      "games": 2000
     },
     {
-     "vs": "Mega Starmie ex (new set)",
-     "slug": "mega-starmie-ex-new-set",
+     "vs": "Mega Starmie ex Suicune ex",
+     "slug": "mega-starmie-ex-suicune-ex",
      "win": 31.1,
      "ci": 2.0,
      "games": 2000
@@ -5842,8 +6365,8 @@
      "games": 2000
     },
     {
-     "vs": "Lugia ex (new set)",
-     "slug": "lugia-ex-new-set",
+     "vs": "Lugia ex Entei ex",
+     "slug": "lugia-ex-entei-ex",
      "win": 85.6,
      "ci": 1.5,
      "games": 2000
@@ -5961,8 +6484,8 @@
      "games": 2000
     },
     {
-     "vs": "Mega Delphox ex (new set)",
-     "slug": "mega-delphox-ex-new-set",
+     "vs": "Mega Delphox ex Fuecoco ex",
+     "slug": "mega-delphox-ex-fuecoco-ex",
      "win": 50.0,
      "ci": 2.2,
      "games": 2000
@@ -6017,8 +6540,8 @@
      "games": 2000
     },
     {
-     "vs": "Piplup ex (new set)",
-     "slug": "piplup-ex-new-set",
+     "vs": "Piplup ex Suicune ex",
+     "slug": "piplup-ex-suicune-ex",
      "win": 42.9,
      "ci": 2.2,
      "games": 2000
@@ -6052,15 +6575,15 @@
      "games": 2000
     },
     {
-     "vs": "Mega Starmie ex (new set)",
-     "slug": "mega-starmie-ex-new-set",
+     "vs": "Mega Starmie ex Suicune ex",
+     "slug": "mega-starmie-ex-suicune-ex",
      "win": 31.1,
      "ci": 2.0,
      "games": 2000
     },
     {
-     "vs": "Galarian Perrserker ex (new set)",
-     "slug": "galarian-perrserker-ex-new-set",
+     "vs": "Galarian Perrserker ex",
+     "slug": "galarian-perrserker-ex",
      "win": 26.7,
      "ci": 1.9,
      "games": 2000
@@ -6073,8 +6596,8 @@
      "games": 2000
     },
     {
-     "vs": "Mega Eelektross ex (new set)",
-     "slug": "mega-eelektross-ex-new-set",
+     "vs": "Mega Eelektross ex Tapu Koko ex",
+     "slug": "mega-eelektross-ex-tapu-koko-ex",
      "win": 20.5,
      "ci": 1.8,
      "games": 2000
@@ -6431,8 +6954,67 @@
    "win_all": 59.7,
    "tier": "A",
    "games": 71801,
-   "first": 59.8,
-   "second": 59.3,
+   "wins": 42885,
+   "draw": {
+    "Eevee": [
+     71399,
+     42710
+    ],
+    "Umbreon": [
+     65312,
+     41069
+    ],
+    "Mega Absol ex": [
+     63868,
+     39130
+    ],
+    "Copycat": [
+     57591,
+     34367
+    ],
+    "Serena's Choice": [
+     60179,
+     36682
+    ],
+    "Professor's Research": [
+     41677,
+     25915
+    ],
+    "Sabrina": [
+     43209,
+     25677
+    ],
+    "Cyrus": [
+     44487,
+     27364
+    ],
+    "Poké Ball": [
+     60314,
+     37117
+    ],
+    "X Speed": [
+     45684,
+     26978
+    ],
+    "Pokémon Communication": [
+     46073,
+     27439
+    ],
+    "Repel": [
+     46063,
+     27185
+    ],
+    "Field Blower": [
+     47107,
+     28479
+    ],
+    "Deceptive Needle": [
+     63203,
+     38207
+    ]
+   },
+   "first": 52.7,
+   "second": 66.1,
    "win_turn": 5,
    "best": [
     {
@@ -6443,8 +7025,8 @@
      "games": 2000
     },
     {
-     "vs": "Lugia ex (new set)",
-     "slug": "lugia-ex-new-set",
+     "vs": "Lugia ex Entei ex",
+     "slug": "lugia-ex-entei-ex",
      "win": 87.8,
      "ci": 1.4,
      "games": 2000
@@ -6517,8 +7099,8 @@
      "games": 2000
     },
     {
-     "vs": "Lugia ex (new set)",
-     "slug": "lugia-ex-new-set",
+     "vs": "Lugia ex Entei ex",
+     "slug": "lugia-ex-entei-ex",
      "win": 87.8,
      "ci": 1.4,
      "games": 2000
@@ -6566,8 +7148,8 @@
      "games": 2000
     },
     {
-     "vs": "Mega Eelektross ex (new set)",
-     "slug": "mega-eelektross-ex-new-set",
+     "vs": "Mega Eelektross ex Tapu Koko ex",
+     "slug": "mega-eelektross-ex-tapu-koko-ex",
      "win": 67.2,
      "ci": 2.1,
      "games": 2000
@@ -6587,8 +7169,8 @@
      "games": 2000
     },
     {
-     "vs": "Mega Starmie ex (new set)",
-     "slug": "mega-starmie-ex-new-set",
+     "vs": "Mega Starmie ex Suicune ex",
+     "slug": "mega-starmie-ex-suicune-ex",
      "win": 65.0,
      "ci": 2.1,
      "games": 2000
@@ -6608,8 +7190,8 @@
      "games": 2000
     },
     {
-     "vs": "Piplup ex (new set)",
-     "slug": "piplup-ex-new-set",
+     "vs": "Piplup ex Suicune ex",
+     "slug": "piplup-ex-suicune-ex",
      "win": 56.4,
      "ci": 2.2,
      "games": 2000
@@ -6664,15 +7246,15 @@
      "games": 2000
     },
     {
-     "vs": "Galarian Perrserker ex (new set)",
-     "slug": "galarian-perrserker-ex-new-set",
+     "vs": "Galarian Perrserker ex",
+     "slug": "galarian-perrserker-ex",
      "win": 55.0,
      "ci": 2.2,
      "games": 2000
     },
     {
-     "vs": "Mega Delphox ex (new set)",
-     "slug": "mega-delphox-ex-new-set",
+     "vs": "Mega Delphox ex Fuecoco ex",
+     "slug": "mega-delphox-ex-fuecoco-ex",
      "win": 54.9,
      "ci": 2.2,
      "games": 2000
@@ -6860,8 +7442,8 @@
    "code": "D5iaXpiaXpidTJidTJiWqJiXKpiXwJiWnpiWnpiWlJiXmJiY4pibgJiccJiccAUAMXQAMXQAWFIAWFIAMCoBBw=="
   },
   {
-   "name": "Mega Delphox ex (new set)",
-   "slug": "mega-delphox-ex-new-set",
+   "name": "Mega Delphox ex Fuecoco ex",
+   "slug": "mega-delphox-ex-fuecoco-ex",
    "source": "built",
    "energy": [
     "Fire"
@@ -7092,13 +7674,64 @@
    "win_all": 59.5,
    "tier": "A",
    "games": 71826,
-   "first": 59.4,
-   "second": 59.5,
+   "wins": 42778,
+   "draw": {
+    "Fennekin": [
+     69404,
+     41807
+    ],
+    "Braixen": [
+     66492,
+     40312
+    ],
+    "Mega Delphox ex": [
+     66489,
+     41600
+    ],
+    "Rare Candy": [
+     66095,
+     40159
+    ],
+    "Professor's Research": [
+     60403,
+     37508
+    ],
+    "Poké Ball": [
+     64125,
+     39886
+    ],
+    "Copycat": [
+     63509,
+     38580
+    ],
+    "Serena's Choice": [
+     64206,
+     39377
+    ],
+    "Cyrus": [
+     52131,
+     32805
+    ],
+    "Field Blower": [
+     66948,
+     40733
+    ],
+    "Fuecoco ex": [
+     69252,
+     42389
+    ],
+    "Lucky Ice Pop": [
+     53635,
+     33939
+    ]
+   },
+   "first": 51.8,
+   "second": 66.8,
    "win_turn": 6,
    "best": [
     {
-     "vs": "Lugia ex (new set)",
-     "slug": "lugia-ex-new-set",
+     "vs": "Lugia ex Entei ex",
+     "slug": "lugia-ex-entei-ex",
      "win": 90.9,
      "ci": 1.3,
      "games": 2000
@@ -7171,8 +7804,8 @@
    ],
    "matchups": [
     {
-     "vs": "Lugia ex (new set)",
-     "slug": "lugia-ex-new-set",
+     "vs": "Lugia ex Entei ex",
+     "slug": "lugia-ex-entei-ex",
      "win": 90.9,
      "ci": 1.3,
      "games": 2000
@@ -7227,8 +7860,8 @@
      "games": 2000
     },
     {
-     "vs": "Mega Starmie ex (new set)",
-     "slug": "mega-starmie-ex-new-set",
+     "vs": "Mega Starmie ex Suicune ex",
+     "slug": "mega-starmie-ex-suicune-ex",
      "win": 72.4,
      "ci": 2.0,
      "games": 2000
@@ -7241,8 +7874,8 @@
      "games": 2000
     },
     {
-     "vs": "Mega Eelektross ex (new set)",
-     "slug": "mega-eelektross-ex-new-set",
+     "vs": "Mega Eelektross ex Tapu Koko ex",
+     "slug": "mega-eelektross-ex-tapu-koko-ex",
      "win": 70.9,
      "ci": 2.0,
      "games": 2000
@@ -7255,8 +7888,8 @@
      "games": 2000
     },
     {
-     "vs": "Piplup ex (new set)",
-     "slug": "piplup-ex-new-set",
+     "vs": "Piplup ex Suicune ex",
+     "slug": "piplup-ex-suicune-ex",
      "win": 66.0,
      "ci": 2.1,
      "games": 2000
@@ -7367,8 +8000,8 @@
      "games": 2000
     },
     {
-     "vs": "Galarian Perrserker ex (new set)",
-     "slug": "galarian-perrserker-ex-new-set",
+     "vs": "Galarian Perrserker ex",
+     "slug": "galarian-perrserker-ex",
      "win": 46.2,
      "ci": 2.2,
      "games": 2000
@@ -7738,8 +8371,55 @@
    "win_all": 55.0,
    "tier": "A",
    "games": 71743,
-   "first": 54.9,
-   "second": 54.7,
+   "wins": 39479,
+   "draw": {
+    "Squirtle": [
+     71542,
+     39405
+    ],
+    "Blastoise": [
+     69602,
+     38846
+    ],
+    "Suicune ex": [
+     70641,
+     38868
+    ],
+    "Lugia ex": [
+     67590,
+     36572
+    ],
+    "Professor's Research": [
+     63699,
+     35596
+    ],
+    "Serena's Choice": [
+     67186,
+     37046
+    ],
+    "Blue's Provocation": [
+     57930,
+     31850
+    ],
+    "Silver Feather": [
+     68242,
+     37483
+    ],
+    "Rare Candy": [
+     69451,
+     38800
+    ],
+    "Elemental Switch": [
+     68766,
+     37858
+    ],
+    "Poké Ball": [
+     67829,
+     37390
+    ]
+   },
+   "first": 49.7,
+   "second": 60.7,
    "win_turn": 5,
    "best": [
     {
@@ -7750,8 +8430,8 @@
      "games": 2000
     },
     {
-     "vs": "Lugia ex (new set)",
-     "slug": "lugia-ex-new-set",
+     "vs": "Lugia ex Entei ex",
+     "slug": "lugia-ex-entei-ex",
      "win": 92.0,
      "ci": 1.2,
      "games": 2000
@@ -7808,8 +8488,8 @@
      "games": 2000
     },
     {
-     "vs": "Mega Eelektross ex (new set)",
-     "slug": "mega-eelektross-ex-new-set",
+     "vs": "Mega Eelektross ex Tapu Koko ex",
+     "slug": "mega-eelektross-ex-tapu-koko-ex",
      "win": 34.4,
      "ci": 2.1,
      "games": 2000
@@ -7824,8 +8504,8 @@
      "games": 2000
     },
     {
-     "vs": "Lugia ex (new set)",
-     "slug": "lugia-ex-new-set",
+     "vs": "Lugia ex Entei ex",
+     "slug": "lugia-ex-entei-ex",
      "win": 92.0,
      "ci": 1.2,
      "games": 2000
@@ -7964,8 +8644,8 @@
      "games": 2000
     },
     {
-     "vs": "Mega Delphox ex (new set)",
-     "slug": "mega-delphox-ex-new-set",
+     "vs": "Mega Delphox ex Fuecoco ex",
+     "slug": "mega-delphox-ex-fuecoco-ex",
      "win": 51.3,
      "ci": 2.2,
      "games": 2000
@@ -7978,8 +8658,8 @@
      "games": 2000
     },
     {
-     "vs": "Piplup ex (new set)",
-     "slug": "piplup-ex-new-set",
+     "vs": "Piplup ex Suicune ex",
+     "slug": "piplup-ex-suicune-ex",
      "win": 48.1,
      "ci": 2.2,
      "games": 2000
@@ -7999,15 +8679,15 @@
      "games": 2000
     },
     {
-     "vs": "Mega Starmie ex (new set)",
-     "slug": "mega-starmie-ex-new-set",
+     "vs": "Mega Starmie ex Suicune ex",
+     "slug": "mega-starmie-ex-suicune-ex",
      "win": 45.2,
      "ci": 2.2,
      "games": 2000
     },
     {
-     "vs": "Galarian Perrserker ex (new set)",
-     "slug": "galarian-perrserker-ex-new-set",
+     "vs": "Galarian Perrserker ex",
+     "slug": "galarian-perrserker-ex",
      "win": 45.1,
      "ci": 2.2,
      "games": 2000
@@ -8034,8 +8714,8 @@
      "games": 2000
     },
     {
-     "vs": "Mega Eelektross ex (new set)",
-     "slug": "mega-eelektross-ex-new-set",
+     "vs": "Mega Eelektross ex Tapu Koko ex",
+     "slug": "mega-eelektross-ex-tapu-koko-ex",
      "win": 34.4,
      "ci": 2.1,
      "games": 2000
@@ -8170,8 +8850,8 @@
    "code": "DZiWqJiWqJidTJidTJidQpidkpidkpiYYJiYYJiZRpiZRpiWnpiWngcAViwAViwAVkAAVkAAKKAAKKAAXSABAw=="
   },
   {
-   "name": "Piplup ex (new set)",
-   "slug": "piplup-ex-new-set",
+   "name": "Piplup ex Suicune ex",
+   "slug": "piplup-ex-suicune-ex",
    "source": "built",
    "energy": [
     "Water"
@@ -8392,13 +9072,64 @@
    "win_all": 52.9,
    "tier": "A",
    "games": 71806,
-   "first": 52.5,
-   "second": 53.1,
+   "wins": 38015,
+   "draw": {
+    "Piplup ex": [
+     68905,
+     36137
+    ],
+    "Suicune ex": [
+     70920,
+     37696
+    ],
+    "Darkrai": [
+     71380,
+     37768
+    ],
+    "Professor's Research": [
+     55838,
+     29036
+    ],
+    "Poké Ball": [
+     68327,
+     36137
+    ],
+    "Copycat": [
+     66697,
+     35006
+    ],
+    "Serena's Choice": [
+     67903,
+     35806
+    ],
+    "Cyrus": [
+     67745,
+     35607
+    ],
+    "Field Blower": [
+     69090,
+     36428
+    ],
+    "Deceptive Needle": [
+     68613,
+     35992
+    ],
+    "Lucky Ice Pop": [
+     59996,
+     31268
+    ],
+    "Eviolite": [
+     60866,
+     31975
+    ]
+   },
+   "first": 43.8,
+   "second": 61.3,
    "win_turn": 5,
    "best": [
     {
-     "vs": "Lugia ex (new set)",
-     "slug": "lugia-ex-new-set",
+     "vs": "Lugia ex Entei ex",
+     "slug": "lugia-ex-entei-ex",
      "win": 89.2,
      "ci": 1.4,
      "games": 2000
@@ -8434,15 +9165,15 @@
    ],
    "worst": [
     {
-     "vs": "Galarian Perrserker ex (new set)",
-     "slug": "galarian-perrserker-ex-new-set",
+     "vs": "Galarian Perrserker ex",
+     "slug": "galarian-perrserker-ex",
      "win": 14.5,
      "ci": 1.5,
      "games": 2000
     },
     {
-     "vs": "Mega Eelektross ex (new set)",
-     "slug": "mega-eelektross-ex-new-set",
+     "vs": "Mega Eelektross ex Tapu Koko ex",
+     "slug": "mega-eelektross-ex-tapu-koko-ex",
      "win": 14.5,
      "ci": 1.5,
      "games": 2000
@@ -8455,15 +9186,15 @@
      "games": 2000
     },
     {
-     "vs": "Mega Delphox ex (new set)",
-     "slug": "mega-delphox-ex-new-set",
+     "vs": "Mega Delphox ex Fuecoco ex",
+     "slug": "mega-delphox-ex-fuecoco-ex",
      "win": 34.1,
      "ci": 2.1,
      "games": 2000
     },
     {
-     "vs": "Mega Starmie ex (new set)",
-     "slug": "mega-starmie-ex-new-set",
+     "vs": "Mega Starmie ex Suicune ex",
+     "slug": "mega-starmie-ex-suicune-ex",
      "win": 34.9,
      "ci": 2.1,
      "games": 2000
@@ -8471,8 +9202,8 @@
    ],
    "matchups": [
     {
-     "vs": "Lugia ex (new set)",
-     "slug": "lugia-ex-new-set",
+     "vs": "Lugia ex Entei ex",
+     "slug": "lugia-ex-entei-ex",
      "win": 89.2,
      "ci": 1.4,
      "games": 2000
@@ -8688,15 +9419,15 @@
      "games": 2000
     },
     {
-     "vs": "Mega Starmie ex (new set)",
-     "slug": "mega-starmie-ex-new-set",
+     "vs": "Mega Starmie ex Suicune ex",
+     "slug": "mega-starmie-ex-suicune-ex",
      "win": 34.9,
      "ci": 2.1,
      "games": 2000
     },
     {
-     "vs": "Mega Delphox ex (new set)",
-     "slug": "mega-delphox-ex-new-set",
+     "vs": "Mega Delphox ex Fuecoco ex",
+     "slug": "mega-delphox-ex-fuecoco-ex",
      "win": 34.1,
      "ci": 2.1,
      "games": 2000
@@ -8709,15 +9440,15 @@
      "games": 2000
     },
     {
-     "vs": "Mega Eelektross ex (new set)",
-     "slug": "mega-eelektross-ex-new-set",
+     "vs": "Mega Eelektross ex Tapu Koko ex",
+     "slug": "mega-eelektross-ex-tapu-koko-ex",
      "win": 14.5,
      "ci": 1.5,
      "games": 2000
     },
     {
-     "vs": "Galarian Perrserker ex (new set)",
-     "slug": "galarian-perrserker-ex-new-set",
+     "vs": "Galarian Perrserker ex",
+     "slug": "galarian-perrserker-ex",
      "win": 14.5,
      "ci": 1.5,
      "games": 2000
@@ -9072,13 +9803,68 @@
    "win_all": 57.1,
    "tier": "A",
    "games": 71717,
-   "first": 57.3,
-   "second": 56.6,
+   "wins": 40997,
+   "draw": {
+    "Swablu": [
+     70501,
+     40317
+    ],
+    "Mega Altaria ex": [
+     62704,
+     36908
+    ],
+    "Eevee": [
+     70238,
+     40269
+    ],
+    "Espeon": [
+     68849,
+     39572
+    ],
+    "Darkrai": [
+     70465,
+     40351
+    ],
+    "Igglybuff": [
+     65645,
+     37064
+    ],
+    "Professor's Research": [
+     65691,
+     37809
+    ],
+    "Copycat": [
+     64884,
+     37276
+    ],
+    "Sabrina": [
+     58910,
+     32949
+    ],
+    "Poké Ball": [
+     68311,
+     39153
+    ],
+    "Field Blower": [
+     60278,
+     34144
+    ],
+    "Small Balloon": [
+     61194,
+     34654
+    ],
+    "Training Area": [
+     61291,
+     34915
+    ]
+   },
+   "first": 52.3,
+   "second": 61.8,
    "win_turn": 6,
    "best": [
     {
-     "vs": "Lugia ex (new set)",
-     "slug": "lugia-ex-new-set",
+     "vs": "Lugia ex Entei ex",
+     "slug": "lugia-ex-entei-ex",
      "win": 84.3,
      "ci": 1.6,
      "games": 2000
@@ -9151,8 +9937,8 @@
    ],
    "matchups": [
     {
-     "vs": "Lugia ex (new set)",
-     "slug": "lugia-ex-new-set",
+     "vs": "Lugia ex Entei ex",
+     "slug": "lugia-ex-entei-ex",
      "win": 84.3,
      "ci": 1.6,
      "games": 2000
@@ -9193,8 +9979,8 @@
      "games": 2000
     },
     {
-     "vs": "Mega Eelektross ex (new set)",
-     "slug": "mega-eelektross-ex-new-set",
+     "vs": "Mega Eelektross ex Tapu Koko ex",
+     "slug": "mega-eelektross-ex-tapu-koko-ex",
      "win": 71.9,
      "ci": 2.0,
      "games": 2000
@@ -9242,15 +10028,15 @@
      "games": 2000
     },
     {
-     "vs": "Galarian Perrserker ex (new set)",
-     "slug": "galarian-perrserker-ex-new-set",
+     "vs": "Galarian Perrserker ex",
+     "slug": "galarian-perrserker-ex",
      "win": 59.9,
      "ci": 2.1,
      "games": 2000
     },
     {
-     "vs": "Mega Delphox ex (new set)",
-     "slug": "mega-delphox-ex-new-set",
+     "vs": "Mega Delphox ex Fuecoco ex",
+     "slug": "mega-delphox-ex-fuecoco-ex",
      "win": 59.7,
      "ci": 2.1,
      "games": 2000
@@ -9263,8 +10049,8 @@
      "games": 2000
     },
     {
-     "vs": "Piplup ex (new set)",
-     "slug": "piplup-ex-new-set",
+     "vs": "Piplup ex Suicune ex",
+     "slug": "piplup-ex-suicune-ex",
      "win": 57.4,
      "ci": 2.2,
      "games": 2000
@@ -9319,8 +10105,8 @@
      "games": 2000
     },
     {
-     "vs": "Mega Starmie ex (new set)",
-     "slug": "mega-starmie-ex-new-set",
+     "vs": "Mega Starmie ex Suicune ex",
+     "slug": "mega-starmie-ex-suicune-ex",
      "win": 50.7,
      "ci": 2.2,
      "games": 2000
@@ -9733,8 +10519,59 @@
    "win_all": 56.6,
    "tier": "A",
    "games": 71810,
-   "first": 56.7,
-   "second": 56.3,
+   "wins": 40678,
+   "draw": {
+    "Charmander": [
+     71500,
+     40603
+    ],
+    "Charmeleon": [
+     69599,
+     39836
+    ],
+    "Charizard": [
+     69022,
+     39769
+    ],
+    "Entei ex": [
+     69130,
+     39978
+    ],
+    "Professor's Research": [
+     64757,
+     37214
+    ],
+    "Blue's Provocation": [
+     68368,
+     38763
+    ],
+    "Copycat": [
+     56554,
+     32081
+    ],
+    "Poké Ball": [
+     66726,
+     38437
+    ],
+    "Flame Patch": [
+     68492,
+     38774
+    ],
+    "Rare Candy": [
+     58734,
+     33357
+    ],
+    "Field Blower": [
+     59496,
+     33608
+    ],
+    "Rainbow Cave": [
+     59776,
+     33576
+    ]
+   },
+   "first": 54.1,
+   "second": 58.6,
    "win_turn": 5,
    "best": [
     {
@@ -9745,8 +10582,8 @@
      "games": 2000
     },
     {
-     "vs": "Lugia ex (new set)",
-     "slug": "lugia-ex-new-set",
+     "vs": "Lugia ex Entei ex",
+     "slug": "lugia-ex-entei-ex",
      "win": 91.1,
      "ci": 1.2,
      "games": 2000
@@ -9796,15 +10633,15 @@
      "games": 2000
     },
     {
-     "vs": "Piplup ex (new set)",
-     "slug": "piplup-ex-new-set",
+     "vs": "Piplup ex Suicune ex",
+     "slug": "piplup-ex-suicune-ex",
      "win": 37.2,
      "ci": 2.1,
      "games": 2000
     },
     {
-     "vs": "Mega Starmie ex (new set)",
-     "slug": "mega-starmie-ex-new-set",
+     "vs": "Mega Starmie ex Suicune ex",
+     "slug": "mega-starmie-ex-suicune-ex",
      "win": 37.3,
      "ci": 2.1,
      "games": 2000
@@ -9819,8 +10656,8 @@
      "games": 2000
     },
     {
-     "vs": "Lugia ex (new set)",
-     "slug": "lugia-ex-new-set",
+     "vs": "Lugia ex Entei ex",
+     "slug": "lugia-ex-entei-ex",
      "win": 91.1,
      "ci": 1.2,
      "games": 2000
@@ -9861,15 +10698,15 @@
      "games": 2000
     },
     {
-     "vs": "Galarian Perrserker ex (new set)",
-     "slug": "galarian-perrserker-ex-new-set",
+     "vs": "Galarian Perrserker ex",
+     "slug": "galarian-perrserker-ex",
      "win": 74.6,
      "ci": 1.9,
      "games": 2000
     },
     {
-     "vs": "Mega Eelektross ex (new set)",
-     "slug": "mega-eelektross-ex-new-set",
+     "vs": "Mega Eelektross ex Tapu Koko ex",
+     "slug": "mega-eelektross-ex-tapu-koko-ex",
      "win": 72.6,
      "ci": 2.0,
      "games": 2000
@@ -9931,8 +10768,8 @@
      "games": 2000
     },
     {
-     "vs": "Mega Delphox ex (new set)",
-     "slug": "mega-delphox-ex-new-set",
+     "vs": "Mega Delphox ex Fuecoco ex",
+     "slug": "mega-delphox-ex-fuecoco-ex",
      "win": 57.2,
      "ci": 2.2,
      "games": 2000
@@ -10029,15 +10866,15 @@
      "games": 2000
     },
     {
-     "vs": "Mega Starmie ex (new set)",
-     "slug": "mega-starmie-ex-new-set",
+     "vs": "Mega Starmie ex Suicune ex",
+     "slug": "mega-starmie-ex-suicune-ex",
      "win": 37.3,
      "ci": 2.1,
      "games": 2000
     },
     {
-     "vs": "Piplup ex (new set)",
-     "slug": "piplup-ex-new-set",
+     "vs": "Piplup ex Suicune ex",
+     "slug": "piplup-ex-suicune-ex",
      "win": 37.2,
      "ci": 2.1,
      "games": 2000
@@ -10165,8 +11002,8 @@
    "code": "DJiWqJiWqJidQpidQpiaXpiWnpiWnpiaDpiaDpiYYJibgJictggAPwIAPwIAPwwAPwwAVb4AVb4AJ+IAJ+IBAg=="
   },
   {
-   "name": "Mega Starmie ex (new set)",
-   "slug": "mega-starmie-ex-new-set",
+   "name": "Mega Starmie ex Suicune ex",
+   "slug": "mega-starmie-ex-suicune-ex",
    "source": "built",
    "energy": [
     "Water"
@@ -10371,13 +11208,60 @@
    "win_all": 52.6,
    "tier": "A",
    "games": 70965,
-   "first": 52.4,
-   "second": 51.3,
+   "wins": 37336,
+   "draw": {
+    "Staryu": [
+     70898,
+     37314
+    ],
+    "Mega Starmie ex": [
+     69831,
+     36741
+    ],
+    "Suicune ex": [
+     70000,
+     37058
+    ],
+    "Professor's Research": [
+     65747,
+     34596
+    ],
+    "Poké Ball": [
+     67885,
+     35855
+    ],
+    "Copycat": [
+     66933,
+     35093
+    ],
+    "Serena's Choice": [
+     67919,
+     35711
+    ],
+    "Cyrus": [
+     67578,
+     35385
+    ],
+    "Field Blower": [
+     61704,
+     32046
+    ],
+    "Deceptive Needle": [
+     60608,
+     31092
+    ],
+    "Lucky Ice Pop": [
+     68200,
+     36077
+    ]
+   },
+   "first": 42.9,
+   "second": 61.3,
    "win_turn": 5,
    "best": [
     {
-     "vs": "Lugia ex (new set)",
-     "slug": "lugia-ex-new-set",
+     "vs": "Lugia ex Entei ex",
+     "slug": "lugia-ex-entei-ex",
      "win": 88.5,
      "ci": 1.4,
      "games": 2000
@@ -10420,15 +11304,15 @@
      "games": 2000
     },
     {
-     "vs": "Galarian Perrserker ex (new set)",
-     "slug": "galarian-perrserker-ex-new-set",
+     "vs": "Galarian Perrserker ex",
+     "slug": "galarian-perrserker-ex",
      "win": 19.5,
      "ci": 1.7,
      "games": 2000
     },
     {
-     "vs": "Mega Eelektross ex (new set)",
-     "slug": "mega-eelektross-ex-new-set",
+     "vs": "Mega Eelektross ex Tapu Koko ex",
+     "slug": "mega-eelektross-ex-tapu-koko-ex",
      "win": 22.8,
      "ci": 1.8,
      "games": 2000
@@ -10441,8 +11325,8 @@
      "games": 2000
     },
     {
-     "vs": "Mega Delphox ex (new set)",
-     "slug": "mega-delphox-ex-new-set",
+     "vs": "Mega Delphox ex Fuecoco ex",
+     "slug": "mega-delphox-ex-fuecoco-ex",
      "win": 27.6,
      "ci": 2.0,
      "games": 2000
@@ -10450,8 +11334,8 @@
    ],
    "matchups": [
     {
-     "vs": "Lugia ex (new set)",
-     "slug": "lugia-ex-new-set",
+     "vs": "Lugia ex Entei ex",
+     "slug": "lugia-ex-entei-ex",
      "win": 88.5,
      "ci": 1.4,
      "games": 2000
@@ -10513,8 +11397,8 @@
      "games": 2000
     },
     {
-     "vs": "Piplup ex (new set)",
-     "slug": "piplup-ex-new-set",
+     "vs": "Piplup ex Suicune ex",
+     "slug": "piplup-ex-suicune-ex",
      "win": 65.1,
      "ci": 2.1,
      "games": 2000
@@ -10667,8 +11551,8 @@
      "games": 2000
     },
     {
-     "vs": "Mega Delphox ex (new set)",
-     "slug": "mega-delphox-ex-new-set",
+     "vs": "Mega Delphox ex Fuecoco ex",
+     "slug": "mega-delphox-ex-fuecoco-ex",
      "win": 27.6,
      "ci": 2.0,
      "games": 2000
@@ -10681,15 +11565,15 @@
      "games": 2000
     },
     {
-     "vs": "Mega Eelektross ex (new set)",
-     "slug": "mega-eelektross-ex-new-set",
+     "vs": "Mega Eelektross ex Tapu Koko ex",
+     "slug": "mega-eelektross-ex-tapu-koko-ex",
      "win": 22.8,
      "ci": 1.8,
      "games": 2000
     },
     {
-     "vs": "Galarian Perrserker ex (new set)",
-     "slug": "galarian-perrserker-ex-new-set",
+     "vs": "Galarian Perrserker ex",
+     "slug": "galarian-perrserker-ex",
      "win": 19.5,
      "ci": 1.7,
      "games": 2000
@@ -10797,8 +11681,8 @@
    "code": "DpiWqJiWqJiWnpiWnpiaXpiaXpidTJidTJiXwJiXwJibgJiccJiapJiapAYAWtwAWtwAWuYAWuYAKKAAKKABAw=="
   },
   {
-   "name": "Galarian Perrserker ex (new set)",
-   "slug": "galarian-perrserker-ex-new-set",
+   "name": "Galarian Perrserker ex",
+   "slug": "galarian-perrserker-ex",
    "source": "built",
    "energy": [
     "Metal"
@@ -10981,27 +11865,70 @@
    "win_all": 59.2,
    "tier": "A",
    "games": 71570,
-   "first": 58.9,
-   "second": 58.8,
+   "wins": 42377,
+   "draw": {
+    "Galarian Meowth": [
+     71570,
+     42377
+    ],
+    "Galarian Perrserker ex": [
+     65192,
+     42346
+    ],
+    "Professor's Research": [
+     59933,
+     37497
+    ],
+    "Poké Ball": [
+     64452,
+     39526
+    ],
+    "Copycat": [
+     63398,
+     38067
+    ],
+    "Serena's Choice": [
+     63892,
+     39279
+    ],
+    "Cyrus": [
+     66249,
+     40289
+    ],
+    "Field Blower": [
+     66599,
+     39960
+    ],
+    "Deceptive Needle": [
+     65654,
+     39082
+    ],
+    "Lucky Ice Pop": [
+     65552,
+     39796
+    ]
+   },
+   "first": 50.8,
+   "second": 68.0,
    "win_turn": 6,
    "best": [
     {
-     "vs": "Piplup ex (new set)",
-     "slug": "piplup-ex-new-set",
+     "vs": "Piplup ex Suicune ex",
+     "slug": "piplup-ex-suicune-ex",
      "win": 85.5,
      "ci": 1.5,
      "games": 2000
     },
     {
-     "vs": "Lugia ex (new set)",
-     "slug": "lugia-ex-new-set",
+     "vs": "Lugia ex Entei ex",
+     "slug": "lugia-ex-entei-ex",
      "win": 81.7,
      "ci": 1.7,
      "games": 2000
     },
     {
-     "vs": "Mega Starmie ex (new set)",
-     "slug": "mega-starmie-ex-new-set",
+     "vs": "Mega Starmie ex Suicune ex",
+     "slug": "mega-starmie-ex-suicune-ex",
      "win": 80.5,
      "ci": 1.7,
      "games": 2000
@@ -11060,22 +11987,22 @@
    ],
    "matchups": [
     {
-     "vs": "Piplup ex (new set)",
-     "slug": "piplup-ex-new-set",
+     "vs": "Piplup ex Suicune ex",
+     "slug": "piplup-ex-suicune-ex",
      "win": 85.5,
      "ci": 1.5,
      "games": 2000
     },
     {
-     "vs": "Lugia ex (new set)",
-     "slug": "lugia-ex-new-set",
+     "vs": "Lugia ex Entei ex",
+     "slug": "lugia-ex-entei-ex",
      "win": 81.7,
      "ci": 1.7,
      "games": 2000
     },
     {
-     "vs": "Mega Starmie ex (new set)",
-     "slug": "mega-starmie-ex-new-set",
+     "vs": "Mega Starmie ex Suicune ex",
+     "slug": "mega-starmie-ex-suicune-ex",
      "win": 80.5,
      "ci": 1.7,
      "games": 2000
@@ -11158,8 +12085,8 @@
      "games": 2000
     },
     {
-     "vs": "Mega Eelektross ex (new set)",
-     "slug": "mega-eelektross-ex-new-set",
+     "vs": "Mega Eelektross ex Tapu Koko ex",
+     "slug": "mega-eelektross-ex-tapu-koko-ex",
      "win": 67.2,
      "ci": 2.1,
      "games": 2000
@@ -11214,8 +12141,8 @@
      "games": 2000
     },
     {
-     "vs": "Mega Delphox ex (new set)",
-     "slug": "mega-delphox-ex-new-set",
+     "vs": "Mega Delphox ex Fuecoco ex",
+     "slug": "mega-delphox-ex-fuecoco-ex",
      "win": 53.8,
      "ci": 2.2,
      "games": 2000
@@ -11650,13 +12577,68 @@
    "win_all": 50.5,
    "tier": "B",
    "games": 71920,
-   "first": 50.5,
-   "second": 50.3,
+   "wins": 36294,
+   "draw": {
+    "Froakie": [
+     71834,
+     36282
+    ],
+    "Frogadier": [
+     69891,
+     35327
+    ],
+    "Greninja": [
+     69028,
+     34957
+    ],
+    "Mega Greninja ex": [
+     62012,
+     31484
+    ],
+    "Suicune ex": [
+     70735,
+     36067
+    ],
+    "Professor's Research": [
+     66164,
+     33601
+    ],
+    "Cyrus": [
+     68790,
+     34740
+    ],
+    "Serena's Choice": [
+     60717,
+     30675
+    ],
+    "May": [
+     62054,
+     31335
+    ],
+    "Copycat": [
+     58960,
+     29848
+    ],
+    "Poké Ball": [
+     68344,
+     34869
+    ],
+    "Rare Candy": [
+     62152,
+     31533
+    ],
+    "Inflatable Boat": [
+     62589,
+     31441
+    ]
+   },
+   "first": 45.1,
+   "second": 56.2,
    "win_turn": 5,
    "best": [
     {
-     "vs": "Lugia ex (new set)",
-     "slug": "lugia-ex-new-set",
+     "vs": "Lugia ex Entei ex",
+     "slug": "lugia-ex-entei-ex",
      "win": 91.0,
      "ci": 1.3,
      "games": 2000
@@ -11699,15 +12681,15 @@
      "games": 2000
     },
     {
-     "vs": "Mega Eelektross ex (new set)",
-     "slug": "mega-eelektross-ex-new-set",
+     "vs": "Mega Eelektross ex Tapu Koko ex",
+     "slug": "mega-eelektross-ex-tapu-koko-ex",
      "win": 19.9,
      "ci": 1.7,
      "games": 2000
     },
     {
-     "vs": "Galarian Perrserker ex (new set)",
-     "slug": "galarian-perrserker-ex-new-set",
+     "vs": "Galarian Perrserker ex",
+     "slug": "galarian-perrserker-ex",
      "win": 21.1,
      "ci": 1.8,
      "games": 2000
@@ -11729,8 +12711,8 @@
    ],
    "matchups": [
     {
-     "vs": "Lugia ex (new set)",
-     "slug": "lugia-ex-new-set",
+     "vs": "Lugia ex Entei ex",
+     "slug": "lugia-ex-entei-ex",
      "win": 91.0,
      "ci": 1.3,
      "games": 2000
@@ -11876,8 +12858,8 @@
      "games": 2000
     },
     {
-     "vs": "Piplup ex (new set)",
-     "slug": "piplup-ex-new-set",
+     "vs": "Piplup ex Suicune ex",
+     "slug": "piplup-ex-suicune-ex",
      "win": 45.0,
      "ci": 2.2,
      "games": 2000
@@ -11890,15 +12872,15 @@
      "games": 2000
     },
     {
-     "vs": "Mega Starmie ex (new set)",
-     "slug": "mega-starmie-ex-new-set",
+     "vs": "Mega Starmie ex Suicune ex",
+     "slug": "mega-starmie-ex-suicune-ex",
      "win": 41.7,
      "ci": 2.2,
      "games": 2000
     },
     {
-     "vs": "Mega Delphox ex (new set)",
-     "slug": "mega-delphox-ex-new-set",
+     "vs": "Mega Delphox ex Fuecoco ex",
+     "slug": "mega-delphox-ex-fuecoco-ex",
      "win": 41.0,
      "ci": 2.2,
      "games": 2000
@@ -11960,15 +12942,15 @@
      "games": 2000
     },
     {
-     "vs": "Galarian Perrserker ex (new set)",
-     "slug": "galarian-perrserker-ex-new-set",
+     "vs": "Galarian Perrserker ex",
+     "slug": "galarian-perrserker-ex",
      "win": 21.1,
      "ci": 1.8,
      "games": 2000
     },
     {
-     "vs": "Mega Eelektross ex (new set)",
-     "slug": "mega-eelektross-ex-new-set",
+     "vs": "Mega Eelektross ex Tapu Koko ex",
+     "slug": "mega-eelektross-ex-tapu-koko-ex",
      "win": 19.9,
      "ci": 1.7,
      "games": 2000
@@ -12366,8 +13348,71 @@
    "win_all": 50.1,
    "tier": "B",
    "games": 71764,
-   "first": 49.8,
-   "second": 50.2,
+   "wins": 35971,
+   "draw": {
+    "Froakie": [
+     71662,
+     35958
+    ],
+    "Frogadier": [
+     69294,
+     34761
+    ],
+    "Greninja": [
+     59997,
+     30608
+    ],
+    "Greninja ex": [
+     59043,
+     29493
+    ],
+    "Mega Greninja ex": [
+     60703,
+     31022
+    ],
+    "Suicune ex": [
+     70448,
+     35647
+    ],
+    "Professor's Research": [
+     64730,
+     32893
+    ],
+    "Cyrus": [
+     59669,
+     30142
+    ],
+    "Mars": [
+     59992,
+     30343
+    ],
+    "May": [
+     60386,
+     30292
+    ],
+    "Serena's Choice": [
+     58714,
+     29820
+    ],
+    "Poké Ball": [
+     67760,
+     34307
+    ],
+    "Rare Candy": [
+     60848,
+     30790
+    ],
+    "Field Blower": [
+     60979,
+     30626
+    ],
+    "Soothing Shore": [
+     60789,
+     30730
+    ]
+   },
+   "first": 43.0,
+   "second": 57.4,
    "win_turn": 6,
    "best": [
     {
@@ -12378,8 +13423,8 @@
      "games": 2000
     },
     {
-     "vs": "Lugia ex (new set)",
-     "slug": "lugia-ex-new-set",
+     "vs": "Lugia ex Entei ex",
+     "slug": "lugia-ex-entei-ex",
      "win": 83.6,
      "ci": 1.6,
      "games": 2000
@@ -12408,8 +13453,8 @@
    ],
    "worst": [
     {
-     "vs": "Mega Eelektross ex (new set)",
-     "slug": "mega-eelektross-ex-new-set",
+     "vs": "Mega Eelektross ex Tapu Koko ex",
+     "slug": "mega-eelektross-ex-tapu-koko-ex",
      "win": 15.7,
      "ci": 1.6,
      "games": 2000
@@ -12422,15 +13467,15 @@
      "games": 2000
     },
     {
-     "vs": "Galarian Perrserker ex (new set)",
-     "slug": "galarian-perrserker-ex-new-set",
+     "vs": "Galarian Perrserker ex",
+     "slug": "galarian-perrserker-ex",
      "win": 26.9,
      "ci": 1.9,
      "games": 2000
     },
     {
-     "vs": "Mega Starmie ex (new set)",
-     "slug": "mega-starmie-ex-new-set",
+     "vs": "Mega Starmie ex Suicune ex",
+     "slug": "mega-starmie-ex-suicune-ex",
      "win": 29.5,
      "ci": 2.0,
      "games": 2000
@@ -12452,8 +13497,8 @@
      "games": 2000
     },
     {
-     "vs": "Lugia ex (new set)",
-     "slug": "lugia-ex-new-set",
+     "vs": "Lugia ex Entei ex",
+     "slug": "lugia-ex-entei-ex",
      "win": 83.6,
      "ci": 1.6,
      "games": 2000
@@ -12557,8 +13602,8 @@
      "games": 2000
     },
     {
-     "vs": "Mega Delphox ex (new set)",
-     "slug": "mega-delphox-ex-new-set",
+     "vs": "Mega Delphox ex Fuecoco ex",
+     "slug": "mega-delphox-ex-fuecoco-ex",
      "win": 49.5,
      "ci": 2.2,
      "games": 2000
@@ -12613,8 +13658,8 @@
      "games": 2000
     },
     {
-     "vs": "Piplup ex (new set)",
-     "slug": "piplup-ex-new-set",
+     "vs": "Piplup ex Suicune ex",
+     "slug": "piplup-ex-suicune-ex",
      "win": 40.6,
      "ci": 2.2,
      "games": 2000
@@ -12669,15 +13714,15 @@
      "games": 2000
     },
     {
-     "vs": "Mega Starmie ex (new set)",
-     "slug": "mega-starmie-ex-new-set",
+     "vs": "Mega Starmie ex Suicune ex",
+     "slug": "mega-starmie-ex-suicune-ex",
      "win": 29.5,
      "ci": 2.0,
      "games": 2000
     },
     {
-     "vs": "Galarian Perrserker ex (new set)",
-     "slug": "galarian-perrserker-ex-new-set",
+     "vs": "Galarian Perrserker ex",
+     "slug": "galarian-perrserker-ex",
      "win": 26.9,
      "ci": 1.9,
      "games": 2000
@@ -12690,8 +13735,8 @@
      "games": 2000
     },
     {
-     "vs": "Mega Eelektross ex (new set)",
-     "slug": "mega-eelektross-ex-new-set",
+     "vs": "Mega Eelektross ex Tapu Koko ex",
+     "slug": "mega-eelektross-ex-tapu-koko-ex",
      "win": 15.7,
      "ci": 1.6,
      "games": 2000
@@ -13048,8 +14093,63 @@
    "win_all": 53.5,
    "tier": "B",
    "games": 71706,
-   "first": 53.3,
-   "second": 53.2,
+   "wins": 38357,
+   "draw": {
+    "Buneary": [
+     70126,
+     37901
+    ],
+    "Lopunny": [
+     69382,
+     37267
+    ],
+    "Scorbunny": [
+     70712,
+     38232
+    ],
+    "Raboot": [
+     70382,
+     37999
+    ],
+    "Marill": [
+     63571,
+     33916
+    ],
+    "Azumarill": [
+     61265,
+     32866
+    ],
+    "Professor's Research": [
+     61344,
+     32932
+    ],
+    "Sightseer": [
+     66155,
+     34985
+    ],
+    "Copycat": [
+     49314,
+     25944
+    ],
+    "Lisia": [
+     53402,
+     28130
+    ],
+    "Poké Ball": [
+     64395,
+     34589
+    ],
+    "X Speed": [
+     52189,
+     26386
+    ],
+    "Elegant Cape": [
+     53958,
+     27828
+    ]
+   },
+   "first": 54.2,
+   "second": 52.4,
    "win_turn": 5,
    "best": [
     {
@@ -13060,8 +14160,8 @@
      "games": 2000
     },
     {
-     "vs": "Lugia ex (new set)",
-     "slug": "lugia-ex-new-set",
+     "vs": "Lugia ex Entei ex",
+     "slug": "lugia-ex-entei-ex",
      "win": 82.4,
      "ci": 1.7,
      "games": 2000
@@ -13118,8 +14218,8 @@
      "games": 2000
     },
     {
-     "vs": "Piplup ex (new set)",
-     "slug": "piplup-ex-new-set",
+     "vs": "Piplup ex Suicune ex",
+     "slug": "piplup-ex-suicune-ex",
      "win": 38.0,
      "ci": 2.1,
      "games": 2000
@@ -13134,8 +14234,8 @@
      "games": 2000
     },
     {
-     "vs": "Lugia ex (new set)",
-     "slug": "lugia-ex-new-set",
+     "vs": "Lugia ex Entei ex",
+     "slug": "lugia-ex-entei-ex",
      "win": 82.4,
      "ci": 1.7,
      "games": 2000
@@ -13162,8 +14262,8 @@
      "games": 2000
     },
     {
-     "vs": "Galarian Perrserker ex (new set)",
-     "slug": "galarian-perrserker-ex-new-set",
+     "vs": "Galarian Perrserker ex",
+     "slug": "galarian-perrserker-ex",
      "win": 68.9,
      "ci": 2.0,
      "games": 2000
@@ -13190,8 +14290,8 @@
      "games": 2000
     },
     {
-     "vs": "Mega Eelektross ex (new set)",
-     "slug": "mega-eelektross-ex-new-set",
+     "vs": "Mega Eelektross ex Tapu Koko ex",
+     "slug": "mega-eelektross-ex-tapu-koko-ex",
      "win": 61.4,
      "ci": 2.1,
      "games": 2000
@@ -13246,8 +14346,8 @@
      "games": 2000
     },
     {
-     "vs": "Mega Delphox ex (new set)",
-     "slug": "mega-delphox-ex-new-set",
+     "vs": "Mega Delphox ex Fuecoco ex",
+     "slug": "mega-delphox-ex-fuecoco-ex",
      "win": 49.7,
      "ci": 2.2,
      "games": 2000
@@ -13267,8 +14367,8 @@
      "games": 2000
     },
     {
-     "vs": "Mega Starmie ex (new set)",
-     "slug": "mega-starmie-ex-new-set",
+     "vs": "Mega Starmie ex Suicune ex",
+     "slug": "mega-starmie-ex-suicune-ex",
      "win": 47.8,
      "ci": 2.2,
      "games": 2000
@@ -13344,8 +14444,8 @@
      "games": 2000
     },
     {
-     "vs": "Piplup ex (new set)",
-     "slug": "piplup-ex-new-set",
+     "vs": "Piplup ex Suicune ex",
+     "slug": "piplup-ex-suicune-ex",
      "win": 38.0,
      "ci": 2.1,
      "games": 2000
@@ -13755,8 +14855,67 @@
    "win_all": 51.2,
    "tier": "B",
    "games": 71849,
-   "first": 51.3,
-   "second": 50.9,
+   "wins": 36780,
+   "draw": {
+    "Treecko": [
+     71047,
+     36680
+    ],
+    "Grovyle": [
+     61258,
+     31347
+    ],
+    "Mega Sceptile ex": [
+     69430,
+     36376
+    ],
+    "Froakie": [
+     67100,
+     34137
+    ],
+    "Greninja": [
+     58798,
+     30905
+    ],
+    "Pheromosa": [
+     67494,
+     34336
+    ],
+    "Furfrou": [
+     67283,
+     34398
+    ],
+    "Serena's Choice": [
+     66904,
+     34594
+    ],
+    "Professor's Research": [
+     62844,
+     32871
+    ],
+    "Copycat": [
+     52492,
+     27735
+    ],
+    "Cyrus": [
+     57740,
+     29864
+    ],
+    "Poké Ball": [
+     67557,
+     34815
+    ],
+    "Rare Candy": [
+     68731,
+     35972
+    ],
+    "Small Balloon": [
+     60803,
+     31455
+    ]
+   },
+   "first": 47.2,
+   "second": 53.7,
    "win_turn": 6,
    "best": [
     {
@@ -13774,8 +14933,8 @@
      "games": 2000
     },
     {
-     "vs": "Lugia ex (new set)",
-     "slug": "lugia-ex-new-set",
+     "vs": "Lugia ex Entei ex",
+     "slug": "lugia-ex-entei-ex",
      "win": 73.2,
      "ci": 1.9,
      "games": 2000
@@ -13811,15 +14970,15 @@
      "games": 2000
     },
     {
-     "vs": "Galarian Perrserker ex (new set)",
-     "slug": "galarian-perrserker-ex-new-set",
+     "vs": "Galarian Perrserker ex",
+     "slug": "galarian-perrserker-ex",
      "win": 35.9,
      "ci": 2.1,
      "games": 2000
     },
     {
-     "vs": "Mega Delphox ex (new set)",
-     "slug": "mega-delphox-ex-new-set",
+     "vs": "Mega Delphox ex Fuecoco ex",
+     "slug": "mega-delphox-ex-fuecoco-ex",
      "win": 35.9,
      "ci": 2.1,
      "games": 2000
@@ -13848,8 +15007,8 @@
      "games": 2000
     },
     {
-     "vs": "Lugia ex (new set)",
-     "slug": "lugia-ex-new-set",
+     "vs": "Lugia ex Entei ex",
+     "slug": "lugia-ex-entei-ex",
      "win": 73.2,
      "ci": 1.9,
      "games": 2000
@@ -13890,8 +15049,8 @@
      "games": 2000
     },
     {
-     "vs": "Mega Eelektross ex (new set)",
-     "slug": "mega-eelektross-ex-new-set",
+     "vs": "Mega Eelektross ex Tapu Koko ex",
+     "slug": "mega-eelektross-ex-tapu-koko-ex",
      "win": 62.3,
      "ci": 2.1,
      "games": 2000
@@ -13967,8 +15126,8 @@
      "games": 2000
     },
     {
-     "vs": "Mega Starmie ex (new set)",
-     "slug": "mega-starmie-ex-new-set",
+     "vs": "Mega Starmie ex Suicune ex",
+     "slug": "mega-starmie-ex-suicune-ex",
      "win": 46.7,
      "ci": 2.2,
      "games": 2000
@@ -14002,8 +15161,8 @@
      "games": 2000
     },
     {
-     "vs": "Piplup ex (new set)",
-     "slug": "piplup-ex-new-set",
+     "vs": "Piplup ex Suicune ex",
+     "slug": "piplup-ex-suicune-ex",
      "win": 42.8,
      "ci": 2.2,
      "games": 2000
@@ -14058,15 +15217,15 @@
      "games": 2000
     },
     {
-     "vs": "Mega Delphox ex (new set)",
-     "slug": "mega-delphox-ex-new-set",
+     "vs": "Mega Delphox ex Fuecoco ex",
+     "slug": "mega-delphox-ex-fuecoco-ex",
      "win": 35.9,
      "ci": 2.1,
      "games": 2000
     },
     {
-     "vs": "Galarian Perrserker ex (new set)",
-     "slug": "galarian-perrserker-ex-new-set",
+     "vs": "Galarian Perrserker ex",
+     "slug": "galarian-perrserker-ex",
      "win": 35.9,
      "ci": 2.1,
      "games": 2000
@@ -14455,13 +15614,72 @@
    "win_all": 53.5,
    "tier": "B",
    "games": 70875,
-   "first": 53.3,
-   "second": 52.1,
+   "wins": 37969,
+   "draw": {
+    "Charmander": [
+     70793,
+     37951
+    ],
+    "Charmeleon": [
+     69913,
+     37799
+    ],
+    "Mega Charizard Y ex": [
+     55574,
+     30437
+    ],
+    "Charizard": [
+     55861,
+     31173
+    ],
+    "Entei ex": [
+     68563,
+     37285
+    ],
+    "Professor's Research": [
+     63227,
+     34143
+    ],
+    "Wally": [
+     57615,
+     31091
+    ],
+    "Serena's Choice": [
+     56497,
+     30363
+    ],
+    "Blue's Provocation": [
+     57332,
+     30631
+    ],
+    "May": [
+     57810,
+     30597
+    ],
+    "Poké Ball": [
+     65686,
+     35457
+    ],
+    "Flame Patch": [
+     67311,
+     35973
+    ],
+    "Repel": [
+     57004,
+     30283
+    ],
+    "Rainbow Cave": [
+     58148,
+     30709
+    ]
+   },
+   "first": 51.9,
+   "second": 52.6,
    "win_turn": 5,
    "best": [
     {
-     "vs": "Lugia ex (new set)",
-     "slug": "lugia-ex-new-set",
+     "vs": "Lugia ex Entei ex",
+     "slug": "lugia-ex-entei-ex",
      "win": 91.3,
      "ci": 1.2,
      "games": 2000
@@ -14488,8 +15706,8 @@
      "games": 2000
     },
     {
-     "vs": "Mega Eelektross ex (new set)",
-     "slug": "mega-eelektross-ex-new-set",
+     "vs": "Mega Eelektross ex Tapu Koko ex",
+     "slug": "mega-eelektross-ex-tapu-koko-ex",
      "win": 78.8,
      "ci": 1.8,
      "games": 2000
@@ -14534,8 +15752,8 @@
    ],
    "matchups": [
     {
-     "vs": "Lugia ex (new set)",
-     "slug": "lugia-ex-new-set",
+     "vs": "Lugia ex Entei ex",
+     "slug": "lugia-ex-entei-ex",
      "win": 91.3,
      "ci": 1.2,
      "games": 2000
@@ -14562,15 +15780,15 @@
      "games": 2000
     },
     {
-     "vs": "Mega Eelektross ex (new set)",
-     "slug": "mega-eelektross-ex-new-set",
+     "vs": "Mega Eelektross ex Tapu Koko ex",
+     "slug": "mega-eelektross-ex-tapu-koko-ex",
      "win": 78.8,
      "ci": 1.8,
      "games": 2000
     },
     {
-     "vs": "Galarian Perrserker ex (new set)",
-     "slug": "galarian-perrserker-ex-new-set",
+     "vs": "Galarian Perrserker ex",
+     "slug": "galarian-perrserker-ex",
      "win": 75.2,
      "ci": 1.9,
      "games": 2000
@@ -14625,8 +15843,8 @@
      "games": 2000
     },
     {
-     "vs": "Mega Delphox ex (new set)",
-     "slug": "mega-delphox-ex-new-set",
+     "vs": "Mega Delphox ex Fuecoco ex",
+     "slug": "mega-delphox-ex-fuecoco-ex",
      "win": 61.4,
      "ci": 2.1,
      "games": 2000
@@ -14667,8 +15885,8 @@
      "games": 2000
     },
     {
-     "vs": "Mega Starmie ex (new set)",
-     "slug": "mega-starmie-ex-new-set",
+     "vs": "Mega Starmie ex Suicune ex",
+     "slug": "mega-starmie-ex-suicune-ex",
      "win": 47.1,
      "ci": 2.2,
      "games": 2000
@@ -14730,8 +15948,8 @@
      "games": 2000
     },
     {
-     "vs": "Piplup ex (new set)",
-     "slug": "piplup-ex-new-set",
+     "vs": "Piplup ex Suicune ex",
+     "slug": "piplup-ex-suicune-ex",
      "win": 37.8,
      "ci": 2.1,
      "games": 2000
@@ -15143,8 +16361,67 @@
    "win_all": 46.3,
    "tier": "C",
    "games": 70040,
-   "first": 46.1,
-   "second": 43.8,
+   "wins": 32372,
+   "draw": {
+    "Carbink": [
+     69375,
+     32095
+    ],
+    "Mega Diancie ex": [
+     65413,
+     30264
+    ],
+    "Flutter Mane": [
+     63868,
+     28930
+    ],
+    "Mega Mewtwo X ex": [
+     65674,
+     30665
+    ],
+    "Professor's Research": [
+     60791,
+     28498
+    ],
+    "Serena's Choice": [
+     64452,
+     29980
+    ],
+    "Copycat": [
+     50301,
+     23455
+    ],
+    "Cyrus": [
+     53056,
+     24668
+    ],
+    "Pokémon Center Lady": [
+     53799,
+     25302
+    ],
+    "Sabrina": [
+     53079,
+     24349
+    ],
+    "Poké Ball": [
+     65142,
+     30276
+    ],
+    "Lucky Ice Pop": [
+     54806,
+     26030
+    ],
+    "Eviolite": [
+     65869,
+     31016
+    ],
+    "Peculiar Plaza": [
+     66748,
+     31201
+    ]
+   },
+   "first": 37.8,
+   "second": 51.8,
    "win_turn": 6,
    "best": [
     {
@@ -15162,8 +16439,8 @@
      "games": 2000
     },
     {
-     "vs": "Lugia ex (new set)",
-     "slug": "lugia-ex-new-set",
+     "vs": "Lugia ex Entei ex",
+     "slug": "lugia-ex-entei-ex",
      "win": 69.5,
      "ci": 2.0,
      "games": 2000
@@ -15199,8 +16476,8 @@
      "games": 2000
     },
     {
-     "vs": "Galarian Perrserker ex (new set)",
-     "slug": "galarian-perrserker-ex-new-set",
+     "vs": "Galarian Perrserker ex",
+     "slug": "galarian-perrserker-ex",
      "win": 21.7,
      "ci": 1.8,
      "games": 2000
@@ -15236,8 +16513,8 @@
      "games": 2000
     },
     {
-     "vs": "Lugia ex (new set)",
-     "slug": "lugia-ex-new-set",
+     "vs": "Lugia ex Entei ex",
+     "slug": "lugia-ex-entei-ex",
      "win": 69.5,
      "ci": 2.0,
      "games": 2000
@@ -15362,15 +16639,15 @@
      "games": 2000
     },
     {
-     "vs": "Mega Eelektross ex (new set)",
-     "slug": "mega-eelektross-ex-new-set",
+     "vs": "Mega Eelektross ex Tapu Koko ex",
+     "slug": "mega-eelektross-ex-tapu-koko-ex",
      "win": 43.6,
      "ci": 2.2,
      "games": 2000
     },
     {
-     "vs": "Piplup ex (new set)",
-     "slug": "piplup-ex-new-set",
+     "vs": "Piplup ex Suicune ex",
+     "slug": "piplup-ex-suicune-ex",
      "win": 39.6,
      "ci": 2.1,
      "games": 2000
@@ -15397,15 +16674,15 @@
      "games": 2000
     },
     {
-     "vs": "Mega Starmie ex (new set)",
-     "slug": "mega-starmie-ex-new-set",
+     "vs": "Mega Starmie ex Suicune ex",
+     "slug": "mega-starmie-ex-suicune-ex",
      "win": 35.9,
      "ci": 2.1,
      "games": 2000
     },
     {
-     "vs": "Mega Delphox ex (new set)",
-     "slug": "mega-delphox-ex-new-set",
+     "vs": "Mega Delphox ex Fuecoco ex",
+     "slug": "mega-delphox-ex-fuecoco-ex",
      "win": 35.6,
      "ci": 2.1,
      "games": 2000
@@ -15453,8 +16730,8 @@
      "games": 2000
     },
     {
-     "vs": "Galarian Perrserker ex (new set)",
-     "slug": "galarian-perrserker-ex-new-set",
+     "vs": "Galarian Perrserker ex",
+     "slug": "galarian-perrserker-ex",
      "win": 21.7,
      "ci": 1.8,
      "games": 2000
@@ -15785,8 +17062,55 @@
    "win_all": 45.7,
    "tier": "C",
    "games": 71699,
-   "first": 45.6,
-   "second": 45.4,
+   "wins": 32759,
+   "draw": {
+    "Frigibax": [
+     70992,
+     32661
+    ],
+    "Baxcalibur": [
+     69270,
+     32673
+    ],
+    "Chien-Pao ex": [
+     70794,
+     32540
+    ],
+    "Copycat": [
+     65158,
+     30508
+    ],
+    "Serena's Choice": [
+     67856,
+     31703
+    ],
+    "Rare Candy": [
+     68978,
+     32675
+    ],
+    "Poké Ball": [
+     67772,
+     31650
+    ],
+    "Lucky Ice Pop": [
+     61310,
+     29267
+    ],
+    "Field Blower": [
+     62762,
+     29661
+    ],
+    "Eviolite": [
+     68755,
+     31907
+    ],
+    "Hiking Trail": [
+     67328,
+     31315
+    ]
+   },
+   "first": 41.6,
+   "second": 49.3,
    "win_turn": 6,
    "best": [
     {
@@ -15797,8 +17121,8 @@
      "games": 2000
     },
     {
-     "vs": "Lugia ex (new set)",
-     "slug": "lugia-ex-new-set",
+     "vs": "Lugia ex Entei ex",
+     "slug": "lugia-ex-entei-ex",
      "win": 82.6,
      "ci": 1.7,
      "games": 2000
@@ -15848,15 +17172,15 @@
      "games": 2000
     },
     {
-     "vs": "Mega Starmie ex (new set)",
-     "slug": "mega-starmie-ex-new-set",
+     "vs": "Mega Starmie ex Suicune ex",
+     "slug": "mega-starmie-ex-suicune-ex",
      "win": 24.9,
      "ci": 1.9,
      "games": 2000
     },
     {
-     "vs": "Galarian Perrserker ex (new set)",
-     "slug": "galarian-perrserker-ex-new-set",
+     "vs": "Galarian Perrserker ex",
+     "slug": "galarian-perrserker-ex",
      "win": 27.4,
      "ci": 2.0,
      "games": 2000
@@ -15871,8 +17195,8 @@
      "games": 2000
     },
     {
-     "vs": "Lugia ex (new set)",
-     "slug": "lugia-ex-new-set",
+     "vs": "Lugia ex Entei ex",
+     "slug": "lugia-ex-entei-ex",
      "win": 82.6,
      "ci": 1.7,
      "games": 2000
@@ -15941,8 +17265,8 @@
      "games": 2000
     },
     {
-     "vs": "Mega Eelektross ex (new set)",
-     "slug": "mega-eelektross-ex-new-set",
+     "vs": "Mega Eelektross ex Tapu Koko ex",
+     "slug": "mega-eelektross-ex-tapu-koko-ex",
      "win": 51.9,
      "ci": 2.2,
      "games": 2000
@@ -15976,8 +17300,8 @@
      "games": 2000
     },
     {
-     "vs": "Piplup ex (new set)",
-     "slug": "piplup-ex-new-set",
+     "vs": "Piplup ex Suicune ex",
+     "slug": "piplup-ex-suicune-ex",
      "win": 41.4,
      "ci": 2.2,
      "games": 2000
@@ -16018,8 +17342,8 @@
      "games": 2000
     },
     {
-     "vs": "Mega Delphox ex (new set)",
-     "slug": "mega-delphox-ex-new-set",
+     "vs": "Mega Delphox ex Fuecoco ex",
+     "slug": "mega-delphox-ex-fuecoco-ex",
      "win": 35.6,
      "ci": 2.1,
      "games": 2000
@@ -16081,15 +17405,15 @@
      "games": 2000
     },
     {
-     "vs": "Galarian Perrserker ex (new set)",
-     "slug": "galarian-perrserker-ex-new-set",
+     "vs": "Galarian Perrserker ex",
+     "slug": "galarian-perrserker-ex",
      "win": 27.4,
      "ci": 2.0,
      "games": 2000
     },
     {
-     "vs": "Mega Starmie ex (new set)",
-     "slug": "mega-starmie-ex-new-set",
+     "vs": "Mega Starmie ex Suicune ex",
+     "slug": "mega-starmie-ex-suicune-ex",
      "win": 24.9,
      "ci": 1.9,
      "games": 2000
@@ -16477,8 +17801,67 @@
    "win_all": 45.6,
    "tier": "C",
    "games": 71771,
-   "first": 45.6,
-   "second": 45.3,
+   "wins": 32703,
+   "draw": {
+    "Magnemite": [
+     71317,
+     32643
+    ],
+    "Magneton": [
+     70500,
+     32492
+    ],
+    "Magnezone": [
+     68549,
+     31888
+    ],
+    "Oricorio": [
+     70638,
+     32487
+    ],
+    "Miraidon ex": [
+     66576,
+     30152
+    ],
+    "Professor's Research": [
+     65144,
+     30426
+    ],
+    "Serena's Choice": [
+     59462,
+     28104
+    ],
+    "Copycat": [
+     56896,
+     27109
+    ],
+    "Pokémon Center Lady": [
+     60712,
+     28775
+    ],
+    "Lisia": [
+     59461,
+     28268
+    ],
+    "Clemont": [
+     59328,
+     28466
+    ],
+    "Professor Turo": [
+     59175,
+     28388
+    ],
+    "Cyrus": [
+     60249,
+     29121
+    ],
+    "Poké Ball": [
+     67909,
+     31462
+    ]
+   },
+   "first": 42.1,
+   "second": 48.7,
    "win_turn": 7,
    "best": [
     {
@@ -16496,8 +17879,8 @@
      "games": 2000
     },
     {
-     "vs": "Lugia ex (new set)",
-     "slug": "lugia-ex-new-set",
+     "vs": "Lugia ex Entei ex",
+     "slug": "lugia-ex-entei-ex",
      "win": 71.6,
      "ci": 2.0,
      "games": 2000
@@ -16570,8 +17953,8 @@
      "games": 2000
     },
     {
-     "vs": "Lugia ex (new set)",
-     "slug": "lugia-ex-new-set",
+     "vs": "Lugia ex Entei ex",
+     "slug": "lugia-ex-entei-ex",
      "win": 71.6,
      "ci": 2.0,
      "games": 2000
@@ -16612,8 +17995,8 @@
      "games": 2000
     },
     {
-     "vs": "Mega Eelektross ex (new set)",
-     "slug": "mega-eelektross-ex-new-set",
+     "vs": "Mega Eelektross ex Tapu Koko ex",
+     "slug": "mega-eelektross-ex-tapu-koko-ex",
      "win": 54.0,
      "ci": 2.2,
      "games": 2000
@@ -16626,8 +18009,8 @@
      "games": 2000
     },
     {
-     "vs": "Mega Delphox ex (new set)",
-     "slug": "mega-delphox-ex-new-set",
+     "vs": "Mega Delphox ex Fuecoco ex",
+     "slug": "mega-delphox-ex-fuecoco-ex",
      "win": 49.8,
      "ci": 2.2,
      "games": 2000
@@ -16661,8 +18044,8 @@
      "games": 2000
     },
     {
-     "vs": "Mega Starmie ex (new set)",
-     "slug": "mega-starmie-ex-new-set",
+     "vs": "Mega Starmie ex Suicune ex",
+     "slug": "mega-starmie-ex-suicune-ex",
      "win": 46.1,
      "ci": 2.2,
      "games": 2000
@@ -16675,8 +18058,8 @@
      "games": 2000
     },
     {
-     "vs": "Piplup ex (new set)",
-     "slug": "piplup-ex-new-set",
+     "vs": "Piplup ex Suicune ex",
+     "slug": "piplup-ex-suicune-ex",
      "win": 45.1,
      "ci": 2.2,
      "games": 2000
@@ -16752,8 +18135,8 @@
      "games": 2000
     },
     {
-     "vs": "Galarian Perrserker ex (new set)",
-     "slug": "galarian-perrserker-ex-new-set",
+     "vs": "Galarian Perrserker ex",
+     "slug": "galarian-perrserker-ex",
      "win": 31.6,
      "ci": 2.0,
      "games": 2000
@@ -17155,13 +18538,68 @@
    "win_all": 46.3,
    "tier": "C",
    "games": 71619,
-   "first": 46.5,
-   "second": 45.5,
+   "wins": 33144,
+   "draw": {
+    "Combee": [
+     67141,
+     31878
+    ],
+    "Vespiquen ex": [
+     65406,
+     31835
+    ],
+    "Shuckle ex": [
+     64469,
+     30573
+    ],
+    "Teal Mask Ogerpon ex": [
+     53720,
+     24945
+    ],
+    "Copycat": [
+     59274,
+     27462
+    ],
+    "Professor's Research": [
+     46155,
+     21839
+    ],
+    "Cyrus": [
+     47385,
+     21610
+    ],
+    "Sabrina": [
+     47433,
+     21148
+    ],
+    "Serena's Choice": [
+     48955,
+     23098
+    ],
+    "X Speed": [
+     62510,
+     28299
+    ],
+    "Field Blower": [
+     49987,
+     23025
+    ],
+    "Leaf Cape": [
+     63765,
+     29881
+    ],
+    "Fragrant Forest": [
+     64071,
+     29497
+    ]
+   },
+   "first": 39.5,
+   "second": 52.3,
    "win_turn": 5,
    "best": [
     {
-     "vs": "Lugia ex (new set)",
-     "slug": "lugia-ex-new-set",
+     "vs": "Lugia ex Entei ex",
+     "slug": "lugia-ex-entei-ex",
      "win": 77.8,
      "ci": 1.8,
      "games": 2000
@@ -17197,8 +18635,8 @@
    ],
    "worst": [
     {
-     "vs": "Mega Delphox ex (new set)",
-     "slug": "mega-delphox-ex-new-set",
+     "vs": "Mega Delphox ex Fuecoco ex",
+     "slug": "mega-delphox-ex-fuecoco-ex",
      "win": 23.3,
      "ci": 1.9,
      "games": 2000
@@ -17218,8 +18656,8 @@
      "games": 2000
     },
     {
-     "vs": "Galarian Perrserker ex (new set)",
-     "slug": "galarian-perrserker-ex-new-set",
+     "vs": "Galarian Perrserker ex",
+     "slug": "galarian-perrserker-ex",
      "win": 29.0,
      "ci": 2.0,
      "games": 2000
@@ -17234,8 +18672,8 @@
    ],
    "matchups": [
     {
-     "vs": "Lugia ex (new set)",
-     "slug": "lugia-ex-new-set",
+     "vs": "Lugia ex Entei ex",
+     "slug": "lugia-ex-entei-ex",
      "win": 77.8,
      "ci": 1.8,
      "games": 2000
@@ -17283,15 +18721,15 @@
      "games": 2000
     },
     {
-     "vs": "Mega Eelektross ex (new set)",
-     "slug": "mega-eelektross-ex-new-set",
+     "vs": "Mega Eelektross ex Tapu Koko ex",
+     "slug": "mega-eelektross-ex-tapu-koko-ex",
      "win": 55.9,
      "ci": 2.2,
      "games": 2000
     },
     {
-     "vs": "Piplup ex (new set)",
-     "slug": "piplup-ex-new-set",
+     "vs": "Piplup ex Suicune ex",
+     "slug": "piplup-ex-suicune-ex",
      "win": 53.3,
      "ci": 2.2,
      "games": 2000
@@ -17339,8 +18777,8 @@
      "games": 2000
     },
     {
-     "vs": "Mega Starmie ex (new set)",
-     "slug": "mega-starmie-ex-new-set",
+     "vs": "Mega Starmie ex Suicune ex",
+     "slug": "mega-starmie-ex-suicune-ex",
      "win": 45.1,
      "ci": 2.2,
      "games": 2000
@@ -17458,8 +18896,8 @@
      "games": 2000
     },
     {
-     "vs": "Galarian Perrserker ex (new set)",
-     "slug": "galarian-perrserker-ex-new-set",
+     "vs": "Galarian Perrserker ex",
+     "slug": "galarian-perrserker-ex",
      "win": 29.0,
      "ci": 2.0,
      "games": 2000
@@ -17479,8 +18917,8 @@
      "games": 2000
     },
     {
-     "vs": "Mega Delphox ex (new set)",
-     "slug": "mega-delphox-ex-new-set",
+     "vs": "Mega Delphox ex Fuecoco ex",
+     "slug": "mega-delphox-ex-fuecoco-ex",
      "win": 23.3,
      "ci": 1.9,
      "games": 2000
@@ -17839,8 +19277,67 @@
    "win_all": 43.2,
    "tier": "D",
    "games": 71413,
-   "first": 43.3,
-   "second": 42.3,
+   "wins": 30824,
+   "draw": {
+    "Mew ex": [
+     69040,
+     29787
+    ],
+    "Mega Mewtwo X ex": [
+     70052,
+     30703
+    ],
+    "Flutter Mane": [
+     60529,
+     25157
+    ],
+    "Professor's Research": [
+     58672,
+     25849
+    ],
+    "Korrina": [
+     49818,
+     22777
+    ],
+    "Copycat": [
+     46601,
+     20668
+    ],
+    "Cyrus": [
+     49525,
+     21916
+    ],
+    "Sabrina": [
+     49604,
+     21605
+    ],
+    "Mars": [
+     51280,
+     22556
+    ],
+    "Poké Ball": [
+     62902,
+     27406
+    ],
+    "Field Blower": [
+     50313,
+     21821
+    ],
+    "Eviolite": [
+     63587,
+     28471
+    ],
+    "Peculiar Plaza": [
+     64659,
+     28433
+    ],
+    "Arena of Antiquity": [
+     51085,
+     22978
+    ]
+   },
+   "first": 34.8,
+   "second": 51.1,
    "win_turn": 5,
    "best": [
     {
@@ -18002,8 +19499,8 @@
      "games": 2000
     },
     {
-     "vs": "Lugia ex (new set)",
-     "slug": "lugia-ex-new-set",
+     "vs": "Lugia ex Entei ex",
+     "slug": "lugia-ex-entei-ex",
      "win": 54.6,
      "ci": 2.2,
      "games": 2000
@@ -18016,8 +19513,8 @@
      "games": 2000
     },
     {
-     "vs": "Mega Eelektross ex (new set)",
-     "slug": "mega-eelektross-ex-new-set",
+     "vs": "Mega Eelektross ex Tapu Koko ex",
+     "slug": "mega-eelektross-ex-tapu-koko-ex",
      "win": 45.6,
      "ci": 2.2,
      "games": 2000
@@ -18086,15 +19583,15 @@
      "games": 2000
     },
     {
-     "vs": "Mega Starmie ex (new set)",
-     "slug": "mega-starmie-ex-new-set",
+     "vs": "Mega Starmie ex Suicune ex",
+     "slug": "mega-starmie-ex-suicune-ex",
      "win": 34.2,
      "ci": 2.1,
      "games": 2000
     },
     {
-     "vs": "Piplup ex (new set)",
-     "slug": "piplup-ex-new-set",
+     "vs": "Piplup ex Suicune ex",
+     "slug": "piplup-ex-suicune-ex",
      "win": 32.9,
      "ci": 2.1,
      "games": 2000
@@ -18114,8 +19611,8 @@
      "games": 2000
     },
     {
-     "vs": "Galarian Perrserker ex (new set)",
-     "slug": "galarian-perrserker-ex-new-set",
+     "vs": "Galarian Perrserker ex",
+     "slug": "galarian-perrserker-ex",
      "win": 23.9,
      "ci": 1.9,
      "games": 2000
@@ -18128,8 +19625,8 @@
      "games": 2000
     },
     {
-     "vs": "Mega Delphox ex (new set)",
-     "slug": "mega-delphox-ex-new-set",
+     "vs": "Mega Delphox ex Fuecoco ex",
+     "slug": "mega-delphox-ex-fuecoco-ex",
      "win": 19.8,
      "ci": 1.7,
      "games": 2000
@@ -18503,8 +20000,63 @@
    "win_all": 43.1,
    "tier": "D",
    "games": 70694,
-   "first": 43.0,
-   "second": 41.3,
+   "wins": 30350,
+   "draw": {
+    "Mantyke": [
+     69500,
+     29958
+    ],
+    "Mega Skarmory ex": [
+     66283,
+     30253
+    ],
+    "Minior": [
+     62682,
+     26980
+    ],
+    "Professor's Research": [
+     60431,
+     26651
+    ],
+    "Will": [
+     64255,
+     27731
+    ],
+    "Copycat": [
+     61403,
+     26758
+    ],
+    "Serena": [
+     50948,
+     23352
+    ],
+    "Poké Ball": [
+     62855,
+     27758
+    ],
+    "Lucky Ice Pop": [
+     63938,
+     28155
+    ],
+    "X Speed": [
+     51219,
+     22249
+    ],
+    "Metal Core Barrier": [
+     64868,
+     28314
+    ],
+    "Steel Apron": [
+     53470,
+     23688
+    ],
+    "Soothing Shore": [
+     53009,
+     23387
+    ]
+   },
+   "first": 36.3,
+   "second": 47.9,
    "win_turn": 6,
    "best": [
     {
@@ -18515,8 +20067,8 @@
      "games": 2000
     },
     {
-     "vs": "Lugia ex (new set)",
-     "slug": "lugia-ex-new-set",
+     "vs": "Lugia ex Entei ex",
+     "slug": "lugia-ex-entei-ex",
      "win": 65.2,
      "ci": 2.1,
      "games": 2000
@@ -18536,8 +20088,8 @@
      "games": 2000
     },
     {
-     "vs": "Mega Eelektross ex (new set)",
-     "slug": "mega-eelektross-ex-new-set",
+     "vs": "Mega Eelektross ex Tapu Koko ex",
+     "slug": "mega-eelektross-ex-tapu-koko-ex",
      "win": 60.2,
      "ci": 2.1,
      "games": 2000
@@ -18545,8 +20097,8 @@
    ],
    "worst": [
     {
-     "vs": "Mega Delphox ex (new set)",
-     "slug": "mega-delphox-ex-new-set",
+     "vs": "Mega Delphox ex Fuecoco ex",
+     "slug": "mega-delphox-ex-fuecoco-ex",
      "win": 22.4,
      "ci": 1.8,
      "games": 2000
@@ -18573,8 +20125,8 @@
      "games": 2000
     },
     {
-     "vs": "Galarian Perrserker ex (new set)",
-     "slug": "galarian-perrserker-ex-new-set",
+     "vs": "Galarian Perrserker ex",
+     "slug": "galarian-perrserker-ex",
      "win": 28.5,
      "ci": 2.0,
      "games": 2000
@@ -18589,8 +20141,8 @@
      "games": 2000
     },
     {
-     "vs": "Lugia ex (new set)",
-     "slug": "lugia-ex-new-set",
+     "vs": "Lugia ex Entei ex",
+     "slug": "lugia-ex-entei-ex",
      "win": 65.2,
      "ci": 2.1,
      "games": 2000
@@ -18610,8 +20162,8 @@
      "games": 2000
     },
     {
-     "vs": "Mega Eelektross ex (new set)",
-     "slug": "mega-eelektross-ex-new-set",
+     "vs": "Mega Eelektross ex Tapu Koko ex",
+     "slug": "mega-eelektross-ex-tapu-koko-ex",
      "win": 60.2,
      "ci": 2.1,
      "games": 2000
@@ -18680,8 +20232,8 @@
      "games": 2000
     },
     {
-     "vs": "Mega Starmie ex (new set)",
-     "slug": "mega-starmie-ex-new-set",
+     "vs": "Mega Starmie ex Suicune ex",
+     "slug": "mega-starmie-ex-suicune-ex",
      "win": 43.4,
      "ci": 2.2,
      "games": 2000
@@ -18715,8 +20267,8 @@
      "games": 2000
     },
     {
-     "vs": "Piplup ex (new set)",
-     "slug": "piplup-ex-new-set",
+     "vs": "Piplup ex Suicune ex",
+     "slug": "piplup-ex-suicune-ex",
      "win": 39.3,
      "ci": 2.1,
      "games": 2000
@@ -18799,8 +20351,8 @@
      "games": 2000
     },
     {
-     "vs": "Galarian Perrserker ex (new set)",
-     "slug": "galarian-perrserker-ex-new-set",
+     "vs": "Galarian Perrserker ex",
+     "slug": "galarian-perrserker-ex",
      "win": 28.5,
      "ci": 2.0,
      "games": 2000
@@ -18827,8 +20379,8 @@
      "games": 2000
     },
     {
-     "vs": "Mega Delphox ex (new set)",
-     "slug": "mega-delphox-ex-new-set",
+     "vs": "Mega Delphox ex Fuecoco ex",
+     "slug": "mega-delphox-ex-fuecoco-ex",
      "win": 22.4,
      "ci": 1.8,
      "games": 2000
@@ -18932,8 +20484,8 @@
    "code": "EJiWqJiWqJiZeJiZeJiaXpiaXpiakJiWnpiWnpiapJiapJiWlJiawpiawpiZWpicrAQAKLQAKLQAWJgAUB4BCA=="
   },
   {
-   "name": "Mega Eelektross ex (new set)",
-   "slug": "mega-eelektross-ex-new-set",
+   "name": "Mega Eelektross ex Tapu Koko ex",
+   "slug": "mega-eelektross-ex-tapu-koko-ex",
    "source": "built",
    "energy": [
     "Lightning"
@@ -19149,13 +20701,60 @@
    "win_all": 47.9,
    "tier": "D",
    "games": 71870,
-   "first": 47.7,
-   "second": 47.9,
+   "wins": 34392,
+   "draw": {
+    "Tynamo": [
+     69494,
+     33602
+    ],
+    "Eelektrik": [
+     65494,
+     32219
+    ],
+    "Mega Eelektross ex": [
+     64998,
+     32816
+    ],
+    "Rare Candy": [
+     64997,
+     31634
+    ],
+    "Professor's Research": [
+     58624,
+     29447
+    ],
+    "Poké Ball": [
+     62843,
+     31452
+    ],
+    "Copycat": [
+     62332,
+     30288
+    ],
+    "Serena's Choice": [
+     62456,
+     30911
+    ],
+    "Cyrus": [
+     64314,
+     31817
+    ],
+    "Field Blower": [
+     65852,
+     32135
+    ],
+    "Tapu Koko ex": [
+     68501,
+     33883
+    ]
+   },
+   "first": 37.4,
+   "second": 58.9,
    "win_turn": 6,
    "best": [
     {
-     "vs": "Piplup ex (new set)",
-     "slug": "piplup-ex-new-set",
+     "vs": "Piplup ex Suicune ex",
+     "slug": "piplup-ex-suicune-ex",
      "win": 85.5,
      "ci": 1.5,
      "games": 2000
@@ -19168,8 +20767,8 @@
      "games": 2000
     },
     {
-     "vs": "Lugia ex (new set)",
-     "slug": "lugia-ex-new-set",
+     "vs": "Lugia ex Entei ex",
+     "slug": "lugia-ex-entei-ex",
      "win": 80.4,
      "ci": 1.7,
      "games": 2000
@@ -19228,8 +20827,8 @@
    ],
    "matchups": [
     {
-     "vs": "Piplup ex (new set)",
-     "slug": "piplup-ex-new-set",
+     "vs": "Piplup ex Suicune ex",
+     "slug": "piplup-ex-suicune-ex",
      "win": 85.5,
      "ci": 1.5,
      "games": 2000
@@ -19242,8 +20841,8 @@
      "games": 2000
     },
     {
-     "vs": "Lugia ex (new set)",
-     "slug": "lugia-ex-new-set",
+     "vs": "Lugia ex Entei ex",
+     "slug": "lugia-ex-entei-ex",
      "win": 80.4,
      "ci": 1.7,
      "games": 2000
@@ -19263,8 +20862,8 @@
      "games": 2000
     },
     {
-     "vs": "Mega Starmie ex (new set)",
-     "slug": "mega-starmie-ex-new-set",
+     "vs": "Mega Starmie ex Suicune ex",
+     "slug": "mega-starmie-ex-suicune-ex",
      "win": 77.2,
      "ci": 1.8,
      "games": 2000
@@ -19396,8 +20995,8 @@
      "games": 2000
     },
     {
-     "vs": "Galarian Perrserker ex (new set)",
-     "slug": "galarian-perrserker-ex-new-set",
+     "vs": "Galarian Perrserker ex",
+     "slug": "galarian-perrserker-ex",
      "win": 32.9,
      "ci": 2.1,
      "games": 2000
@@ -19417,8 +21016,8 @@
      "games": 2000
     },
     {
-     "vs": "Mega Delphox ex (new set)",
-     "slug": "mega-delphox-ex-new-set",
+     "vs": "Mega Delphox ex Fuecoco ex",
+     "slug": "mega-delphox-ex-fuecoco-ex",
      "win": 29.1,
      "ci": 2.0,
      "games": 2000
@@ -19842,8 +21441,67 @@
    "win_all": 41.6,
    "tier": "D",
    "games": 71770,
-   "first": 41.6,
-   "second": 41.3,
+   "wins": 29855,
+   "draw": {
+    "Magnemite": [
+     70837,
+     29545
+    ],
+    "Magneton": [
+     69799,
+     29251
+    ],
+    "Magnezone": [
+     54574,
+     23094
+    ],
+    "Miraidon ex": [
+     69447,
+     28937
+    ],
+    "Zeraora": [
+     70339,
+     29419
+    ],
+    "Professor's Research": [
+     62326,
+     26360
+    ],
+    "Professor Turo": [
+     54538,
+     23872
+    ],
+    "Copycat": [
+     51035,
+     21751
+    ],
+    "Cyrus": [
+     54824,
+     23366
+    ],
+    "Lisia": [
+     54696,
+     23099
+    ],
+    "Clemont": [
+     54970,
+     23618
+    ],
+    "Sabrina": [
+     54995,
+     22985
+    ],
+    "Poké Ball": [
+     66288,
+     27754
+    ],
+    "Giant Cape": [
+     56404,
+     23826
+    ]
+   },
+   "first": 39.3,
+   "second": 44.0,
    "win_turn": 6,
    "best": [
     {
@@ -19868,8 +21526,8 @@
      "games": 2000
     },
     {
-     "vs": "Lugia ex (new set)",
-     "slug": "lugia-ex-new-set",
+     "vs": "Lugia ex Entei ex",
+     "slug": "lugia-ex-entei-ex",
      "win": 67.8,
      "ci": 2.0,
      "games": 2000
@@ -19942,8 +21600,8 @@
      "games": 2000
     },
     {
-     "vs": "Lugia ex (new set)",
-     "slug": "lugia-ex-new-set",
+     "vs": "Lugia ex Entei ex",
+     "slug": "lugia-ex-entei-ex",
      "win": 67.8,
      "ci": 2.0,
      "games": 2000
@@ -20019,8 +21677,8 @@
      "games": 2000
     },
     {
-     "vs": "Mega Eelektross ex (new set)",
-     "slug": "mega-eelektross-ex-new-set",
+     "vs": "Mega Eelektross ex Tapu Koko ex",
+     "slug": "mega-eelektross-ex-tapu-koko-ex",
      "win": 38.6,
      "ci": 2.1,
      "games": 2000
@@ -20068,22 +21726,22 @@
      "games": 2000
     },
     {
-     "vs": "Galarian Perrserker ex (new set)",
-     "slug": "galarian-perrserker-ex-new-set",
+     "vs": "Galarian Perrserker ex",
+     "slug": "galarian-perrserker-ex",
      "win": 34.2,
      "ci": 2.1,
      "games": 2000
     },
     {
-     "vs": "Mega Delphox ex (new set)",
-     "slug": "mega-delphox-ex-new-set",
+     "vs": "Mega Delphox ex Fuecoco ex",
+     "slug": "mega-delphox-ex-fuecoco-ex",
      "win": 33.1,
      "ci": 2.1,
      "games": 2000
     },
     {
-     "vs": "Mega Starmie ex (new set)",
-     "slug": "mega-starmie-ex-new-set",
+     "vs": "Mega Starmie ex Suicune ex",
+     "slug": "mega-starmie-ex-suicune-ex",
      "win": 33.0,
      "ci": 2.1,
      "games": 2000
@@ -20110,8 +21768,8 @@
      "games": 2000
     },
     {
-     "vs": "Piplup ex (new set)",
-     "slug": "piplup-ex-new-set",
+     "vs": "Piplup ex Suicune ex",
+     "slug": "piplup-ex-suicune-ex",
      "win": 30.6,
      "ci": 2.0,
      "games": 2000
@@ -20503,8 +22161,59 @@
    "win_all": 43.3,
    "tier": "D",
    "games": 71824,
-   "first": 43.3,
-   "second": 43.1,
+   "wins": 31117,
+   "draw": {
+    "Pawmi": [
+     70560,
+     30487
+    ],
+    "Pawmo": [
+     56527,
+     24311
+    ],
+    "Pawmot": [
+     66470,
+     29123
+    ],
+    "Pikachu ex": [
+     70296,
+     31028
+    ],
+    "Copycat": [
+     62439,
+     27008
+    ],
+    "Professor's Research": [
+     61856,
+     27224
+    ],
+    "Sabrina": [
+     53059,
+     22750
+    ],
+    "Serena's Choice": [
+     54402,
+     23785
+    ],
+    "Poké Ball": [
+     64790,
+     28332
+    ],
+    "Rare Candy": [
+     66030,
+     28848
+    ],
+    "Light Ball": [
+     67946,
+     30187
+    ],
+    "Kid's Room": [
+     56188,
+     24249
+    ]
+   },
+   "first": 40.5,
+   "second": 46.4,
    "win_turn": 5,
    "best": [
     {
@@ -20529,8 +22238,8 @@
      "games": 2000
     },
     {
-     "vs": "Mega Starmie ex (new set)",
-     "slug": "mega-starmie-ex-new-set",
+     "vs": "Mega Starmie ex Suicune ex",
+     "slug": "mega-starmie-ex-suicune-ex",
      "win": 71.2,
      "ci": 2.0,
      "games": 2000
@@ -20559,8 +22268,8 @@
      "games": 2000
     },
     {
-     "vs": "Mega Delphox ex (new set)",
-     "slug": "mega-delphox-ex-new-set",
+     "vs": "Mega Delphox ex Fuecoco ex",
+     "slug": "mega-delphox-ex-fuecoco-ex",
      "win": 19.6,
      "ci": 1.7,
      "games": 2000
@@ -20603,8 +22312,8 @@
      "games": 2000
     },
     {
-     "vs": "Mega Starmie ex (new set)",
-     "slug": "mega-starmie-ex-new-set",
+     "vs": "Mega Starmie ex Suicune ex",
+     "slug": "mega-starmie-ex-suicune-ex",
      "win": 71.2,
      "ci": 2.0,
      "games": 2000
@@ -20617,8 +22326,8 @@
      "games": 2000
     },
     {
-     "vs": "Lugia ex (new set)",
-     "slug": "lugia-ex-new-set",
+     "vs": "Lugia ex Entei ex",
+     "slug": "lugia-ex-entei-ex",
      "win": 65.6,
      "ci": 2.1,
      "games": 2000
@@ -20659,8 +22368,8 @@
      "games": 2000
     },
     {
-     "vs": "Mega Eelektross ex (new set)",
-     "slug": "mega-eelektross-ex-new-set",
+     "vs": "Mega Eelektross ex Tapu Koko ex",
+     "slug": "mega-eelektross-ex-tapu-koko-ex",
      "win": 48.7,
      "ci": 2.2,
      "games": 2000
@@ -20687,8 +22396,8 @@
      "games": 2000
     },
     {
-     "vs": "Piplup ex (new set)",
-     "slug": "piplup-ex-new-set",
+     "vs": "Piplup ex Suicune ex",
+     "slug": "piplup-ex-suicune-ex",
      "win": 44.6,
      "ci": 2.2,
      "games": 2000
@@ -20715,8 +22424,8 @@
      "games": 2000
     },
     {
-     "vs": "Galarian Perrserker ex (new set)",
-     "slug": "galarian-perrserker-ex-new-set",
+     "vs": "Galarian Perrserker ex",
+     "slug": "galarian-perrserker-ex",
      "win": 38.5,
      "ci": 2.1,
      "games": 2000
@@ -20813,8 +22522,8 @@
      "games": 2000
     },
     {
-     "vs": "Mega Delphox ex (new set)",
-     "slug": "mega-delphox-ex-new-set",
+     "vs": "Mega Delphox ex Fuecoco ex",
+     "slug": "mega-delphox-ex-fuecoco-ex",
      "win": 19.6,
      "ci": 1.7,
      "games": 2000
@@ -21220,8 +22929,71 @@
    "win_all": 40.2,
    "tier": "D",
    "games": 71881,
-   "first": 40.5,
-   "second": 39.7,
+   "wins": 28862,
+   "draw": {
+    "Caterpie": [
+     64445,
+     28115
+    ],
+    "Metapod": [
+     68193,
+     27982
+    ],
+    "Butterfree": [
+     59673,
+     27288
+    ],
+    "Treecko": [
+     52255,
+     23720
+    ],
+    "Grovyle": [
+     45814,
+     22335
+    ],
+    "Mega Sceptile ex": [
+     44533,
+     21381
+    ],
+    "Copycat": [
+     40911,
+     18351
+    ],
+    "Cyrus": [
+     44891,
+     20303
+    ],
+    "Professor's Research": [
+     40061,
+     19425
+    ],
+    "Sabrina": [
+     42800,
+     18677
+    ],
+    "Pokémon Center Lady": [
+     43681,
+     19480
+    ],
+    "Serena's Choice": [
+     42811,
+     20379
+    ],
+    "Quick-Grow Extract": [
+     60573,
+     24891
+    ],
+    "Leaf Cape": [
+     45052,
+     20547
+    ],
+    "Fragrant Forest": [
+     61638,
+     25670
+    ]
+   },
+   "first": 39.3,
+   "second": 40.3,
    "win_turn": 6,
    "best": [
     {
@@ -21239,8 +23011,8 @@
      "games": 2000
     },
     {
-     "vs": "Lugia ex (new set)",
-     "slug": "lugia-ex-new-set",
+     "vs": "Lugia ex Entei ex",
+     "slug": "lugia-ex-entei-ex",
      "win": 64.4,
      "ci": 2.1,
      "games": 2000
@@ -21253,8 +23025,8 @@
      "games": 2000
     },
     {
-     "vs": "Mega Starmie ex (new set)",
-     "slug": "mega-starmie-ex-new-set",
+     "vs": "Mega Starmie ex Suicune ex",
+     "slug": "mega-starmie-ex-suicune-ex",
      "win": 49.6,
      "ci": 2.2,
      "games": 2000
@@ -21262,8 +23034,8 @@
    ],
    "worst": [
     {
-     "vs": "Mega Delphox ex (new set)",
-     "slug": "mega-delphox-ex-new-set",
+     "vs": "Mega Delphox ex Fuecoco ex",
+     "slug": "mega-delphox-ex-fuecoco-ex",
      "win": 15.3,
      "ci": 1.6,
      "games": 2000
@@ -21313,8 +23085,8 @@
      "games": 2000
     },
     {
-     "vs": "Lugia ex (new set)",
-     "slug": "lugia-ex-new-set",
+     "vs": "Lugia ex Entei ex",
+     "slug": "lugia-ex-entei-ex",
      "win": 64.4,
      "ci": 2.1,
      "games": 2000
@@ -21327,15 +23099,15 @@
      "games": 2000
     },
     {
-     "vs": "Mega Starmie ex (new set)",
-     "slug": "mega-starmie-ex-new-set",
+     "vs": "Mega Starmie ex Suicune ex",
+     "slug": "mega-starmie-ex-suicune-ex",
      "win": 49.6,
      "ci": 2.2,
      "games": 2000
     },
     {
-     "vs": "Mega Eelektross ex (new set)",
-     "slug": "mega-eelektross-ex-new-set",
+     "vs": "Mega Eelektross ex Tapu Koko ex",
+     "slug": "mega-eelektross-ex-tapu-koko-ex",
      "win": 47.8,
      "ci": 2.2,
      "games": 2000
@@ -21355,15 +23127,15 @@
      "games": 2000
     },
     {
-     "vs": "Galarian Perrserker ex (new set)",
-     "slug": "galarian-perrserker-ex-new-set",
+     "vs": "Galarian Perrserker ex",
+     "slug": "galarian-perrserker-ex",
      "win": 45.6,
      "ci": 2.2,
      "games": 2000
     },
     {
-     "vs": "Piplup ex (new set)",
-     "slug": "piplup-ex-new-set",
+     "vs": "Piplup ex Suicune ex",
+     "slug": "piplup-ex-suicune-ex",
      "win": 44.7,
      "ci": 2.2,
      "games": 2000
@@ -21544,8 +23316,8 @@
      "games": 2000
     },
     {
-     "vs": "Mega Delphox ex (new set)",
-     "slug": "mega-delphox-ex-new-set",
+     "vs": "Mega Delphox ex Fuecoco ex",
+     "slug": "mega-delphox-ex-fuecoco-ex",
      "win": 15.3,
      "ci": 1.6,
      "games": 2000
@@ -21901,13 +23673,68 @@
    "win_all": 37.5,
    "tier": "D",
    "games": 71701,
-   "first": 38.0,
-   "second": 36.6,
+   "wins": 26874,
+   "draw": {
+    "Dratini": [
+     71306,
+     26818
+    ],
+    "Dragonair": [
+     70358,
+     26735
+    ],
+    "Giratina ex": [
+     71082,
+     26836
+    ],
+    "Drampa": [
+     68977,
+     26410
+    ],
+    "Copycat": [
+     67109,
+     25715
+    ],
+    "Professor's Research": [
+     67107,
+     25790
+    ],
+    "Sabrina": [
+     62881,
+     24425
+    ],
+    "Pokémon Center Lady": [
+     63725,
+     24841
+    ],
+    "Serena's Choice": [
+     63097,
+     24723
+    ],
+    "Poké Ball": [
+     69011,
+     26333
+    ],
+    "Field Blower": [
+     63873,
+     24976
+    ],
+    "Eviolite": [
+     63781,
+     25120
+    ],
+    "Rainbow Cave": [
+     69990,
+     26454
+    ]
+   },
+   "first": 31.0,
+   "second": 43.8,
    "win_turn": 7,
    "best": [
     {
-     "vs": "Lugia ex (new set)",
-     "slug": "lugia-ex-new-set",
+     "vs": "Lugia ex Entei ex",
+     "slug": "lugia-ex-entei-ex",
      "win": 88.8,
      "ci": 1.4,
      "games": 2000
@@ -21934,8 +23761,8 @@
      "games": 2000
     },
     {
-     "vs": "Mega Eelektross ex (new set)",
-     "slug": "mega-eelektross-ex-new-set",
+     "vs": "Mega Eelektross ex Tapu Koko ex",
+     "slug": "mega-eelektross-ex-tapu-koko-ex",
      "win": 58.2,
      "ci": 2.2,
      "games": 2000
@@ -21964,8 +23791,8 @@
      "games": 2000
     },
     {
-     "vs": "Mega Delphox ex (new set)",
-     "slug": "mega-delphox-ex-new-set",
+     "vs": "Mega Delphox ex Fuecoco ex",
+     "slug": "mega-delphox-ex-fuecoco-ex",
      "win": 17.7,
      "ci": 1.7,
      "games": 2000
@@ -21980,8 +23807,8 @@
    ],
    "matchups": [
     {
-     "vs": "Lugia ex (new set)",
-     "slug": "lugia-ex-new-set",
+     "vs": "Lugia ex Entei ex",
+     "slug": "lugia-ex-entei-ex",
      "win": 88.8,
      "ci": 1.4,
      "games": 2000
@@ -22008,8 +23835,8 @@
      "games": 2000
     },
     {
-     "vs": "Mega Eelektross ex (new set)",
-     "slug": "mega-eelektross-ex-new-set",
+     "vs": "Mega Eelektross ex Tapu Koko ex",
+     "slug": "mega-eelektross-ex-tapu-koko-ex",
      "win": 58.2,
      "ci": 2.2,
      "games": 2000
@@ -22029,8 +23856,8 @@
      "games": 2000
     },
     {
-     "vs": "Mega Starmie ex (new set)",
-     "slug": "mega-starmie-ex-new-set",
+     "vs": "Mega Starmie ex Suicune ex",
+     "slug": "mega-starmie-ex-suicune-ex",
      "win": 50.8,
      "ci": 2.2,
      "games": 2000
@@ -22050,15 +23877,15 @@
      "games": 2000
     },
     {
-     "vs": "Galarian Perrserker ex (new set)",
-     "slug": "galarian-perrserker-ex-new-set",
+     "vs": "Galarian Perrserker ex",
+     "slug": "galarian-perrserker-ex",
      "win": 46.9,
      "ci": 2.2,
      "games": 2000
     },
     {
-     "vs": "Piplup ex (new set)",
-     "slug": "piplup-ex-new-set",
+     "vs": "Piplup ex Suicune ex",
+     "slug": "piplup-ex-suicune-ex",
      "win": 42.9,
      "ci": 2.2,
      "games": 2000
@@ -22204,8 +24031,8 @@
      "games": 2000
     },
     {
-     "vs": "Mega Delphox ex (new set)",
-     "slug": "mega-delphox-ex-new-set",
+     "vs": "Mega Delphox ex Fuecoco ex",
+     "slug": "mega-delphox-ex-fuecoco-ex",
      "win": 17.7,
      "ci": 1.7,
      "games": 2000
@@ -22549,8 +24376,55 @@
    "win_all": 31.5,
    "tier": "D",
    "games": 71758,
-   "first": 31.6,
-   "second": 31.1,
+   "wins": 22569,
+   "draw": {
+    "Swablu": [
+     70254,
+     22425
+    ],
+    "Mega Altaria ex": [
+     65348,
+     21304
+    ],
+    "Froakie": [
+     69877,
+     22394
+    ],
+    "Greninja": [
+     69222,
+     22125
+    ],
+    "Chingling": [
+     70750,
+     22361
+    ],
+    "Professor's Research": [
+     67146,
+     21507
+    ],
+    "Copycat": [
+     68028,
+     21276
+    ],
+    "Cyrus": [
+     63566,
+     19819
+    ],
+    "Poké Ball": [
+     68335,
+     21892
+    ],
+    "Rare Candy": [
+     69288,
+     22142
+    ],
+    "Lucky Egg": [
+     68557,
+     21743
+    ]
+   },
+   "first": 29.1,
+   "second": 33.3,
    "win_turn": 6,
    "best": [
     {
@@ -22568,8 +24442,8 @@
      "games": 2000
     },
     {
-     "vs": "Lugia ex (new set)",
-     "slug": "lugia-ex-new-set",
+     "vs": "Lugia ex Entei ex",
+     "slug": "lugia-ex-entei-ex",
      "win": 57.8,
      "ci": 2.2,
      "games": 2000
@@ -22619,8 +24493,8 @@
      "games": 2000
     },
     {
-     "vs": "Piplup ex (new set)",
-     "slug": "piplup-ex-new-set",
+     "vs": "Piplup ex Suicune ex",
+     "slug": "piplup-ex-suicune-ex",
      "win": 20.4,
      "ci": 1.8,
      "games": 2000
@@ -22642,8 +24516,8 @@
      "games": 2000
     },
     {
-     "vs": "Lugia ex (new set)",
-     "slug": "lugia-ex-new-set",
+     "vs": "Lugia ex Entei ex",
+     "slug": "lugia-ex-entei-ex",
      "win": 57.8,
      "ci": 2.2,
      "games": 2000
@@ -22677,8 +24551,8 @@
      "games": 2000
     },
     {
-     "vs": "Mega Eelektross ex (new set)",
-     "slug": "mega-eelektross-ex-new-set",
+     "vs": "Mega Eelektross ex Tapu Koko ex",
+     "slug": "mega-eelektross-ex-tapu-koko-ex",
      "win": 38.7,
      "ci": 2.1,
      "games": 2000
@@ -22747,15 +24621,15 @@
      "games": 2000
     },
     {
-     "vs": "Galarian Perrserker ex (new set)",
-     "slug": "galarian-perrserker-ex-new-set",
+     "vs": "Galarian Perrserker ex",
+     "slug": "galarian-perrserker-ex",
      "win": 29.8,
      "ci": 2.0,
      "games": 2000
     },
     {
-     "vs": "Mega Delphox ex (new set)",
-     "slug": "mega-delphox-ex-new-set",
+     "vs": "Mega Delphox ex Fuecoco ex",
+     "slug": "mega-delphox-ex-fuecoco-ex",
      "win": 28.6,
      "ci": 2.0,
      "games": 2000
@@ -22796,8 +24670,8 @@
      "games": 2000
     },
     {
-     "vs": "Mega Starmie ex (new set)",
-     "slug": "mega-starmie-ex-new-set",
+     "vs": "Mega Starmie ex Suicune ex",
+     "slug": "mega-starmie-ex-suicune-ex",
      "win": 23.1,
      "ci": 1.8,
      "games": 2000
@@ -22845,8 +24719,8 @@
      "games": 2000
     },
     {
-     "vs": "Piplup ex (new set)",
-     "slug": "piplup-ex-new-set",
+     "vs": "Piplup ex Suicune ex",
+     "slug": "piplup-ex-suicune-ex",
      "win": 20.4,
      "ci": 1.8,
      "games": 2000
@@ -23233,8 +25107,63 @@
    "win_all": 22.4,
    "tier": "D",
    "games": 71055,
-   "first": 22.5,
-   "second": 21.0,
+   "wins": 15669,
+   "draw": {
+    "Dratini": [
+     69151,
+     15503
+    ],
+    "Dragonair": [
+     66984,
+     15383
+    ],
+    "Gouging Fire": [
+     68902,
+     15407
+    ],
+    "Mega Rayquaza ex": [
+     64619,
+     14743
+    ],
+    "Magby": [
+     63423,
+     14051
+    ],
+    "Pichu": [
+     63512,
+     14084
+    ],
+    "Professor's Research": [
+     63439,
+     14378
+    ],
+    "Copycat": [
+     63396,
+     14296
+    ],
+    "Sabrina": [
+     55727,
+     12658
+    ],
+    "Professor Sada": [
+     56658,
+     13230
+    ],
+    "Poké Ball": [
+     66198,
+     14899
+    ],
+    "X Speed": [
+     54888,
+     12617
+    ],
+    "Rainbow Cave": [
+     67158,
+     14978
+    ]
+   },
+   "first": 17.8,
+   "second": 25.6,
    "win_turn": 6,
    "best": [
     {
@@ -23245,8 +25174,8 @@
      "games": 2000
     },
     {
-     "vs": "Lugia ex (new set)",
-     "slug": "lugia-ex-new-set",
+     "vs": "Lugia ex Entei ex",
+     "slug": "lugia-ex-entei-ex",
      "win": 45.6,
      "ci": 2.2,
      "games": 2000
@@ -23296,8 +25225,8 @@
      "games": 2000
     },
     {
-     "vs": "Piplup ex (new set)",
-     "slug": "piplup-ex-new-set",
+     "vs": "Piplup ex Suicune ex",
+     "slug": "piplup-ex-suicune-ex",
      "win": 11.0,
      "ci": 1.4,
      "games": 2000
@@ -23319,8 +25248,8 @@
      "games": 2000
     },
     {
-     "vs": "Lugia ex (new set)",
-     "slug": "lugia-ex-new-set",
+     "vs": "Lugia ex Entei ex",
+     "slug": "lugia-ex-entei-ex",
      "win": 45.6,
      "ci": 2.2,
      "games": 2000
@@ -23382,8 +25311,8 @@
      "games": 2000
     },
     {
-     "vs": "Mega Eelektross ex (new set)",
-     "slug": "mega-eelektross-ex-new-set",
+     "vs": "Mega Eelektross ex Tapu Koko ex",
+     "slug": "mega-eelektross-ex-tapu-koko-ex",
      "win": 25.8,
      "ci": 1.9,
      "games": 2000
@@ -23431,8 +25360,8 @@
      "games": 2000
     },
     {
-     "vs": "Galarian Perrserker ex (new set)",
-     "slug": "galarian-perrserker-ex-new-set",
+     "vs": "Galarian Perrserker ex",
+     "slug": "galarian-perrserker-ex",
      "win": 20.1,
      "ci": 1.8,
      "games": 2000
@@ -23466,8 +25395,8 @@
      "games": 2000
     },
     {
-     "vs": "Mega Delphox ex (new set)",
-     "slug": "mega-delphox-ex-new-set",
+     "vs": "Mega Delphox ex Fuecoco ex",
+     "slug": "mega-delphox-ex-fuecoco-ex",
      "win": 16.6,
      "ci": 1.6,
      "games": 2000
@@ -23522,8 +25451,8 @@
      "games": 2000
     },
     {
-     "vs": "Mega Starmie ex (new set)",
-     "slug": "mega-starmie-ex-new-set",
+     "vs": "Mega Starmie ex Suicune ex",
+     "slug": "mega-starmie-ex-suicune-ex",
      "win": 12.1,
      "ci": 1.4,
      "games": 2000
@@ -23536,8 +25465,8 @@
      "games": 2000
     },
     {
-     "vs": "Piplup ex (new set)",
-     "slug": "piplup-ex-new-set",
+     "vs": "Piplup ex Suicune ex",
+     "slug": "piplup-ex-suicune-ex",
      "win": 11.0,
      "ci": 1.4,
      "games": 2000
@@ -23912,34 +25841,89 @@
    "win_all": 22.2,
    "tier": "D",
    "games": 69584,
-   "first": 21.9,
-   "second": 19.1,
+   "wins": 14761,
+   "draw": {
+    "Dedenne ex": [
+     69077,
+     14701
+    ],
+    "Oricorio": [
+     68848,
+     14642
+    ],
+    "Teal Mask Ogerpon ex": [
+     66085,
+     14088
+    ],
+    "Indeedee ex": [
+     65570,
+     13901
+    ],
+    "Copycat": [
+     63820,
+     14003
+    ],
+    "Serena's Choice": [
+     60485,
+     13262
+    ],
+    "Professor's Research": [
+     58455,
+     13044
+    ],
+    "Poké Ball": [
+     66793,
+     14335
+    ],
+    "Repel": [
+     60571,
+     13228
+    ],
+    "Protective Poncho": [
+     67880,
+     14592
+    ],
+    "Eviolite": [
+     67431,
+     14470
+    ],
+    "Small Balloon": [
+     67787,
+     14394
+    ],
+    "Starting Plains": [
+     60945,
+     13440
+    ]
+   },
+   "first": 18.3,
+   "second": 22.6,
    "win_turn": 9,
    "best": [
     {
-     "vs": "Mega Delphox ex (new set)",
-     "slug": "mega-delphox-ex-new-set",
+     "vs": "Mega Delphox ex Fuecoco ex",
+     "slug": "mega-delphox-ex-fuecoco-ex",
      "win": 49.1,
      "ci": 2.2,
      "games": 2000
     },
     {
-     "vs": "Lugia ex (new set)",
-     "slug": "lugia-ex-new-set",
+     "vs": "Lugia ex Entei ex",
+     "slug": "lugia-ex-entei-ex",
      "win": 48.8,
      "ci": 2.2,
      "games": 2000
     },
     {
-     "vs": "Galarian Perrserker ex (new set)",
-     "slug": "galarian-perrserker-ex-new-set",
+     "vs": "Galarian Perrserker ex",
+     "slug": "galarian-perrserker-ex",
      "win": 47.0,
      "ci": 2.2,
      "games": 2000
     },
     {
-     "vs": "Mega Eelektross ex (new set)",
-     "slug": "mega-eelektross-ex-new-set",
+     "vs": "Mega Eelektross ex Tapu Koko ex",
+     "slug": "mega-eelektross-ex-tapu-koko-ex",
      "win": 42.2,
      "ci": 2.2,
      "games": 2000
@@ -23991,29 +25975,29 @@
    ],
    "matchups": [
     {
-     "vs": "Mega Delphox ex (new set)",
-     "slug": "mega-delphox-ex-new-set",
+     "vs": "Mega Delphox ex Fuecoco ex",
+     "slug": "mega-delphox-ex-fuecoco-ex",
      "win": 49.1,
      "ci": 2.2,
      "games": 2000
     },
     {
-     "vs": "Lugia ex (new set)",
-     "slug": "lugia-ex-new-set",
+     "vs": "Lugia ex Entei ex",
+     "slug": "lugia-ex-entei-ex",
      "win": 48.8,
      "ci": 2.2,
      "games": 2000
     },
     {
-     "vs": "Galarian Perrserker ex (new set)",
-     "slug": "galarian-perrserker-ex-new-set",
+     "vs": "Galarian Perrserker ex",
+     "slug": "galarian-perrserker-ex",
      "win": 47.0,
      "ci": 2.2,
      "games": 2000
     },
     {
-     "vs": "Mega Eelektross ex (new set)",
-     "slug": "mega-eelektross-ex-new-set",
+     "vs": "Mega Eelektross ex Tapu Koko ex",
+     "slug": "mega-eelektross-ex-tapu-koko-ex",
      "win": 42.2,
      "ci": 2.2,
      "games": 2000
@@ -24068,8 +26052,8 @@
      "games": 2000
     },
     {
-     "vs": "Mega Starmie ex (new set)",
-     "slug": "mega-starmie-ex-new-set",
+     "vs": "Mega Starmie ex Suicune ex",
+     "slug": "mega-starmie-ex-suicune-ex",
      "win": 27.1,
      "ci": 1.9,
      "games": 2000
@@ -24096,8 +26080,8 @@
      "games": 2000
     },
     {
-     "vs": "Piplup ex (new set)",
-     "slug": "piplup-ex-new-set",
+     "vs": "Piplup ex Suicune ex",
+     "slug": "piplup-ex-suicune-ex",
      "win": 21.6,
      "ci": 1.8,
      "games": 2000
@@ -24341,8 +26325,8 @@
    "code": "DpiaXpiaXpidTJiWqJiWnpiWnpiY4piauJiauJidJJidJJicFpicFpia/gYASxQASxQAGUYAGUYANgYALv4CBAE="
   },
   {
-   "name": "Lugia ex (new set)",
-   "slug": "lugia-ex-new-set",
+   "name": "Lugia ex Entei ex",
+   "slug": "lugia-ex-entei-ex",
    "source": "built",
    "energy": [
     "Fire"
@@ -24580,8 +26564,59 @@
    "win_all": 20.1,
    "tier": "D",
    "games": 71810,
-   "first": 20.3,
-   "second": 19.6,
+   "wins": 14363,
+   "draw": {
+    "Lugia ex": [
+     66956,
+     13051
+    ],
+    "Entei ex": [
+     70748,
+     14136
+    ],
+    "Oricorio": [
+     67184,
+     13190
+    ],
+    "Professor's Research": [
+     65406,
+     13070
+    ],
+    "Poké Ball": [
+     68493,
+     13687
+    ],
+    "Copycat": [
+     67043,
+     13360
+    ],
+    "Serena's Choice": [
+     67717,
+     13518
+    ],
+    "Cyrus": [
+     68087,
+     13730
+    ],
+    "Field Blower": [
+     69067,
+     13866
+    ],
+    "Deceptive Needle": [
+     68714,
+     13670
+    ],
+    "Mega Kangaskhan ex": [
+     69101,
+     13687
+    ],
+    "Tauros ex": [
+     67536,
+     13545
+    ]
+   },
+   "first": 12.0,
+   "second": 27.7,
    "win_turn": 6,
    "best": [
     {
@@ -24743,15 +26778,15 @@
      "games": 2000
     },
     {
-     "vs": "Mega Eelektross ex (new set)",
-     "slug": "mega-eelektross-ex-new-set",
+     "vs": "Mega Eelektross ex Tapu Koko ex",
+     "slug": "mega-eelektross-ex-tapu-koko-ex",
      "win": 19.6,
      "ci": 1.7,
      "games": 2000
     },
     {
-     "vs": "Galarian Perrserker ex (new set)",
-     "slug": "galarian-perrserker-ex-new-set",
+     "vs": "Galarian Perrserker ex",
+     "slug": "galarian-perrserker-ex",
      "win": 18.3,
      "ci": 1.7,
      "games": 2000
@@ -24813,8 +26848,8 @@
      "games": 2000
     },
     {
-     "vs": "Mega Starmie ex (new set)",
-     "slug": "mega-starmie-ex-new-set",
+     "vs": "Mega Starmie ex Suicune ex",
+     "slug": "mega-starmie-ex-suicune-ex",
      "win": 11.5,
      "ci": 1.4,
      "games": 2000
@@ -24827,15 +26862,15 @@
      "games": 2000
     },
     {
-     "vs": "Piplup ex (new set)",
-     "slug": "piplup-ex-new-set",
+     "vs": "Piplup ex Suicune ex",
+     "slug": "piplup-ex-suicune-ex",
      "win": 10.8,
      "ci": 1.4,
      "games": 2000
     },
     {
-     "vs": "Mega Delphox ex (new set)",
-     "slug": "mega-delphox-ex-new-set",
+     "vs": "Mega Delphox ex Fuecoco ex",
+     "slug": "mega-delphox-ex-fuecoco-ex",
      "win": 9.1,
      "ci": 1.3,
      "games": 2000
@@ -25024,13 +27059,13 @@
    "mega-manectric-ex-heliolisk",
    "mega-greninja-ex-greninja-ex",
    "umbreon-mega-absol-ex",
-   "mega-delphox-ex-new-set",
+   "mega-delphox-ex-fuecoco-ex",
    "suicune-ex-blastoise",
-   "piplup-ex-new-set",
+   "piplup-ex-suicune-ex",
    "mega-altaria-ex-espeon",
    "entei-ex-charizard",
-   "mega-starmie-ex-new-set",
-   "galarian-perrserker-ex-new-set",
+   "mega-starmie-ex-suicune-ex",
+   "galarian-perrserker-ex",
    "mega-greninja-ex-suicune-ex",
    "greninja-ex-mega-greninja-ex",
    "lopunny-raboot",
@@ -25042,7 +27077,7 @@
    "vespiquen-ex-shuckle-ex",
    "mega-mewtwo-x-ex-mew-ex",
    "mega-skarmory-ex-mantyke",
-   "mega-eelektross-ex-new-set",
+   "mega-eelektross-ex-tapu-koko-ex",
    "miraidon-ex-magnezone",
    "pikachu-ex-pawmot",
    "butterfree-mega-sceptile-ex",
@@ -25050,7 +27085,7 @@
    "mega-altaria-ex-greninja",
    "dragonair-mega-rayquaza-ex",
    "dedenne-ex-indeedee-ex",
-   "lugia-ex-new-set"
+   "lugia-ex-entei-ex"
   ],
   "win": [
    [
@@ -26497,5 +28532,7 @@
     null
    ]
   ]
- }
+ },
+ "retired": [],
+ "first_source": "attack_stats"
 }
