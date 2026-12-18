@@ -12,7 +12,7 @@ by itself. It's free, with 20 credits a month for deeper analysis. It needs macO
 - [Features](https://ptcgassist.com/features/): Live move advice with win odds, one-key control, deck reading, automatic updates and deeper analysis with free monthly credits.
 - [How it works](https://ptcgassist.com/how-it-works/): Set up PTCGAssist in minutes: create a free account, install on your Mac, connect iPhone Mirroring and get explained advice every turn of Pokémon TCG Pocket.
 - [Accessibility](https://ptcgassist.com/accessibility/): Play every Pokémon TCG Pocket battle with a single key, switch, foot pedal or Voice Control command. Built for players with limited movement.
-- [Pricing](https://ptcgassist.com/pricing/): PTCGAssist is free: live advice in every battle plus 20 credits for deeper analysis each month. Extra credits are coming soon.
+- [Pricing](https://ptcgassist.com/pricing/): PTCGAssist is free. Deeper analysis is charged only for battles you win: 1 to 3 credits by the computer's level, nothing for a loss. 20 free credits a month.
 - [Download](https://ptcgassist.com/download/): Download PTCGAssist for Mac. Needs macOS Sequoia or later and an iPhone with iOS 18 or later using iPhone Mirroring.
 - [FAQ](https://ptcgassist.com/faq/): Answers about PTCGAssist: what it needs, what it costs, whether it plays by itself, the data it collects, and how to delete your account.
 - [Terms of use](https://ptcgassist.com/terms/): The terms of use for the PTCGAssist Mac app, your free PTCGAssist account, credits and the ptcgassist.com website.
@@ -145,7 +145,13 @@ PTCGAssist is a free Mac app for Pokémon TCG Pocket. It sees your battle throug
 A Mac with macOS Sequoia or later, an iPhone with iOS 18 or later that works with iPhone Mirroring, Pokémon TCG Pocket on the iPhone, and a free PTCGAssist account.
 
 ### Is PTCGAssist free?
-Yes. The advice in every battle is free. Every account also gets 20 credits a month for deeper analysis; 1 credit covers one battle.
+Yes. Quick suggestions in every battle are free. Deeper analysis uses credits, and you only pay for a battle you win: 1 to 3 credits by the computer's level. Every account gets 20 credits a month.
+
+### What does a win cost, and what if I lose?
+A win against the computer costs 1 credit at Beginner and Intermediate, 2 at Advanced and 3 at Expert. The credits are reserved when the battle starts and charged only if PTCGAssist sees the game's Victory screen. A loss, draw, concede or disconnect costs nothing.
+
+### What if I'm charged for a win I didn't get?
+Press "That wasn't a win" next to the battle in your account and the credits come straight back.
 
 ### Do I need an account?
 Yes. Your account keeps your credits, decks and settings, so they're the same on any Mac. Signing up takes your email address and a 6-digit code. There's no password.
