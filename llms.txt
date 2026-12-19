@@ -17,7 +17,7 @@ by itself. It's free, with 20 credits a month for deeper analysis. It needs macO
 - [FAQ](https://ptcgassist.com/faq/): Answers about PTCGAssist: what it needs, what it costs, whether it plays by itself, the data it collects, and how to delete your account.
 - [Terms of use](https://ptcgassist.com/terms/): The terms of use for the PTCGAssist Mac app, your free PTCGAssist account, credits and the ptcgassist.com website.
 - [Privacy](https://ptcgassist.com/privacy/): What PTCGAssist keeps, why, where it's stored and for how long, and how to delete it.
-- [Tier list](https://ptcgassist.com/tier-list/): The best decks in Legend of the Silver Ocean, ranked from 1,332,000 simulated games. #1 Hoopa ex Mega Sableye ex wins 69% against the field.
+- [Tier list](https://ptcgassist.com/tier-list/): The best decks in Dual Fusion, ranked from 1,332,000 simulated games. #1 Hoopa ex Mega Sableye ex wins 69% against the field.
 - [Decks](https://ptcgassist.com/decks/): Every top deck with its list, tier, win rate and in-game code. Filter by Energy type and set.
 - [Grass decks](https://ptcgassist.com/decks/type/grass/): The 5 Grass meta decks ranked from simulated games. #1 Mega Sceptile ex Greninja wins 48% against the field.
 - [Fire decks](https://ptcgassist.com/decks/type/fire/): The 5 Fire meta decks ranked from simulated games. #1 Mega Delphox ex Fuecoco ex wins 54% against the field.
@@ -25,7 +25,7 @@ by itself. It's free, with 20 credits a month for deeper analysis. It needs macO
 - [Lightning decks](https://ptcgassist.com/decks/type/lightning/): The 7 Lightning meta decks ranked from simulated games. #1 Mega Manectric ex Heliolisk wins 57% against the field.
 - [Psychic decks](https://ptcgassist.com/decks/type/psychic/): The 6 Psychic meta decks ranked from simulated games. #1 Mega Altaria ex Espeon wins 53% against the field.
 - [Darkness decks](https://ptcgassist.com/decks/type/darkness/): The 6 Darkness meta decks ranked from simulated games. #1 Hoopa ex Mega Sableye ex wins 69% against the field.
-- [New-set decks](https://ptcgassist.com/decks/new-set/): How the decks built on Legend of the Silver Ocean cards do against today's field, from 1,332,000 simulated Pokémon TCG Pocket games.
+- [New-set decks](https://ptcgassist.com/decks/new-set/): How the decks built on Dual Fusion cards do against today's field, from 1,332,000 simulated Pokémon TCG Pocket games.
 - [Matchups](https://ptcgassist.com/matchups/): Every top Pokémon TCG Pocket deck against every other: win chances from 2,000 simulated games per matchup, 666 head-to-heads in all.
 - [How we simulate](https://ptcgassist.com/methodology/): How PTCGAssist's tier list, matchup and attack numbers are made: the decks, the games, the player, and what simulated results can and can't tell you.
 - [Hoopa ex Mega Sableye ex](https://ptcgassist.com/decks/hoopa-ex-mega-sableye-ex/): Hoopa ex Mega Sableye ex is S tier (#1 of 37) in Pokémon TCG Pocket, winning 69% against the field. Decklist, all matchups, attacks and key cards.
