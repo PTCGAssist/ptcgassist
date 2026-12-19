@@ -76,7 +76,7 @@
             for (const h of hits) (groups[h[3]] ??= []).push(h);
             out.innerHTML = !q ? `<p class="text-tertiary">Type in the search box above.</p>` : !hits.length ? `<p class="text-tertiary">Nothing found for “${esc(q)}”. Try a Pokémon, deck, attack or set name.</p>`
                 : `<p class="mb-6 text-tertiary">${hits.length}${hits.length === 300 ? "+" : ""} results for “${esc(q)}”.</p>` + Object.entries(groups).map(([k, hs]) =>
-                    `<section class="mb-8"><h2 class="mb-2 text-lg font-semibold text-primary">${k === "Stats" ? "Stats" : k + "s"}</h2><ul class="grid grid-cols-[repeat(auto-fill,minmax(min(100%,18rem),1fr))] gap-1">${hs.map(([, n, u]) => `<li><a class="flex min-h-11 items-center rounded-md px-3 py-2 text-secondary hover:bg-primary_hover" href="${u}">${esc(n)}</a></li>`).join("")}</ul></section>`).join("");
+                    `<section class="mb-8"><h2 class="mb-2 text-lg font-semibold text-primary">${k === "Stats" ? "Stats" : k + "s"}</h2><ul class="g-flow">${hs.map(([, n, u]) => `<li><a class="flex min-h-11 items-center rounded-md px-3 py-2 text-secondary hover:bg-primary_hover" href="${u}">${esc(n)}</a></li>`).join("")}</ul></section>`).join("");
         });
     }
 })();
