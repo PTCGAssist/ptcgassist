@@ -114,6 +114,7 @@ by itself. It's free, with 20 credits a month for deeper analysis. It needs macO
 - [Sets](https://ptcgassist.com/sets/): All 28 Pokémon TCG Pocket sets and promo series, newest first, with every card in each.
 - [What's new](https://ptcgassist.com/changelog/): Every PTCGAssist release, newest first: new features, fixes and changes.
 - [About](https://ptcgassist.com/about/): Who PTCGAssist is for, how it decides which move is best, and what it will never do.
+- [Contact](https://ptcgassist.com/contact/): How to contact PTCGAssist: get help with the Mac app, report a wrong number on the site, ask about your account and data, or send a press request.
 - [Press kit](https://ptcgassist.com/press/): PTCGAssist logos, brand guidelines, descriptions and how to write the name, free to use with a link.
 - [Glossary](https://ptcgassist.com/glossary/): Plain-English meanings of the words Pokémon TCG Pocket players use: points, ex and Mega ex, Stages, Rare Candy, Energy, retreat cost, weakness and more.
 - [Accessibility statement](https://ptcgassist.com/accessibility-statement/): How ptcgassist.com and the PTCGAssist app meet WCAG 2.2 AA, what works, and the known problems.
