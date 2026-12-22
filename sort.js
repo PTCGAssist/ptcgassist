@@ -1,11 +1,11 @@
 // Click a column heading to sort any table marked data-sortable; click again to reverse. Numbers ("787,529", "62%",
-// "± 2.0") sort as numbers, everything else A to Z. Works by keyboard (each heading becomes a button) and tells screen
+// "± 2.0", "turn 5") sort as numbers, everything else A to Z. Works by keyboard (each heading becomes a button) and tells screen
 // readers the order through aria-sort. The tables are Untitled UI tables (src/site/kit.tsx Table) built as static HTML. Without this script the tables still read in their built order.
 (() => {
     const val = (td) => {
         const t = (td?.dataset.sort ?? td?.textContent ?? "").trim();
         const n = parseFloat(t.replace(/[^0-9.\-]/g, ""));
-        return /\d/.test(t) && !Number.isNaN(n) ? n : t.toLowerCase();
+        return /^(turn )?[^a-z0-9]*\d/i.test(t) && !Number.isNaN(n) ? n : t.toLowerCase();
     };
     for (const table of document.querySelectorAll("[data-sortable] table, table[data-sortable]")) {
         const heads = [...table.querySelectorAll("thead th")];
